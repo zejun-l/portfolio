@@ -28,6 +28,8 @@ const server = http.createServer((req,res) => {
    await page.locator('.case-study-tags').waitFor();
    assert.equal(await page.locator('.cr-facts').count(),0,'Removed metrics strip must stay absent');
    assert.equal(await page.locator('#system img').count(),13,'Design-system visual evidence is incomplete');
+   assert.equal(await page.locator('.cr-next-steps li').count(),3);
+   assert.ok(await page.locator('img[src$="type-variables-source.png"]').evaluate(image=>Number(image.getAttribute('width'))>2000));
    await page.locator('details').evaluateAll(elements=>elements.forEach(element=>element.open=true));
    for(const image of await page.locator('article img').all()) {
     await image.scrollIntoViewIfNeeded();
@@ -46,9 +48,12 @@ const server = http.createServer((req,res) => {
      await page.screenshot({path:path.join(output,width+'-'+theme+'-'+section+'.png')});
     }
     for(const name of ['type-variables','buttons-detail','product-cards']) {
-     await page.locator('img[src$="/'+name+'.webp"]').scrollIntoViewIfNeeded();
+     const file = name === 'type-variables' ? 'type-variables-source.png' : name+'.webp';
+     await page.locator('img[src$="/'+file+'"]').scrollIntoViewIfNeeded();
      await page.screenshot({path:path.join(output,width+'-'+theme+'-'+name+'.png')});
     }
+    await page.locator('.cr-next-steps').scrollIntoViewIfNeeded();
+    await page.screenshot({path:path.join(output,width+'-'+theme+'-next-steps.png')});
    }
    await page.locator('#shopping img').first().click();
    await page.locator('.image-lightbox').waitFor({state:'visible'});

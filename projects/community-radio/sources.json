@@ -117,5 +117,6 @@
   ],
   "preparation": "scripts/prepare-community-radio.py converts exports to WebP and crops only outer screen sections. Crops use source frame coordinates; homepage exports are at 2x.",
   "evidenceLimits": "Academic design exercise. No interview findings, usability improvements, launch results, or conversion metrics are claimed.",
-  "systemPreparation": "scripts/prepare-community-radio-system.py retains the original exports and creates heading-scale and primary-button detail crops. The variables-panel images are screenshots already saved in the Figma file."
+  "systemPreparation": "scripts/prepare-community-radio-system.py retains the original exports and creates heading-scale and primary-button detail crops. The variables-panel images are screenshots already saved in the Figma file.",
+  "variablesImages": "Use the original, lossless uploaded PNGs rather than 846px frame renders: type-variables-source.png is 2253×1369; type-variables-alt-source.png is 2251×1369. Figma image hashes: 753585f622d5dbdc7388dc42000abd791a56abe2 and 53b49cf8b7582639b2d29280f7234bc8d8fae833."
 }
