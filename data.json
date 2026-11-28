@@ -90,7 +90,8 @@
       "image": "assets/images/um-gpt/card-cover.webp",
       "fullDescription": "This project centered on a redesign of the interface of U-M GPT, the University of Michigan's custom generative AI platform, including the implementation of a new feature to improve the user experience of students. Completed within a semester-long intro to UX course, this project progressed through the full UX design process, starting with the client brief and initial sketches to low- and high-fidelity wireframes, all underscored by an emphasis on strong storytelling and thoughtful design choices.",
       "searchKeywords": "um gpt ai chatbot uxd ui ux",
-      "suggestionOrder": 1
+      "suggestionOrder": 1,
+      "featured": false
     },
     {
       "id": 2,
