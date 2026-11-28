@@ -63,8 +63,59 @@
       "name": "inspiration",
       "fileKey": "7oKZMqUswKIurP6kkGL0M9",
       "nodeId": "0:129"
+    },
+    {
+      "name": "type-scale",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "5:88"
+    },
+    {
+      "name": "type-variables",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "5:386"
+    },
+    {
+      "name": "type-variables-alt",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "5:391"
+    },
+    {
+      "name": "color-primary",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "7:501"
+    },
+    {
+      "name": "color-secondary",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "7:539"
+    },
+    {
+      "name": "color-neutral",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "7:450"
+    },
+    {
+      "name": "buttons",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "54:3621"
+    },
+    {
+      "name": "product-cards",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "56:4700"
+    },
+    {
+      "name": "cart-cards",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "62:6116"
+    },
+    {
+      "name": "inputs",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "69:162"
     }
   ],
   "preparation": "scripts/prepare-community-radio.py converts exports to WebP and crops only outer screen sections. Crops use source frame coordinates; homepage exports are at 2x.",
-  "evidenceLimits": "Academic design exercise. No interview findings, usability improvements, launch results, or conversion metrics are claimed."
+  "evidenceLimits": "Academic design exercise. No interview findings, usability improvements, launch results, or conversion metrics are claimed.",
+  "systemPreparation": "scripts/prepare-community-radio-system.py retains the original exports and creates heading-scale and primary-button detail crops. The variables-panel images are screenshots already saved in the Figma file."
 }
