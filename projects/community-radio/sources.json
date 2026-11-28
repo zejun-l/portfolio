@@ -1,0 +1,70 @@
+{
+  "project": "Community Radio",
+  "brief": "Midterm Design Brief — Responsive Website Design, Fall 2026",
+  "designFile": "https://www.figma.com/design/6aV5dPu3TbdRo2r3Ify5Vi",
+  "rationale": "https://www.figma.com/deck/7oKZMqUswKIurP6kkGL0M9",
+  "exports": [
+    {
+      "name": "cover",
+      "fileKey": "7oKZMqUswKIurP6kkGL0M9",
+      "nodeId": "7:92"
+    },
+    {
+      "name": "home-desktop",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "204:4137"
+    },
+    {
+      "name": "home-mobile",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "242:11657"
+    },
+    {
+      "name": "catalog",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "195:1795"
+    },
+    {
+      "name": "product",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "195:2649"
+    },
+    {
+      "name": "cart",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "195:3613"
+    },
+    {
+      "name": "checkout",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "195:5583"
+    },
+    {
+      "name": "checkout-mobile",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "195:6932"
+    },
+    {
+      "name": "404",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "193:912"
+    },
+    {
+      "name": "typography",
+      "fileKey": "6aV5dPu3TbdRo2r3Ify5Vi",
+      "nodeId": "5:72"
+    },
+    {
+      "name": "palette",
+      "fileKey": "7oKZMqUswKIurP6kkGL0M9",
+      "nodeId": "0:161"
+    },
+    {
+      "name": "inspiration",
+      "fileKey": "7oKZMqUswKIurP6kkGL0M9",
+      "nodeId": "0:129"
+    }
+  ],
+  "preparation": "scripts/prepare-community-radio.py converts exports to WebP and crops only outer screen sections. Crops use source frame coordinates; homepage exports are at 2x.",
+  "evidenceLimits": "Academic design exercise. No interview findings, usability improvements, launch results, or conversion metrics are claimed."
+}

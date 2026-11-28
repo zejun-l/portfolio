@@ -38,6 +38,25 @@
   ],
   "projects": [
     {
+      "id": 6,
+      "title": "Community Radio",
+      "url": "projects/community-radio/",
+      "description": "Designing a responsive storefront for independent music",
+      "date": "Oct 2026",
+      "status": "Completed",
+      "tags": [
+        "UXD",
+        "UI/UX"
+      ],
+      "role": "UX/UI Designer",
+      "teamSize": "1",
+      "timeline": "Aug 2026 - Oct 2026",
+      "image": "assets/images/community-radio/card-cover.webp",
+      "fullDescription": "A responsive e-commerce design for discovering, previewing, and purchasing independent local music. An individual SI 407 project spanning a reusable visual system and 18 final screens at desktop, tablet, and mobile widths.",
+      "searchKeywords": "community radio music local independent ecommerce responsive design typography components",
+      "suggestionOrder": 6
+    },
+    {
       "id": 5,
       "title": "Snap Finance UXR Internship",
       "url": "projects/snap-finance/",
