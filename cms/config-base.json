@@ -475,18 +475,37 @@
       ]
     },
     "cms_paragraph": {
-      "label": "Paragraph",
+      "label": "Text · paragraphs, headings & lists",
       "type": "object",
       "fields": [
         {
           "name": "body",
-          "label": "Text",
+          "label": "Write content",
           "type": "rich-text",
           "options": {
             "format": "html",
-            "media": false,
-            "switcher": false
-          }
+            "media": "images",
+            "switcher": false,
+            "html": {
+              "keep": [
+                "div.cms-section-label",
+                "div.cms-callout"
+              ]
+            },
+            "snippets": [
+              {
+                "label": "Section label",
+                "source": "<div class=\"cms-section-label\"><p>Section label</p></div>",
+                "format": "html"
+              },
+              {
+                "label": "Callout",
+                "source": "<div class=\"cms-callout\"><p>Write a key takeaway.</p></div>",
+                "format": "html"
+              }
+            ]
+          },
+          "description": "Type / in the editor to insert headings, lists, quotes, images and shortcuts. Use Enter for a new paragraph. You can write several elements in this one block."
         },
         {
           "name": "variant",
@@ -650,23 +669,29 @@
         {
           "name": "blocks",
           "component": "cms_content",
-          "label": "Contents"
+          "label": "Contents",
+          "default": [
+            {
+              "_block": "paragraph",
+              "body": "<p></p>"
+            }
+          ]
         }
       ]
     },
     "cms_content": {
       "type": "block",
       "label": "Contents",
-      "description": "Add blocks in the order you want them to appear. Drag to rearrange or remove anything you no longer need.",
+      "description": "Add a Text block to write multiple paragraphs, headings, lists or quotes with the / menu. Use separate image or gallery blocks for custom image arrangements. Drag blocks to rearrange them.",
       "list": {
         "collapsible": {
-          "collapsed": true
+          "collapsed": false
         }
       },
       "blocks": [
         {
-          "name": "label",
-          "component": "cms_label"
+          "name": "paragraph",
+          "component": "cms_paragraph"
         },
         {
           "name": "heading",
@@ -677,8 +702,8 @@
           "component": "cms_subheading"
         },
         {
-          "name": "paragraph",
-          "component": "cms_paragraph"
+          "name": "label",
+          "component": "cms_label"
         },
         {
           "name": "image",

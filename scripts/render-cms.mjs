@@ -3,7 +3,10 @@
 export const escapeText = value => String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 export const escapeAttr = value => escapeText(value).replace(/"/g, '&quot;');
 const inner = value => String(value ?? '').replace(/^<p(?:\s[^>]*)?>/i,'').replace(/<\/p>\s*$/i,'').replace(/<\/p>\s*<p(?:\s[^>]*)?>/gi,'<br><br>');
-const rich = value => String(value ?? '');
+const rich = value => String(value ?? '').replace(/<img\b[^>]*>/gi, tag => {
+    const updated = tag.replace(/(\bsrc=["'])(\/?assets\/images\/[^"']+)(["'])/i, (_, before, path, after) => before + '../' + imagePath(path) + after);
+    return /\bclass=/.test(updated) ? updated : updated.replace(/^<img/i,'<img class="cms-inline-image"');
+});
 function imagePath(value) {
     const path=String(value??'').replace(/^\/+/, '');
     if(!path.startsWith('assets/images/') || /(?:^|\/)\.\.(?:\/|$)/.test(path)) throw new Error('Choose a valid portfolio image: '+path);
@@ -30,6 +33,17 @@ export function renderBlocks(blocks,variants={}) {
         const v=b.variant && variants[b.variant];
         if(v) {
             // Preserve original opening/closing tag and spacing, including CSS classes.
+            if (b._block==='paragraph') {
+                const body=rich(b.body);
+                // A single paragraph retains its original styled element. Multiple
+                // paragraphs/headings/lists remain real sibling elements instead of
+                // becoming invalid nested block markup inside an original <p>.
+                const single=body.match(/^<p(?:\s[^>]*)?>([\s\S]*?)<\/p>$/i);
+                if (!single || /<(?:p|h[1-6]|ul|ol|blockquote|div|hr|figure|table|pre)\b/i.test(single[1])) {
+                    return v.prefix+body;
+                }
+                return v.prefix+v.html.replace('%%VALUE%%',()=>single[1]);
+            }
             const text=['label','heading','subheading'].includes(b._block)?escapeText(b.text):inner(b.body);
             return v.prefix+v.html.replace('%%VALUE%%',()=>text);
         }

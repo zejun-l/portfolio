@@ -1457,3 +1457,8 @@ body.dark-mode .cms-callout { border-color: var(--drive-blue-dark); background: 
 .cms-caption { font-size: 14px !important; opacity: .8; }
 .cms-divider { border: 0; border-top: 1px solid currentColor; opacity: .18; margin-block: 32px; }
 @media (max-width: 600px) { .cms-gallery { grid-template-columns: minmax(0, 1fr); } }
+
+/* Direct rich-text writing: inline image sizing and section-label snippet. */
+.cms-inline-image { display: block; width: auto; max-width: 100%; height: auto; margin-block: 16px; }
+.cms-section-label, .cms-section-label p { color: var(--drive-blue); font-size: 14px !important; font-weight: 600; letter-spacing: .08em; line-height: 1.3 !important; margin-bottom: 10px !important; text-transform: uppercase; }
+body.dark-mode .cms-section-label, body.dark-mode .cms-section-label p { color: var(--drive-blue-dark); }
