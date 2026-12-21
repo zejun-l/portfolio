@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base href="../">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stardew Valley co-op UX research and design case study by Zejun Li.">
+    <title>Stardew Valley Game Remake — Zejun Li</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+    <link rel="stylesheet" href="../css/case-study.css?v=20260812-3">
+</head>
+<body class="case-study-body">
+    <header class="top-bar"><a class="top-bar-branding" href="../">Zejun Li</a><button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode"></button></header>
+    <div class="case-study-shell">
+        <main class="case-study-main">
+            <a class="case-study-back" href="../projects/"><span class="material-symbols-outlined">arrow_back</span>Go Back</a>
+            <article>
+                <header class="case-study-hero"><h1>%%CMS_field001%%</h1></header>
+                <figure class="case-study-cover case-study-cover-image"><img src="../%%CMS_field054%%" alt="%%CMS_field055%%" loading="eager" decoding="async" fetchpriority="high"></figure>
+                <dl class="case-study-meta"><div><dt>%%CMS_field002%%</dt><dd>%%CMS_field003%%</dd></div><div><dt>%%CMS_field004%%</dt><dd>%%CMS_field005%%</dd></div><div><dt>%%CMS_field006%%</dt><dd>%%CMS_field007%%</dd></div></dl>
+
+                <div class="case-study-content stardew-content">
+                    <section class="case-study-section"><h2>%%CMS_field008%%</h2><p>%%CMS_field009%%</p></section>
+
+                    <div class="stardew-split stardew-problem-layout">
+                        <section class="case-study-section"><p class="case-study-kicker">%%CMS_field010%%</p><h2>%%CMS_field011%%</h2><p>%%CMS_field012%%</p></section>
+                        <div class="stardew-context-images"><figure class="case-study-media"><img src="../%%CMS_field056%%" alt="%%CMS_field057%%" loading="lazy" decoding="async"></figure><figure class="case-study-media"><img src="../%%CMS_field058%%" alt="%%CMS_field059%%" loading="lazy" decoding="async"></figure></div>
+                    </div>
+
+                    <div class="stardew-section-group">
+                        <section class="case-study-section"><h2>%%CMS_field013%%</h2><p>%%CMS_field014%%</p></section>
+                        <div class="stardew-research-docs"><figure class="case-study-media"><img src="../%%CMS_field060%%" alt="%%CMS_field061%%" loading="lazy" decoding="async"></figure><figure class="case-study-media"><img src="../%%CMS_field062%%" alt="%%CMS_field063%%" loading="lazy" decoding="async"></figure></div>
+                        <section class="case-study-section"><p>%%CMS_field015%%</p></section>
+                        <figure class="case-study-media stardew-survey-results"><img src="../%%CMS_field064%%" alt="%%CMS_field065%%" loading="lazy" decoding="async"></figure>
+                    </div>
+
+                    <div class="stardew-section-group">
+                        <div class="stardew-split stardew-synthesis-layout">
+                            <section class="case-study-section"><p class="case-study-kicker">%%CMS_field016%%</p><h2>%%CMS_field017%%</h2><p>%%CMS_field018%%</p><p>%%CMS_field019%%</p></section>
+                            <figure class="case-study-media"><img src="../%%CMS_field066%%" alt="%%CMS_field067%%" loading="lazy" decoding="async"></figure>
+                        </div>
+                        <section class="case-study-section"><p>%%CMS_field020%%</p></section>
+                        <figure class="case-study-media"><img src="../%%CMS_field068%%" alt="%%CMS_field069%%" loading="lazy" decoding="async"></figure>
+                        <section class="case-study-section"><p>%%CMS_field021%%</p></section>
+                    </div>
+
+                    <div class="stardew-section-group">
+                        <section class="case-study-section"><h2>%%CMS_field022%%</h2></section>
+                        <div class="stardew-findings">
+                            <section><figure class="case-study-media"><img src="../%%CMS_field070%%" alt="%%CMS_field071%%" loading="lazy" decoding="async"></figure><div><blockquote>%%CMS_field023%%</blockquote><blockquote>%%CMS_field024%%</blockquote></div></section>
+                            <section><figure class="case-study-media"><img src="../%%CMS_field072%%" alt="%%CMS_field073%%" loading="lazy" decoding="async"></figure><div><blockquote>%%CMS_field025%%</blockquote><blockquote>%%CMS_field026%%</blockquote></div></section>
+                        </div>
+                    </div>
+
+                    <div class="stardew-section-group">
+                        <section class="case-study-section"><p class="case-study-kicker">%%CMS_field027%%</p><h2>%%CMS_field028%%</h2><p>%%CMS_field029%%</p></section>
+                        <div class="stardew-solution-group"><section class="case-study-section"><h2>%%CMS_field030%%</h2><p>%%CMS_field031%%</p></section><figure class="case-study-media stardew-item-share-feature"><img src="../%%CMS_field074%%" alt="%%CMS_field075%%" loading="lazy" decoding="async"></figure><ol class="stardew-image-captions"><li>%%CMS_field032%%</li><li>%%CMS_field033%%</li><li>%%CMS_field034%%</li></ol></div>
+                        <div class="stardew-solution-group"><section class="case-study-section"><h2>%%CMS_field035%%</h2><p>%%CMS_field036%%</p></section><figure class="case-study-media stardew-pigeon-feature"><img src="../%%CMS_field076%%" alt="%%CMS_field077%%" loading="lazy" decoding="async"></figure><ol class="stardew-image-captions stardew-image-captions-two"><li>%%CMS_field037%%</li><li>%%CMS_field038%%</li></ol></div>
+                    </div>
+
+                    <div class="stardew-section-group">
+                        <section class="case-study-section"><h2>%%CMS_field039%%</h2><p>%%CMS_field040%%</p></section>
+                        <div class="stardew-timing-feature"><h2>%%CMS_field041%%</h2><div class="stardew-timing-row"><figure class="case-study-media"><img src="../%%CMS_field078%%" alt="%%CMS_field079%%" loading="lazy" decoding="async"></figure><div class="stardew-timing-copy"><p>%%CMS_field042%%</p><div class="stardew-feature-callout"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span><p>%%CMS_field043%%</p></div></div></div></div>
+                        <div class="stardew-timing-feature stardew-pause-feature"><h2>%%CMS_field044%%</h2><div class="stardew-timing-row"><figure class="case-study-media"><img src="../%%CMS_field080%%" alt="%%CMS_field081%%" loading="lazy" decoding="async"></figure><div class="stardew-timing-copy"><p>%%CMS_field045%%</p><div class="stardew-feature-callout"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span><p>%%CMS_field046%%</p></div></div></div></div>
+                    </div>
+
+                    <div class="stardew-section-group">
+                        <section class="case-study-section"><h2 class="stardew-next-heading">%%CMS_field047%%</h2><p>%%CMS_field048%%</p></section>
+                        <ol class="case-study-steps stardew-next-steps"><li>%%CMS_field049%%</li><li>%%CMS_field050%%</li><li>%%CMS_field051%%</li></ol>
+                    </div>
+
+                    <section class="case-study-section"><h2>%%CMS_field052%%</h2><p>%%CMS_field053%%</p></section>
+                </div>
+            </article>
+            <footer class="case-study-footer">© 2026 Zejun Li · This portfolio is inspired by Google Drive’s interaction patterns and Material Design. It is not affiliated with Google.</footer>
+        </main>
+    </div>
+    <script src="../js/data.js?v=20261127-2"></script>
+    <script src="../js/shared.js?v=20261116-1"></script>
+    <script src="../js/case-study.js?v=20261116-1"></script>
+</body>
+</html>

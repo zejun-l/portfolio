@@ -19,3 +19,9 @@ The resume is stored at `assets/Li, Zejun Resume.pdf`; replacing that file updat
 Optional browser checks use Playwright, pngjs, and pixelmatch (available in the Codex runtime). With these packages on `NODE_PATH`, run `node scripts/browser-check.cjs`. To compare appearance and visible text, first capture baselines with `node scripts/browser-check.cjs /absolute/path/to/baselines --record`, then run the same command without `--record`. Baselines belong outside the repository. The checks cover desktop/mobile, both themes, direct routes, and resume downloads. External fonts are blocked for reproducible comparisons; bitmap images and PDF viewers are masked to avoid image-decoding and animation noise while still comparing their layout bounds. Image assets are unchanged by this refactor.
 
 The Snap Finance password screen is a client-side gate on a static site. Actual access control would require authenticated hosting or a backend that withholds the protected HTML and assets.
+
+## Pages CMS editing
+
+Open https://app.pagescms.org/ and select the repository and branch. The root .pages.yml configures the profile, project cards, existing case study text, image paths and captions. The CMS changes data.json and cms/case-studies/*.json; the HTML templates live in cms/templates and the build script renders them. Do not edit generated case-study index.html files directly. To change a layout, edit its template. To add or delete a project, update the layout/template and field configuration as well as project data.
+
+Before publishing, in GitHub Settings > Pages select GitHub Actions as the source. The Publish portfolio workflow builds and checks the site on each main-branch push and deploys the artifact. The existing client-side Snap Finance password gate is unchanged and is not true access control. The public repository still exposes its source.

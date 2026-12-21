@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base href="../">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Counter-Strike 2 game UX study by Zejun Li.">
+    <title>Counter-Strike 2: A Game UX Study — Zejun Li</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+    <link rel="stylesheet" href="../css/case-study.css?v=20260812-3">
+</head>
+<body class="case-study-body cs2-case-study">
+    <header class="top-bar"><a class="top-bar-branding" href="../">Zejun Li</a><button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode"></button></header>
+    <div class="case-study-shell">
+        <main class="case-study-main">
+            <a class="case-study-back" href="../projects/"><span class="material-symbols-outlined">arrow_back</span>Go Back</a>
+            <article>
+                <header class="case-study-hero"><h1>%%CMS_field001%%</h1></header>
+                <figure class="case-study-cover-image"><img src="../%%CMS_field066%%" alt="%%CMS_field067%%" loading="eager" decoding="async" fetchpriority="high"></figure>
+                <div class="case-study-content">
+                    <section class="case-study-section"><h2>%%CMS_field002%%</h2><p>%%CMS_field003%%</p></section>
+
+                    <section class="case-study-section"><h2>%%CMS_field004%%</h2><p>%%CMS_field005%%</p><p>%%CMS_field006%%</p><p>%%CMS_field007%%</p><p>%%CMS_field008%%</p></section>
+
+                    <section class="case-study-section"><h2>%%CMS_field009%%</h2><p>%%CMS_field010%%</p><p>%%CMS_field011%%</p></section>
+                    <div class="case-study-loop"><p>%%CMS_field012%%</p><p>%%CMS_field013%%</p><p>%%CMS_field014%%</p></div>
+                    <figure class="case-study-media"><img src="../%%CMS_field068%%" alt="%%CMS_field069%%" loading="lazy" decoding="async"></figure>
+                    <p class="case-study-credit">%%CMS_field015%%</p>
+                    <section class="case-study-section"><p>%%CMS_field016%%</p><p>%%CMS_field017%%</p></section>
+
+                    <section class="case-study-section"><h2>%%CMS_field018%%</h2><p>%%CMS_field019%%</p><p>%%CMS_field020%%</p><p>%%CMS_field021%%</p><p>%%CMS_field022%%</p><p>%%CMS_field023%%</p></section>
+                    <figure class="case-study-media"><img src="../%%CMS_field070%%" alt="%%CMS_field071%%" loading="lazy" decoding="async"></figure>
+                    <section class="case-study-section"><p>%%CMS_field024%%</p></section>
+
+                    <section class="case-study-section"><h2 class="case-study-kicker cs2-section-heading">%%CMS_field025%%</h2><p>%%CMS_field026%%</p></section>
+
+                    <section class="case-study-section"><h2>%%CMS_field027%%</h2><blockquote class="case-study-heuristic">%%CMS_field028%%</blockquote><p>%%CMS_field029%%</p></section>
+                    <figure class="case-study-media"><img src="../%%CMS_field072%%" alt="%%CMS_field073%%" loading="lazy" decoding="async"></figure>
+                    <section class="case-study-section"><p>%%CMS_field030%%</p></section>
+
+                    <section class="case-study-section"><h2>%%CMS_field031%%</h2><blockquote class="case-study-heuristic">%%CMS_field032%%</blockquote><p>%%CMS_field033%%</p></section>
+                    <figure class="case-study-media"><img src="../%%CMS_field074%%" alt="%%CMS_field075%%" loading="lazy" decoding="async"></figure>
+                    <section class="case-study-section"><p>%%CMS_field034%%</p></section>
+
+                    <section class="case-study-section"><h2>%%CMS_field035%%</h2><blockquote class="case-study-heuristic">%%CMS_field036%%</blockquote><p>%%CMS_field037%%</p></section>
+                    <figure class="case-study-media"><img src="../%%CMS_field076%%" alt="%%CMS_field077%%" loading="lazy" decoding="async"></figure>
+                    <section class="case-study-section"><p>%%CMS_field038%%</p></section>
+
+                    <section class="case-study-section"><h2 class="case-study-kicker cs2-section-heading">%%CMS_field039%%</h2><p>%%CMS_field040%%</p><p>%%CMS_field041%%</p><p>%%CMS_field042%%</p></section>
+
+                    <section class="case-study-section"><p class="case-study-kicker">%%CMS_field043%%</p><p>%%CMS_field044%%</p></section>
+
+                    <section class="case-study-section"><blockquote class="case-study-heuristic">%%CMS_field045%%</blockquote><p>%%CMS_field046%%</p><p>%%CMS_field047%%</p><p>%%CMS_field048%%</p></section>
+                    <figure class="case-study-media"><img src="../%%CMS_field078%%" alt="%%CMS_field079%%" loading="lazy" decoding="async"></figure>
+                    <p class="case-study-credit">%%CMS_field049%%</p>
+
+                    <section class="case-study-section"><blockquote class="case-study-heuristic">%%CMS_field050%%</blockquote><p>%%CMS_field051%%</p><p>%%CMS_field052%%</p></section>
+                    <figure class="case-study-media"><img src="../%%CMS_field080%%" alt="%%CMS_field081%%" loading="lazy" decoding="async"></figure>
+
+                    <section class="case-study-section"><blockquote class="case-study-heuristic">%%CMS_field053%%</blockquote><p>%%CMS_field054%%</p><p>%%CMS_field055%%</p></section>
+                    <figure class="case-study-media"><img src="../%%CMS_field082%%" alt="%%CMS_field083%%" loading="lazy" decoding="async"></figure>
+                    <section class="case-study-section"><p>%%CMS_field056%%</p><p>%%CMS_field057%%</p></section>
+
+                    <section class="case-study-section"><p class="case-study-kicker">%%CMS_field058%%</p><p>%%CMS_field059%%</p></section>
+                    <div class="case-study-recommendations"><section><span>1</span><h2>%%CMS_field060%%</h2><p>%%CMS_field061%%</p></section><section><span>2</span><h2>%%CMS_field062%%</h2><p>%%CMS_field063%%</p></section></div>
+
+                    <section class="case-study-section"><p class="case-study-kicker">%%CMS_field064%%</p><p>%%CMS_field065%%</p></section>
+                </div>
+            </article>
+            <footer class="case-study-footer">© 2026 Zejun Li · This portfolio is inspired by Google Drive’s interaction patterns and Material Design. It is not affiliated with Google.</footer>
+        </main>
+    </div>
+    <script src="../js/data.js?v=20261127-2"></script>
+    <script src="../js/shared.js?v=20261116-1"></script>
+    <script src="../js/case-study.js?v=20261116-1"></script>
+</body>
+</html>
