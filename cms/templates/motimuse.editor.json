@@ -1,0 +1,847 @@
+{
+  "name": "motimuse",
+  "label": "MotiMuse",
+  "type": "file",
+  "path": "cms/case-studies/motimuse.json",
+  "fields": [
+    {
+      "name": "overview",
+      "label": "Project overview",
+      "type": "object",
+      "fields": [
+        {
+          "name": "field001",
+          "label": "Case study title",
+          "type": "string"
+        },
+        {
+          "name": "field060",
+          "label": "Image — MotiMuse cover slide",
+          "type": "image",
+          "options": {
+            "media": "images"
+          },
+          "required": true
+        },
+        {
+          "name": "field061",
+          "label": "Image description — MotiMuse cover slide",
+          "type": "string"
+        },
+        {
+          "name": "field002",
+          "label": "MotiMuse: Music Practice App · dt 1",
+          "type": "string"
+        },
+        {
+          "name": "field003",
+          "label": "MotiMuse: Music Practice App · dd 2",
+          "type": "string"
+        },
+        {
+          "name": "field004",
+          "label": "MotiMuse: Music Practice App · dt 3",
+          "type": "string"
+        },
+        {
+          "name": "field005",
+          "label": "MotiMuse: Music Practice App · dd 4",
+          "type": "string"
+        },
+        {
+          "name": "field006",
+          "label": "MotiMuse: Music Practice App · dt 5",
+          "type": "string"
+        },
+        {
+          "name": "field007",
+          "label": "MotiMuse: Music Practice App · dd 6",
+          "type": "string"
+        }
+      ],
+      "description": "[View published case study](https://zejun-l.github.io/portfolio/projects/motimuse/). The title and cover retain their existing layout."
+    },
+    {
+      "name": "sections",
+      "label": "Case study sections",
+      "type": "block",
+      "list": {
+        "collapsible": {
+          "collapsed": true,
+          "summary": "{name}"
+        }
+      },
+      "blocks": [
+        {
+          "name": "section",
+          "component": "cms_section"
+        },
+        {
+          "name": "layout01",
+          "label": "Layout: About",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout02",
+          "label": "Layout: The problem",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout03",
+          "label": "Layout: Solution",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field062",
+              "label": "Image — MotiMuse login screen",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field063",
+              "label": "Image description — MotiMuse login screen",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout04",
+          "label": "Layout: Discovery",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field064",
+              "label": "Image — MotiMuse thematic analysis affinity map",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field065",
+              "label": "Image description — MotiMuse thematic analysis affinity map",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content02",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content03",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content04Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content04Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content04",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout05",
+          "label": "Layout: Competitive analysis",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field066",
+              "label": "Image — MotiMuse competitive analysis",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field067",
+              "label": "Image description — MotiMuse competitive analysis",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout06",
+          "label": "Layout: Wireframing",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field068",
+              "label": "Image — MotiMuse user flow",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field069",
+              "label": "Image description — MotiMuse user flow",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout07",
+          "label": "Layout: Low-fidelity wireframes",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field070",
+              "label": "Image — MotiMuse low-fidelity wireframes, part one",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field071",
+              "label": "Image description — MotiMuse low-fidelity wireframes, part one",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field072",
+              "label": "Image — MotiMuse low-fidelity wireframes, part two",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field073",
+              "label": "Image description — MotiMuse low-fidelity wireframes, part two",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field074",
+              "label": "Image — MotiMuse low-fidelity wireframes, part three",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field075",
+              "label": "Image description — MotiMuse low-fidelity wireframes, part three",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout08",
+          "label": "Layout: Final designs",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content02",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field076",
+              "label": "Image — MotiMuse practice dashboard",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field077",
+              "label": "Image description — MotiMuse practice dashboard",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field078",
+              "label": "Image — MotiMuse practice streak screen",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field079",
+              "label": "Image description — MotiMuse practice streak screen",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content03",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field080",
+              "label": "Image — Select an avatar egg",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field081",
+              "label": "Image description — Select an avatar egg",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field082",
+              "label": "Image — Hatch and name an avatar egg",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field083",
+              "label": "Image description — Hatch and name an avatar egg",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content04Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content04Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content04",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field084",
+              "label": "Image — MotiMuse avatar shop",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field085",
+              "label": "Image description — MotiMuse avatar shop",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content05Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content05Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content05",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field086",
+              "label": "Image — MotiMuse practice warning",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field087",
+              "label": "Image description — MotiMuse practice warning",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field088",
+              "label": "Image — MotiMuse AI listening screen",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field089",
+              "label": "Image description — MotiMuse AI listening screen",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout09",
+          "label": "Layout: Additional features",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content02",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field090",
+              "label": "Image — Student time-limit experience",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field091",
+              "label": "Image description — Student time-limit experience",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field092",
+              "label": "Image — Parent time-limit controls",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field093",
+              "label": "Image description — Parent time-limit controls",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content03",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field094",
+              "label": "Image — Parent progress dashboard",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field095",
+              "label": "Image description — Parent progress dashboard",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field096",
+              "label": "Image — Teacher progress dashboard",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field097",
+              "label": "Image description — Teacher progress dashboard",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout10",
+          "label": "Layout: Prototype",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field098",
+              "label": "Image — MotiMuse prototype login screen",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field099",
+              "label": "Image description — MotiMuse prototype login screen",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout11",
+          "label": "Layout: Next steps",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field055",
+              "label": "Next steps · List item 2",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            },
+            {
+              "name": "field056",
+              "label": "Next steps · List item 3",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            },
+            {
+              "name": "field057",
+              "label": "Next steps · List item 4",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            }
+          ]
+        },
+        {
+          "name": "layout12",
+          "label": "Layout: Wrapping it up",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        }
+      ],
+      "description": "Drag sections to reorder; add a new section with its own content blocks. Existing layouts retain their custom styling."
+    }
+  ]
+}

@@ -1,12 +1,60 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile, readdir } from 'node:fs/promises';
+
+import { escapeText, escapeAttr, renderField, renderSections } from './render-cms.mjs';
+
 const source = new URL('../data.json', import.meta.url);
 const target = new URL('../js/data.js', import.meta.url);
 const data = JSON.parse(await readFile(source, 'utf8'));
+const originalProjects = [...data.projects];
+const newCases = [];
+const casesDir = new URL('../cms/new-case-studies/', import.meta.url);
+const entries = await readdir(casesDir).catch(error => { if(error.code==='ENOENT')return []; throw error; });
+const slugs = new Set(originalProjects.map(p=>p.url.split('/').filter(Boolean).pop()));
+const ids = new Set(originalProjects.map(p=>p.id));
+for (const file of entries.filter(name => name.endsWith('.json')).sort()) {
+    const slug=file.slice(0,-5);
+    if(!/^[a-z0-9-]+$/.test(slug) || slugs.has(slug))throw new Error('Duplicate or invalid case study URL: '+slug);
+    slugs.add(slug);
+    const study=JSON.parse(await readFile(new URL(file,casesDir),'utf8'));
+    if(!study.title?.trim() || !study.description?.trim())throw new Error('New case studies need a title and description: '+slug);
+    const cover=String(study.cover??'').replace(/^\/+/, '');
+    renderField(cover,'image','cover');
+    let id=100000+Array.from(slug).reduce((acc,c)=>(Math.imul(acc,31)+c.charCodeAt(0))>>>0,0);
+    if(ids.has(id))throw new Error('Project ID collision: '+slug);
+    ids.add(id);
+    const project={id,title:study.title,url:'projects/'+slug+'/',description:study.description,date:study.date||'',status:study.status||'Completed',tags:study.tags||[],role:study.role||'',teamSize:study.teamSize||'',timeline:study.timeline||'',image:cover,fullDescription:study.description,searchKeywords:[study.title,study.description,...(study.tags||[])].join(' '),suggestionOrder:Math.max(0,...data.projects.map(p=>p.suggestionOrder||0))+1};
+    data.projects.push(project);newCases.push({slug,study,project});
+}
 const output = '// Generated from data.json by scripts/build-data.mjs. Do not edit directly.\nwindow.PORTFOLIO_DATA = ' + JSON.stringify(data) + ';\n';
 const index = (await readFile(new URL('../index.html', import.meta.url), 'utf8')).replace(/\r\n/g, '\n');
 const outputs = new Map([[target, output]]);
 for (const route of ['projects', 'about', 'resume']) {
     outputs.set(new URL(`../${route}/index.html`, import.meta.url), index.replace('<head>', '<head>\n    <base href="../">'));
+}
+for (const project of originalProjects) {
+    const slug = project.url.split('/').filter(Boolean).pop();
+    const template = new URL('../cms/templates/' + slug + '.html.txt', import.meta.url);
+    const fieldSpec = new URL('../cms/templates/' + slug + '.fields.json', import.meta.url);
+    const contentFile = new URL('../cms/case-studies/' + slug + '.json', import.meta.url);
+    const sections = JSON.parse(await readFile(contentFile, 'utf8'));
+    const specs = JSON.parse(await readFile(fieldSpec, 'utf8'));
+    const page = await readFile(template, 'utf8');
+    const layoutFile = new URL('../cms/templates/' + slug + '.layouts.json', import.meta.url);
+    const metadata = JSON.parse(await readFile(layoutFile, 'utf8'));
+    const html = page.replace(/%%CMS_SECTIONS%%/g, () => renderSections(sections.sections, metadata, specs))
+        .replace(/%%CMS_(field\d+)%%/g, (_, id) => renderField(sections.overview?.[id], specs[id], id));
+    outputs.set(new URL('../' + project.url + 'index.html', import.meta.url), html.replace(/\r\n/g, '\n'));
+}
+for (const {slug,study,project} of newCases) {
+    const template = await readFile(new URL('../cms/templates/new-case-study.html.txt', import.meta.url),'utf8');
+    const meta = [['Role',study.role],['Team Size',study.teamSize],['Timeline',study.timeline]].filter(([,v])=>v);
+    const replacements = {
+        TITLE: escapeText(study.title), DESCRIPTION: escapeAttr(study.description), COVER: renderField(project.image,'image','cover'), ALT: escapeAttr(study.coverAlt||study.title),
+        META: meta.length?'<dl class="case-study-meta">'+meta.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+escapeText(value)+'</dd></div>').join('')+'</dl>':'',
+        SECTIONS: renderSections(study.sections)
+    };
+    const html=template.replace(/%%(TITLE|DESCRIPTION|COVER|ALT|META|SECTIONS)%%/g,(_,key)=>replacements[key]);
+    outputs.set(new URL('../projects/'+slug+'/index.html',import.meta.url),html.replace(/\r\n/g,'\n'));
 }
 for (const [file, content] of outputs) {
     if (process.argv.includes('--check')) {

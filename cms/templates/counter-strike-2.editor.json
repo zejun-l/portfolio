@@ -1,0 +1,787 @@
+{
+  "name": "counter-strike-2",
+  "label": "Counter-Strike 2 Game UX Study",
+  "type": "file",
+  "path": "cms/case-studies/counter-strike-2.json",
+  "fields": [
+    {
+      "name": "overview",
+      "label": "Project overview",
+      "type": "object",
+      "fields": [
+        {
+          "name": "field001",
+          "label": "Case study title",
+          "type": "string"
+        },
+        {
+          "name": "field066",
+          "label": "Image — Counter-Strike 2 gameplay",
+          "type": "image",
+          "options": {
+            "media": "images"
+          },
+          "required": true
+        },
+        {
+          "name": "field067",
+          "label": "Image description — Counter-Strike 2 gameplay",
+          "type": "string"
+        }
+      ],
+      "description": "[View published case study](https://zejun-l.github.io/portfolio/projects/counter-strike-2/). The title and cover retain their existing layout."
+    },
+    {
+      "name": "sections",
+      "label": "Case study sections",
+      "type": "block",
+      "list": {
+        "collapsible": {
+          "collapsed": true,
+          "summary": "{name}"
+        }
+      },
+      "blocks": [
+        {
+          "name": "section",
+          "component": "cms_section"
+        },
+        {
+          "name": "layout01",
+          "label": "Layout: About",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout02",
+          "label": "Layout: Why Counter-Strike 2?",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout03",
+          "label": "Layout: Core Gameplay Loop",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout04",
+          "label": "Layout: Case study loop",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout05",
+          "label": "Layout: Counter-Strike 2 core gameplay loop",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field068",
+              "label": "Image — Counter-Strike 2 core gameplay loop",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field069",
+              "label": "Image description — Counter-Strike 2 core gameplay loop",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout06",
+          "label": "Layout: Case study credit",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout07",
+          "label": "Layout: Case study section",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout08",
+          "label": "Layout: Monetization Model",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout09",
+          "label": "Layout: Counter-Strike 2 in-game store",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field070",
+              "label": "Image — Counter-Strike 2 in-game store",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field071",
+              "label": "Image description — Counter-Strike 2 in-game store",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout10",
+          "label": "Layout: Case study section",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout11",
+          "label": "Layout: Usability heuristics",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout12",
+          "label": "Layout: Visibility of System Status",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout13",
+          "label": "Layout: Counter-Strike 2 heads-up display showing …",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field072",
+              "label": "Image — Counter-Strike 2 heads-up display showing player status",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field073",
+              "label": "Image description — Counter-Strike 2 heads-up display showing player status",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout14",
+          "label": "Layout: Case study section",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout15",
+          "label": "Layout: Match Between System and Real World",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout16",
+          "label": "Layout: Counter-Strike 2 weapon inventory",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field074",
+              "label": "Image — Counter-Strike 2 weapon inventory",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field075",
+              "label": "Image description — Counter-Strike 2 weapon inventory",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout17",
+          "label": "Layout: Case study section",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout18",
+          "label": "Layout: Recognition Rather Than Recall",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout19",
+          "label": "Layout: Counter-Strike 2 buy menu with visible con…",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field076",
+              "label": "Image — Counter-Strike 2 buy menu with visible controls",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field077",
+              "label": "Image description — Counter-Strike 2 buy menu with visible controls",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout20",
+          "label": "Layout: Case study section",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout21",
+          "label": "Layout: A different lens",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout22",
+          "label": "Layout: Case study section",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout23",
+          "label": "Layout: Case study section",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout24",
+          "label": "Layout: Comparison of controls in similar first-pe…",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field078",
+              "label": "Image — Comparison of controls in similar first-person shooters",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field079",
+              "label": "Image description — Comparison of controls in similar first-person shooters",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout25",
+          "label": "Layout: Case study credit",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout26",
+          "label": "Layout: Case study section",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout27",
+          "label": "Layout: Counter-Strike 2 game mode options",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field080",
+              "label": "Image — Counter-Strike 2 game mode options",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field081",
+              "label": "Image description — Counter-Strike 2 game mode options",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout28",
+          "label": "Layout: Case study section",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout29",
+          "label": "Layout: Counter-Strike 2 customizable practice mod…",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field082",
+              "label": "Image — Counter-Strike 2 customizable practice mode",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field083",
+              "label": "Image description — Counter-Strike 2 customizable practice mode",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout30",
+          "label": "Layout: Case study section",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout31",
+          "label": "Layout: Case study section",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout32",
+          "label": "Layout: Improved onboarding",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content02",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout33",
+          "label": "Layout: Case study section",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        }
+      ],
+      "description": "Drag sections to reorder; add a new section with its own content blocks. Existing layouts retain their custom styling."
+    }
+  ]
+}

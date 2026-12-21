@@ -1,0 +1,577 @@
+{
+  "layouts": {
+    "layout01": {
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout02": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout03": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout04": {
+      "html": "\n                    <div class=\"case-study-loop\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</div>"
+    },
+    "layout05": {
+      "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field068%%\" alt=\"%%CMS_field069%%\" loading=\"lazy\" decoding=\"async\"></figure>"
+    },
+    "layout06": {
+      "html": "\n                    %%CMS_LIST_content01%%"
+    },
+    "layout07": {
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout08": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout09": {
+      "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field070%%\" alt=\"%%CMS_field071%%\" loading=\"lazy\" decoding=\"async\"></figure>"
+    },
+    "layout10": {
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout11": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout12": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout13": {
+      "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field072%%\" alt=\"%%CMS_field073%%\" loading=\"lazy\" decoding=\"async\"></figure>"
+    },
+    "layout14": {
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout15": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout16": {
+      "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field074%%\" alt=\"%%CMS_field075%%\" loading=\"lazy\" decoding=\"async\"></figure>"
+    },
+    "layout17": {
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout18": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout19": {
+      "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field076%%\" alt=\"%%CMS_field077%%\" loading=\"lazy\" decoding=\"async\"></figure>"
+    },
+    "layout20": {
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout21": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout22": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+    },
+    "layout23": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+    },
+    "layout24": {
+      "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field078%%\" alt=\"%%CMS_field079%%\" loading=\"lazy\" decoding=\"async\"></figure>"
+    },
+    "layout25": {
+      "html": "\n                    %%CMS_LIST_content01%%"
+    },
+    "layout26": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+    },
+    "layout27": {
+      "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field080%%\" alt=\"%%CMS_field081%%\" loading=\"lazy\" decoding=\"async\"></figure>"
+    },
+    "layout28": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+    },
+    "layout29": {
+      "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field082%%\" alt=\"%%CMS_field083%%\" loading=\"lazy\" decoding=\"async\"></figure>"
+    },
+    "layout30": {
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout31": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+    },
+    "layout32": {
+      "html": "\n                    <div class=\"case-study-recommendations\"><section><span>1</span>%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section><section><span>2</span>%%CMS_DIRECT_content02Heading%%%%CMS_DIRECT_content02Body%%%%CMS_LIST_content02%%</section></div>"
+    },
+    "layout33": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+    }
+  },
+  "variants": {
+    "field002": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field003": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field004": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field005": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field006": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field007": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field008": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field009": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field010": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field011": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field012": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field013": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field014": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field015": {
+      "html": "<p class=\"case-study-credit\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field016": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field017": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field018": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field019": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field020": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field021": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field022": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field023": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field024": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field025": {
+      "html": "<h2 class=\"case-study-kicker cs2-section-heading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field026": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field027": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field028": {
+      "html": "<blockquote class=\"case-study-heuristic\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field029": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field030": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field031": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field032": {
+      "html": "<blockquote class=\"case-study-heuristic\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field033": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field034": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field035": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field036": {
+      "html": "<blockquote class=\"case-study-heuristic\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field037": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field038": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field039": {
+      "html": "<h2 class=\"case-study-kicker cs2-section-heading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field040": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field041": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field042": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field043": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field044": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field045": {
+      "html": "<blockquote class=\"case-study-heuristic\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field046": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field047": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field048": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field049": {
+      "html": "<p class=\"case-study-credit\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field050": {
+      "html": "<blockquote class=\"case-study-heuristic\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field051": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field052": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field053": {
+      "html": "<blockquote class=\"case-study-heuristic\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field054": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field055": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field056": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field057": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field058": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field059": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field060": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field061": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field062": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field063": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field064": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field065": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    }
+  },
+  "direct": {
+    "layout01": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout02": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout03": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout04": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout05": {},
+    "layout06": {},
+    "layout07": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout08": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout09": {},
+    "layout10": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout11": {
+      "name": {
+        "kind": "text",
+        "html": "<h2 class=\"case-study-kicker cs2-section-heading\">%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout12": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      }
+    },
+    "layout13": {},
+    "layout14": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout15": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      }
+    },
+    "layout16": {},
+    "layout17": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout18": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      }
+    },
+    "layout19": {},
+    "layout20": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout21": {
+      "name": {
+        "kind": "text",
+        "html": "<h2 class=\"case-study-kicker cs2-section-heading\">%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout22": {},
+    "layout23": {},
+    "layout24": {},
+    "layout25": {},
+    "layout26": {},
+    "layout27": {},
+    "layout28": {},
+    "layout29": {},
+    "layout30": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout31": {},
+    "layout32": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      },
+      "content02Heading": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content02Body": {
+        "kind": "rich"
+      }
+    },
+    "layout33": {}
+  }
+}

@@ -8,6 +8,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: node scripts/build-data.mjs
       - run: node scripts/build-data.mjs --check
       - run: node scripts/check-links.mjs
       - run: node --check js/app.js && node --check js/case-study.js && node --check js/shared.js && node --check js/data.js

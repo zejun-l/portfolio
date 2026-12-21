@@ -1,0 +1,636 @@
+{
+  "name": "um-gpt",
+  "label": "U-M GPT",
+  "type": "file",
+  "path": "cms/case-studies/um-gpt.json",
+  "fields": [
+    {
+      "name": "overview",
+      "label": "Project overview",
+      "type": "object",
+      "fields": [
+        {
+          "name": "field001",
+          "label": "Case study title",
+          "type": "string"
+        },
+        {
+          "name": "field034",
+          "label": "Image — U-M GPT redesign cover slide",
+          "type": "image",
+          "options": {
+            "media": "images"
+          },
+          "required": true
+        },
+        {
+          "name": "field035",
+          "label": "Image description — U-M GPT redesign cover slide",
+          "type": "string"
+        },
+        {
+          "name": "field002",
+          "label": "U-M GPT Redesign · dt 1",
+          "type": "string"
+        },
+        {
+          "name": "field003",
+          "label": "U-M GPT Redesign · dd 2",
+          "type": "string"
+        },
+        {
+          "name": "field004",
+          "label": "U-M GPT Redesign · dt 3",
+          "type": "string"
+        },
+        {
+          "name": "field005",
+          "label": "U-M GPT Redesign · dd 4",
+          "type": "string"
+        },
+        {
+          "name": "field006",
+          "label": "U-M GPT Redesign · dt 5",
+          "type": "string"
+        },
+        {
+          "name": "field007",
+          "label": "U-M GPT Redesign · dd 6",
+          "type": "string"
+        }
+      ],
+      "description": "[View published case study](https://zejun-l.github.io/portfolio/projects/um-gpt/). The title and cover retain their existing layout."
+    },
+    {
+      "name": "sections",
+      "label": "Case study sections",
+      "type": "block",
+      "list": {
+        "collapsible": {
+          "collapsed": true,
+          "summary": "{name}"
+        }
+      },
+      "blocks": [
+        {
+          "name": "section",
+          "component": "cms_section"
+        },
+        {
+          "name": "layout01",
+          "label": "Layout: About",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout02",
+          "label": "Layout: The problem",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout03",
+          "label": "Layout: Original U-M GPT interface",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field036",
+              "label": "Image — Original U-M GPT interface",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field037",
+              "label": "Image description — Original U-M GPT interface",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout04",
+          "label": "Layout: Wireframing",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field038",
+              "label": "Image — Eight sketches of possible U-M GPT features",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field039",
+              "label": "Image description — Eight sketches of possible U-M GPT features",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content02",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field040",
+              "label": "Image — Split-screen feature task flow",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field041",
+              "label": "Image description — Split-screen feature task flow",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout05",
+          "label": "Layout: Low-fidelity wireframes",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout06",
+          "label": "Layout: Low-fidelity wireframes for three feature …",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field042",
+              "label": "Image — Low-fidelity wireframes for three feature ideas",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field043",
+              "label": "Image description — Low-fidelity wireframes for three feature ideas",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout07",
+          "label": "Layout: Desktop bookmark dropdown wireframe",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field044",
+              "label": "Image — Desktop bookmark dropdown wireframe",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field045",
+              "label": "Image description — Desktop bookmark dropdown wireframe",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field046",
+              "label": "Image — Desktop save to folder wireframe",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field047",
+              "label": "Image description — Desktop save to folder wireframe",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field048",
+              "label": "Image — Desktop successful bookmark confirmation wireframe",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field049",
+              "label": "Image description — Desktop successful bookmark confirmation wireframe",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field050",
+              "label": "Image — Desktop view bookmarks wireframe",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field051",
+              "label": "Image description — Desktop view bookmarks wireframe",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field052",
+              "label": "Image — Desktop folder contents wireframe",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field053",
+              "label": "Image description — Desktop folder contents wireframe",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout08",
+          "label": "Layout: Mobile bookmark dropdown wireframe",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field054",
+              "label": "Image — Mobile bookmark dropdown wireframe",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field055",
+              "label": "Image description — Mobile bookmark dropdown wireframe",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field056",
+              "label": "Image — Mobile save to folder wireframe",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field057",
+              "label": "Image description — Mobile save to folder wireframe",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field058",
+              "label": "Image — Mobile sidebar navigation wireframe",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field059",
+              "label": "Image description — Mobile sidebar navigation wireframe",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field060",
+              "label": "Image — Mobile view bookmarks wireframe",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field061",
+              "label": "Image description — Mobile view bookmarks wireframe",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field062",
+              "label": "Image — Mobile folder contents wireframe",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field063",
+              "label": "Image description — Mobile folder contents wireframe",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout09",
+          "label": "Layout: Usability testing",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout10",
+          "label": "Layout: Final designs",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout11",
+          "label": "Layout: High-fidelity U-M GPT desktop screens",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
+            {
+              "name": "field064",
+              "label": "Image — High-fidelity U-M GPT desktop screens",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field065",
+              "label": "Image description — High-fidelity U-M GPT desktop screens",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field066",
+              "label": "Image — High-fidelity U-M GPT mobile screens",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field067",
+              "label": "Image description — High-fidelity U-M GPT mobile screens",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout12",
+          "label": "Layout: Prototype",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field068",
+              "label": "Image — U-M GPT desktop prototype mockup",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field069",
+              "label": "Image description — U-M GPT desktop prototype mockup",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field070",
+              "label": "Image — U-M GPT mobile prototype mockup",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field071",
+              "label": "Image description — U-M GPT mobile prototype mockup",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout13",
+          "label": "Layout: Wrapping it up",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        }
+      ],
+      "description": "Drag sections to reorder; add a new section with its own content blocks. Existing layouts retain their custom styling."
+    }
+  ]
+}

@@ -19,3 +19,32 @@ The resume is stored at `assets/Li, Zejun Resume.pdf`; replacing that file updat
 Optional browser checks use Playwright, pngjs, and pixelmatch (available in the Codex runtime). With these packages on `NODE_PATH`, run `node scripts/browser-check.cjs`. To compare appearance and visible text, first capture baselines with `node scripts/browser-check.cjs /absolute/path/to/baselines --record`, then run the same command without `--record`. Baselines belong outside the repository. The checks cover desktop/mobile, both themes, direct routes, and resume downloads. External fonts are blocked for reproducible comparisons; bitmap images and PDF viewers are masked to avoid image-decoding and animation noise while still comparing their layout bounds. Image assets are unchanged by this refactor.
 
 The Snap Finance password screen is a client-side gate on a static site. Actual access control would require authenticated hosting or a backend that withholds the protected HTML and assets.
+
+## Pages CMS editing
+
+Use https://app.pagescms.org/github/zejun-l/portfolio/main after the CMS setup has been merged and publishing has been enabled.
+
+- Open **Case studies** and choose an existing project. Its overview has fixed title/cover/metadata controls. Its sections are reorderable and removable. Within existing custom layouts, content blocks can be added, moved and removed in the editable regions. Specialized grids and cards retain their authored HTML and their image/content fields.
+- Use **New flexible section** to add sections containing any mixture of standard blocks. Drag handles reorder items, trash removes them. Collapse sections while navigating.
+- In **Case studies → Create case studies**, create an entry to publish a new standard-layout portfolio case study. Enter its title, summary, cover, and metadata, then build its sections with the same blocks. A project card, search entry, and page are generated automatically. The filename determines its stable URL; renaming is disabled deliberately.
+- Open a section using its editable heading summary. The heading and optional label are direct fields at the top, and ordinary prose is in a unified Body editor. Use Enter for more paragraphs or type / to insert headings, lists, quotes, images, and shortcuts. Expand Additional blocks only when you need separate drag-and-drop positioning. The hosted Pages CMS block-type picker itself is not configurable. Use image pickers and meaningful alt text.
+- Save commits to the selected GitHub branch. On main, the Publish portfolio workflow builds and deploys the site. There is no direct in-page preview; open the published case study after the build completes. Review changes on a separate branch when necessary.
+
+### Custom designs and maintenance
+
+Current case studies retain individual authored layouts. CMS content is in cms/case-studies; layout templates, registered original element variants and editor definitions are in cms/templates. Shared reusable field components are in cms/config-base.json. Run node scripts/sync-cms-config.mjs after editing these schemas.
+
+For a future fully custom HTML layout (not necessary for standard case studies), add its metadata to data.json, create projects/<slug>/index.html with an article and a .case-study-content container, then run:
+
+```sh
+node scripts/add-case-study.mjs <slug>
+python scripts/convert-case-study.py <slug>
+python scripts/simplify-cms-editor.py <slug>
+node scripts/sync-cms-config.mjs
+node scripts/build-data.mjs
+node scripts/check-links.mjs
+```
+
+The converters refuse to overwrite an already registered layout. Existing special layouts retain their individual styling and some fixed structural fields. To alter their fundamental grid or interactive markup, edit the custom template; this CMS is not a drag-and-drop canvas designer.
+
+Before publishing, select **GitHub Actions** as Source in GitHub Settings > Pages. The workflow publishes only the built static site files. The Snap Finance client-side password gate is unchanged and is not real access control; the public repository still exposes its source.

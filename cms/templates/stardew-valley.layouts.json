@@ -1,0 +1,374 @@
+{
+  "layouts": {
+    "layout01": {
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    },
+    "layout02": {
+      "html": "\n\n                    <div class=\"stardew-split stardew-problem-layout\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                        <div class=\"stardew-context-images\"><figure class=\"case-study-media\"><img src=\"../%%CMS_field056%%\" alt=\"%%CMS_field057%%\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"case-study-media\"><img src=\"../%%CMS_field058%%\" alt=\"%%CMS_field059%%\" loading=\"lazy\" decoding=\"async\"></figure></div>\n                    </div>"
+    },
+    "layout03": {
+      "html": "\n\n                    <div class=\"stardew-section-group\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                        <div class=\"stardew-research-docs\"><figure class=\"case-study-media\"><img src=\"../%%CMS_field060%%\" alt=\"%%CMS_field061%%\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"case-study-media\"><img src=\"../%%CMS_field062%%\" alt=\"%%CMS_field063%%\" loading=\"lazy\" decoding=\"async\"></figure></div>\n                        <section class=\"case-study-section\">%%CMS_DIRECT_content02Body%%%%CMS_LIST_content02%%</section>\n                        <figure class=\"case-study-media stardew-survey-results\"><img src=\"../%%CMS_field064%%\" alt=\"%%CMS_field065%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                    </div>"
+    },
+    "layout04": {
+      "html": "\n\n                    <div class=\"stardew-section-group\">\n                        <div class=\"stardew-split stardew-synthesis-layout\">\n                            <section class=\"case-study-section\">%%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field066%%\" alt=\"%%CMS_field067%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                        </div>\n                        <section class=\"case-study-section\">%%CMS_DIRECT_content02Body%%%%CMS_LIST_content02%%</section>\n                        <figure class=\"case-study-media\"><img src=\"../%%CMS_field068%%\" alt=\"%%CMS_field069%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                        <section class=\"case-study-section\">%%CMS_DIRECT_content03Body%%%%CMS_LIST_content03%%</section>\n                    </div>"
+    },
+    "layout05": {
+      "html": "\n\n                    <div class=\"stardew-section-group\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_LIST_content01%%</section>\n                        <div class=\"stardew-findings\">\n                            <section><figure class=\"case-study-media\"><img src=\"../%%CMS_field070%%\" alt=\"%%CMS_field071%%\" loading=\"lazy\" decoding=\"async\"></figure><div>%%CMS_LIST_content02%%</div></section>\n                            <section><figure class=\"case-study-media\"><img src=\"../%%CMS_field072%%\" alt=\"%%CMS_field073%%\" loading=\"lazy\" decoding=\"async\"></figure><div>%%CMS_LIST_content03%%</div></section>\n                        </div>\n                    </div>"
+    },
+    "layout06": {
+      "html": "\n\n                    <div class=\"stardew-section-group\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                        <div class=\"stardew-solution-group\"><section class=\"case-study-section\">%%CMS_DIRECT_content02Heading%%%%CMS_DIRECT_content02Body%%%%CMS_LIST_content02%%</section><figure class=\"case-study-media stardew-item-share-feature\"><img src=\"../%%CMS_field074%%\" alt=\"%%CMS_field075%%\" loading=\"lazy\" decoding=\"async\"></figure><ol class=\"stardew-image-captions\"><li>%%CMS_field032%%</li><li>%%CMS_field033%%</li><li>%%CMS_field034%%</li></ol></div>\n                        <div class=\"stardew-solution-group\"><section class=\"case-study-section\">%%CMS_DIRECT_content03Heading%%%%CMS_DIRECT_content03Body%%%%CMS_LIST_content03%%</section><figure class=\"case-study-media stardew-pigeon-feature\"><img src=\"../%%CMS_field076%%\" alt=\"%%CMS_field077%%\" loading=\"lazy\" decoding=\"async\"></figure><ol class=\"stardew-image-captions stardew-image-captions-two\"><li>%%CMS_field037%%</li><li>%%CMS_field038%%</li></ol></div>\n                    </div>"
+    },
+    "layout07": {
+      "html": "\n\n                    <div class=\"stardew-section-group\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                        <div class=\"stardew-timing-feature\">%%CMS_DIRECT_content02Heading%%%%CMS_LIST_content02%%<div class=\"stardew-timing-row\"><figure class=\"case-study-media\"><img src=\"../%%CMS_field078%%\" alt=\"%%CMS_field079%%\" loading=\"lazy\" decoding=\"async\"></figure><div class=\"stardew-timing-copy\">%%CMS_DIRECT_content03Body%%%%CMS_LIST_content03%%<div class=\"stardew-feature-callout\"><span class=\"material-symbols-outlined\" aria-hidden=\"true\">arrow_back</span>%%CMS_DIRECT_content04Body%%%%CMS_LIST_content04%%</div></div></div></div>\n                        <div class=\"stardew-timing-feature stardew-pause-feature\">%%CMS_DIRECT_content05Heading%%%%CMS_LIST_content05%%<div class=\"stardew-timing-row\"><figure class=\"case-study-media\"><img src=\"../%%CMS_field080%%\" alt=\"%%CMS_field081%%\" loading=\"lazy\" decoding=\"async\"></figure><div class=\"stardew-timing-copy\">%%CMS_DIRECT_content06Body%%%%CMS_LIST_content06%%<div class=\"stardew-feature-callout\"><span class=\"material-symbols-outlined\" aria-hidden=\"true\">arrow_back</span>%%CMS_DIRECT_content07Body%%%%CMS_LIST_content07%%</div></div></div></div>\n                    </div>"
+    },
+    "layout08": {
+      "html": "\n\n                    <div class=\"stardew-section-group\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                        <ol class=\"case-study-steps stardew-next-steps\"><li>%%CMS_field049%%</li><li>%%CMS_field050%%</li><li>%%CMS_field051%%</li></ol>\n                    </div>"
+    },
+    "layout09": {
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
+    }
+  },
+  "variants": {
+    "field008": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field009": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field010": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field011": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field012": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field013": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field014": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field015": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field016": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field017": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field018": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field019": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field020": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field021": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field022": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field023": {
+      "html": "<blockquote>%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field024": {
+      "html": "<blockquote>%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field025": {
+      "html": "<blockquote>%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field026": {
+      "html": "<blockquote>%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field027": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field028": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field029": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field030": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field031": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field035": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field036": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field039": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field040": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field041": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field042": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field043": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field044": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field045": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field046": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field047": {
+      "html": "<h2 class=\"stardew-next-heading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field048": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field052": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field053": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    }
+  },
+  "direct": {
+    "layout01": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout02": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout03": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      },
+      "content02Body": {
+        "kind": "rich"
+      }
+    },
+    "layout04": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      },
+      "content02Body": {
+        "kind": "rich"
+      },
+      "content03Body": {
+        "kind": "rich"
+      }
+    },
+    "layout05": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      }
+    },
+    "layout06": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      },
+      "content02Heading": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content02Body": {
+        "kind": "rich"
+      },
+      "content03Heading": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content03Body": {
+        "kind": "rich"
+      }
+    },
+    "layout07": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      },
+      "content02Heading": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content03Body": {
+        "kind": "rich"
+      },
+      "content04Body": {
+        "kind": "rich"
+      },
+      "content05Heading": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content06Body": {
+        "kind": "rich"
+      },
+      "content07Body": {
+        "kind": "rich"
+      }
+    },
+    "layout08": {
+      "name": {
+        "kind": "text",
+        "html": "<h2 class=\"stardew-next-heading\">%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout09": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    }
+  }
+}

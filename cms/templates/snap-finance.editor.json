@@ -1,0 +1,945 @@
+{
+  "name": "snap-finance",
+  "label": "Snap Finance UXR Internship",
+  "type": "file",
+  "path": "cms/case-studies/snap-finance.json",
+  "fields": [
+    {
+      "name": "overview",
+      "label": "Project overview",
+      "type": "object",
+      "fields": [
+        {
+          "name": "field001",
+          "label": "Case study title",
+          "type": "string"
+        },
+        {
+          "name": "field139",
+          "label": "Image — Snap Finance logo",
+          "type": "image",
+          "options": {
+            "media": "images"
+          },
+          "required": true
+        },
+        {
+          "name": "field140",
+          "label": "Image description — Snap Finance logo",
+          "type": "string"
+        },
+        {
+          "name": "field002",
+          "label": "Snap Finance UXR Internship · dt 1",
+          "type": "string"
+        },
+        {
+          "name": "field003",
+          "label": "Snap Finance UXR Internship · dd 2",
+          "type": "string"
+        },
+        {
+          "name": "field004",
+          "label": "Snap Finance UXR Internship · dt 3",
+          "type": "string"
+        },
+        {
+          "name": "field005",
+          "label": "Snap Finance UXR Internship · dd 4",
+          "type": "string"
+        },
+        {
+          "name": "field006",
+          "label": "Snap Finance UXR Internship · dt 5",
+          "type": "string"
+        },
+        {
+          "name": "field007",
+          "label": "Snap Finance UXR Internship · dd 6",
+          "type": "string"
+        }
+      ],
+      "description": "[View published case study](https://zejun-l.github.io/portfolio/projects/snap-finance/). The title and cover retain their existing layout."
+    },
+    {
+      "name": "sections",
+      "label": "Case study sections",
+      "type": "block",
+      "list": {
+        "collapsible": {
+          "collapsed": true,
+          "summary": "{name}"
+        }
+      },
+      "blocks": [
+        {
+          "name": "section",
+          "component": "cms_section"
+        },
+        {
+          "name": "layout01",
+          "label": "Layout: Internship overview",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout02",
+          "label": "Layout: Three projects",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content02",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content03",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content04Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content04Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content04",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout03",
+          "label": "Layout: Featured Project",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field141",
+              "label": "Image — Snap Finance Spending Power estimate with lease-to-own and installment",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field142",
+              "label": "Image description — Snap Finance Spending Power estimate with lease-to-own and installment",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field027",
+              "label": "Caption — Spending Power and financing breakdown",
+              "type": "string"
+            },
+            {
+              "name": "field143",
+              "label": "Image — Spending Power education screen explaining the estimate and financing ",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field144",
+              "label": "Image description — Spending Power education screen explaining the estimate and financing ",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field028",
+              "label": "Caption — Spending Power education screen",
+              "type": "string"
+            },
+            {
+              "name": "content02Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content02",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content03Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field035",
+              "label": "What I needed to learn · List item 1",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            },
+            {
+              "name": "field036",
+              "label": "What I needed to learn · List item 2",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            },
+            {
+              "name": "field037",
+              "label": "What I needed to learn · List item 3",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            },
+            {
+              "name": "field038",
+              "label": "What I needed to learn · List item 4",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            },
+            {
+              "name": "field039",
+              "label": "What I needed to learn · List item 5",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            },
+            {
+              "name": "content04Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content04Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content04",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field043",
+              "label": "Research approach · List item 3",
+              "type": "string"
+            },
+            {
+              "name": "field044",
+              "label": "Research approach · List item 4",
+              "type": "string"
+            },
+            {
+              "name": "field045",
+              "label": "Research approach · List item 5",
+              "type": "string"
+            },
+            {
+              "name": "field046",
+              "label": "Research approach · List item 6",
+              "type": "string"
+            },
+            {
+              "name": "field047",
+              "label": "Research approach · List item 7",
+              "type": "string"
+            },
+            {
+              "name": "field048",
+              "label": "Research approach · List item 8",
+              "type": "string"
+            },
+            {
+              "name": "content05Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content05Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content05Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content05",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field052",
+              "label": "How I analyzed the responses · List item 2",
+              "type": "string"
+            },
+            {
+              "name": "field053",
+              "label": "How I analyzed the responses · List item 3",
+              "type": "string"
+            },
+            {
+              "name": "field054",
+              "label": "How I analyzed the responses · List item 4",
+              "type": "string"
+            },
+            {
+              "name": "field055",
+              "label": "How I analyzed the responses · List item 5",
+              "type": "string"
+            },
+            {
+              "name": "content06Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content06Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content06",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content07Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content07Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content07",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content08",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content09Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content09Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content09",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content10",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content11Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content11Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content11",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content12",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content13Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content13Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content13",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content14",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content15Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content15Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content15",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content16",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content17Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content17Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content17Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content17",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content18Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content18Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content18Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content18",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout04",
+          "label": "Layout: Project two",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field145",
+              "label": "Image — Red overdue-payment header alert at the top of the Snap Finance app",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field146",
+              "label": "Image description — Red overdue-payment header alert at the top of the Snap Finance app",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field091",
+              "label": "Caption — Active header alert for an overdue payment",
+              "type": "string"
+            },
+            {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content03",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content04",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content05Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content05Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content05",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content06",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content07Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content07Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content07",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field147",
+              "label": "Image — Scheduled-payment banner below Spending Power in the Snap Finance app",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field148",
+              "label": "Image description — Scheduled-payment banner below Spending Power in the Snap Finance app",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field102",
+              "label": "Caption — Passive banner confirming a scheduled payment",
+              "type": "string"
+            },
+            {
+              "name": "content08Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content08Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content08",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content09",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content10Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content10Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content10",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content11",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content12Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content12Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content12",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content13",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content14Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content14Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content14Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content14",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content15Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content15Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content15Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content15",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout05",
+          "label": "Layout: Project three",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content02",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content03",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content04Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content04Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content04",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "field149",
+              "label": "Image — rastrack dashboard showing Recommendation Adoption Score, study metric",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field150",
+              "label": "Image description — rastrack dashboard showing Recommendation Adoption Score, study metric",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field131",
+              "label": "Caption — rastrack dashboard for tracking research recommendations and adoption",
+              "type": "string"
+            },
+            {
+              "name": "content05Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content05Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content05",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        },
+        {
+          "name": "layout06",
+          "label": "Layout: Takeaways",
+          "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
+              "name": "content01",
+              "component": "cms_content",
+              "label": "Additional blocks"
+            }
+          ]
+        }
+      ],
+      "description": "Drag sections to reorder; add a new section with its own content blocks. Existing layouts retain their custom styling."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+// Shared rendering for editable case study sections. Existing layout variants
+// retain the authored HTML and CSS; newly added components use standard styles.
+export const escapeText = value => String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+export const escapeAttr = value => escapeText(value).replace(/"/g, '&quot;');
+const inner = value => String(value ?? '').replace(/^<p(?:\s[^>]*)?>/i,'').replace(/<\/p>\s*$/i,'').replace(/<\/p>\s*<p(?:\s[^>]*)?>/gi,'<br><br>');
+const rich = value => String(value ?? '').replace(/<img\b[^>]*>/gi, tag => {
+    const updated = tag.replace(/(\bsrc=["'])(\/?assets\/images\/[^"']+)(["'])/i, (_, before, path, after) => before + '../' + imagePath(path) + after);
+    return /\bclass=/.test(updated) ? updated : updated.replace(/^<img/i,'<img class="cms-inline-image"');
+});
+function imagePath(value) {
+    const path=String(value??'').replace(/^\/+/, '');
+    if(!path.startsWith('assets/images/') || /(?:^|\/)\.\.(?:\/|$)/.test(path)) throw new Error('Choose a valid portfolio image: '+path);
+    return escapeAttr(path);
+}
+function link(value) {
+    const raw=String(value??'').trim();
+    if(!/^https?:\/\//i.test(raw) && !/^\//.test(raw) && !/^#/.test(raw)) throw new Error('Button requires an HTTPS, HTTP, or site link.');
+    if(raw.startsWith('//')) throw new Error('Use a complete link.');
+    return escapeAttr(raw);
+}
+function imageHTML(block) {
+    return '<figure class="case-study-media"><img src="../'+imagePath(block.image)+'" alt="'+escapeAttr(block.alt)+'" loading="lazy" decoding="async">'+(block.caption?'<figcaption>'+escapeText(block.caption)+'</figcaption>':'')+'</figure>';
+}
+export function renderField(value,kind,key) {
+    if(kind==='image')return imagePath(value);
+    if(kind==='rich')return inner(value);
+    return (kind==='attribute'?escapeAttr:escapeText)(value);
+}
+export function renderBlocks(blocks,variants={}) {
+    if(blocks==null)return '';
+    if(!Array.isArray(blocks))throw new Error('Content blocks must be a list.');
+    return blocks.map(b=>{
+        const v=b.variant && variants[b.variant];
+        if(v) {
+            // Preserve original opening/closing tag and spacing, including CSS classes.
+            if (b._block==='paragraph') {
+                const body=rich(b.body);
+                // A single paragraph retains its original styled element. Multiple
+                // paragraphs/headings/lists remain real sibling elements instead of
+                // becoming invalid nested block markup inside an original <p>.
+                const single=body.match(/^<p(?:\s[^>]*)?>([\s\S]*?)<\/p>$/i);
+                if (!single || /<(?:p|h[1-6]|ul|ol|blockquote|div|hr|figure|table|pre)\b/i.test(single[1])) {
+                    return v.prefix+body;
+                }
+                return v.prefix+v.html.replace('%%VALUE%%',()=>single[1]);
+            }
+            const text=['label','heading','subheading'].includes(b._block)?escapeText(b.text):inner(b.body);
+            return v.prefix+v.html.replace('%%VALUE%%',()=>text);
+        }
+        switch(b._block) {
+            case 'label':return '<p class="case-study-kicker">'+escapeText(b.text)+'</p>';
+            case 'heading':return '<h2>'+escapeText(b.text)+'</h2>';
+            case 'subheading':return '<h3>'+escapeText(b.text)+'</h3>';
+            case 'paragraph':return rich(b.body);
+            case 'quote':return '<blockquote>'+rich(b.body)+'</blockquote>';
+            case 'callout':return '<aside class="cms-callout">'+(b.title?'<h3>'+escapeText(b.title)+'</h3>':'')+rich(b.body)+'</aside>';
+            case 'image':return imageHTML(b);
+            case 'gallery':return '<div class="cms-gallery">'+(b.images||[]).map(imageHTML).join('')+'</div>';
+            case 'button':return '<p><a class="case-study-cta" href="'+link(b.url)+'" target="_blank" rel="noopener">'+escapeText(b.text)+'</a></p>';
+            case 'caption':return '<p class="cms-caption">'+escapeText(b.text)+'</p>';
+            case 'divider':return '<hr class="cms-divider">';
+            default:throw new Error('Unknown content block: '+b._block);
+        }
+    }).join('');
+}
+export function renderSections(sections,metadata={layouts:{},variants:{}},specs={}) {
+    if(sections==null)return '';
+    if(!Array.isArray(sections))throw new Error('Case study sections must be a list.');
+    return sections.map(section=>{
+        if(section._block==='section')return '<section class="case-study-section cms-extra-section">'+
+            (section.sectionLabel?'<p class="case-study-kicker">'+escapeText(section.sectionLabel)+'</p>':'')+
+            (section.name?'<h2>'+escapeText(section.name)+'</h2>':'')+
+            rich(section.body)+renderBlocks(section.blocks,metadata.variants)+'</section>';
+        const layout=metadata.layouts[section._block];
+        if(!layout)throw new Error('Unknown case study section: '+section._block);
+        const direct=metadata.direct?.[section._block]||{};
+        return layout.html.replace(/%%CMS_DIRECT_([a-zA-Z0-9]+)%%/g,(_,key)=>{
+            const field=direct[key];
+            if(!field)throw new Error('Missing direct field mapping: '+key);
+            if(field.kind==='rich')return rich(section[key]);
+            return section[key]?field.prefix+field.html.replace('%%VALUE%%',()=>escapeText(section[key])):'';
+        }).replace(/%%CMS_LIST_(content\d+)%%/g,(_,key)=>renderBlocks(section[key],metadata.variants))
+            .replace(/%%CMS_(field\d+)%%/g,(_,key)=>renderField(section[key],specs[key],key));
+    }).join('');
+}
