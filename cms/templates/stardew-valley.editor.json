@@ -67,7 +67,8 @@
       "type": "block",
       "list": {
         "collapsible": {
-          "collapsed": true
+          "collapsed": true,
+          "summary": "{name}"
         }
       },
       "blocks": [
@@ -77,23 +78,51 @@
         },
         {
           "name": "layout01",
-          "label": "About",
+          "label": "Layout: About",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "About",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout02",
-          "label": "How can we improve co-op play?",
+          "label": "Layout: The problem",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "How can we improve co-op play?",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field056",
@@ -131,12 +160,23 @@
         },
         {
           "name": "layout03",
-          "label": "Research plan and methodology",
+          "label": "Layout: Research plan and methodology",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Research plan and methodology",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field060",
@@ -171,9 +211,14 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content02",
-              "label": "Content blocks",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field064",
@@ -195,12 +240,29 @@
         },
         {
           "name": "layout04",
-          "label": "Thematic analysis",
+          "label": "Layout: Data synthesis",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Thematic analysis",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field066",
@@ -219,9 +281,14 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content02",
-              "label": "Content blocks",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field068",
@@ -240,20 +307,31 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content03",
-              "label": "Content blocks",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout05",
-          "label": "The big findings",
+          "label": "Layout: The big findings",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
               "name": "content01",
-              "label": "The big findings",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field070",
@@ -301,17 +379,44 @@
         },
         {
           "name": "layout06",
-          "label": "Item transfer solutions",
+          "label": "Layout: Design updates",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Item transfer solutions",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content02",
-              "label": "Near another player",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field074",
@@ -345,9 +450,19 @@
               "type": "string"
             },
             {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content03",
-              "label": "Across the map",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field076",
@@ -379,17 +494,33 @@
         },
         {
           "name": "layout07",
-          "label": "Timing issue solutions",
+          "label": "Layout: Timing issue solutions",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Timing issue solutions",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
             },
             {
               "name": "content02",
-              "label": "Day length setting",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field078",
@@ -408,19 +539,34 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content03",
-              "label": "Content blocks",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content04Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content04",
-              "label": "Content blocks",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content05Heading",
+              "type": "string",
+              "label": "Subheading"
             },
             {
               "name": "content05",
-              "label": "Universal pause",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field080",
@@ -439,25 +585,46 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content06Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content06",
-              "label": "Content blocks",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content07Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content07",
-              "label": "Content blocks",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout08",
-          "label": "Next steps",
+          "label": "Layout: Next steps",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Next steps",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field049",
@@ -493,12 +660,23 @@
         },
         {
           "name": "layout09",
-          "label": "Wrapping it up",
+          "label": "Layout: Wrapping it up",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Wrapping it up",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         }

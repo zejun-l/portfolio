@@ -14,203 +14,43 @@
   "sections": [
     {
       "_block": "layout01",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "The project at a glance",
-          "variant": "field009"
-        },
-        {
-          "_block": "heading",
-          "text": "A record store for the person who hasn’t picked a record yet",
-          "variant": "field010"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Community Radio is a concept for an independent audio storefront. I designed a responsive shopping experience where listeners can encounter local artists, hear a preview, and buy a release in the format they want.</p>",
-          "variant": "field011"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The interesting part was figuring out how much room to give discovery. A store needs to help people find what they came for, but music also invites a different kind of visit: wandering in, following a recommendation, and leaving with something unexpected.</p>",
-          "variant": "field012"
-        }
-      ]
+      "content01": [],
+      "content01Body": "\n                    <p>Community Radio is a concept for an independent audio storefront. I designed a responsive shopping experience where listeners can encounter local artists, hear a preview, and buy a release in the format they want.</p>\n                    <p>The interesting part was figuring out how much room to give discovery. A store needs to help people find what they came for, but music also invites a different kind of visit: wandering in, following a recommendation, and leaving with something unexpected.</p>",
+      "sectionLabel": "The project at a glance",
+      "name": "A record store for the person who hasn’t picked a record yet"
     },
     {
       "_block": "layout02",
       "content01": [
         {
-          "_block": "label",
-          "text": "The brief",
-          "variant": "field013"
-        },
-        {
-          "_block": "heading",
-          "text": "Give a familiar transaction an unfamiliar character",
-          "variant": "field014"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>This project was completed for my Advanced Design course. The assignment paired an e-commerce business with a creative direction. Mine was <em>Analog &amp; Cultured</em>: cassette textures, waveform graphics, warm photography, and vintage broadcast typography. The challenge was to translate that character into a usable storefront, rather than treat it as a collection of decorations.</p>",
-          "variant": "field015"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I worked within two required breakpoints, 1512px and 393px, and added a 768px tablet layout. Each size covers a homepage, catalogue, product details, cart, checkout, and a 404 page. Auto Layout and reusable components underpin the screens.</p>",
-          "variant": "field016"
-        },
-        {
           "_block": "quote",
           "body": "<p>How could I help someone discover, preview, and purchase local music without making exploration feel like work?</p>",
           "variant": "field017"
         }
-      ]
+      ],
+      "content01Body": "\n                    <p>This project was completed for my Advanced Design course. The assignment paired an e-commerce business with a creative direction. Mine was <em>Analog &amp; Cultured</em>: cassette textures, waveform graphics, warm photography, and vintage broadcast typography. The challenge was to translate that character into a usable storefront, rather than treat it as a collection of decorations.</p>\n                    <p>I worked within two required breakpoints, 1512px and 393px, and added a 768px tablet layout. Each size covers a homepage, catalogue, product details, cart, checkout, and a 404 page. Auto Layout and reusable components underpin the screens.</p>",
+      "sectionLabel": "The brief",
+      "name": "Give a familiar transaction an unfamiliar character"
     },
     {
       "_block": "layout03",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "Looking outward",
-          "variant": "field019"
-        },
-        {
-          "_block": "heading",
-          "text": "A shop can have an editorial voice",
-          "variant": "field020"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Rough Trade showed how releases, artist spotlights, and collections could give a storefront a point of view. Bleep offered a second lesson: audio could be part of browsing itself. A listener shouldn’t have to commit to a product page just to find out whether something interests them.</p>",
-          "variant": "field021"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I carried those ideas into the homepage structure and the product cards. This was inspiration analysis, not evidence from customer interviews. The intended audience—listeners who value local culture and independent artists—came from the project’s business framing.</p>",
-          "variant": "field022"
-        }
-      ],
+      "content01": [],
       "field092": "assets/images/community-radio/inspiration.webp",
       "field093": "Original inspiration analysis comparing Rough Trade’s editorial storefront and Bleep’s audio browsing",
-      "field018": "Two references, two useful lessons: curate the browse, and let people listen."
+      "field018": "Two references, two useful lessons: curate the browse, and let people listen.",
+      "content01Body": "<p>Rough Trade showed how releases, artist spotlights, and collections could give a storefront a point of view. Bleep offered a second lesson: audio could be part of browsing itself. A listener shouldn’t have to commit to a product page just to find out whether something interests them.</p><p>I carried those ideas into the homepage structure and the product cards. This was inspiration analysis, not evidence from customer interviews. The intended audience—listeners who value local culture and independent artists—came from the project’s business framing.</p>",
+      "sectionLabel": "Looking outward",
+      "name": "A shop can have an editorial voice"
     },
     {
       "_block": "layout04",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "Decision 01 · Building the design system",
-          "variant": "field023"
-        },
-        {
-          "_block": "heading",
-          "text": "Give the whole store a shared foundation",
-          "variant": "field024"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The references helped me define a direction. To carry it through a catalogue, product pages, and checkout, I needed more than a convincing homepage. I created a small design system: type scales, color roles, variables, and reusable components with different sizes and interaction states.</p>",
-          "variant": "field025"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>That work made the later screens a matter of assembling and adapting familiar parts. The details below come directly from my working Figma file.</p>",
-          "variant": "field026"
-        }
-      ],
-      "content02": [
-        {
-          "_block": "subheading",
-          "text": "Typography with room for both personality and detail",
-          "variant": "field027"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I paired Righteous for display text with Fira Sans for body and interface copy. The first establishes the broadcast-inspired character; the second handles the quieter work of descriptions, labels, and forms. I defined scales for headings, paragraphs, labels, and buttons, with separate desktop, tablet, and mobile values.</p>",
-          "variant": "field028"
-        }
-      ],
-      "content03": [
-        {
-          "_block": "subheading",
-          "text": "Variables that carry the rules between breakpoints",
-          "variant": "field031"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I organized typography variables into Mobile, Tablet, and Desktop modes. The panel shows the families, sizes, and other type settings together, making the relationship between screen widths visible in the file itself.</p>",
-          "variant": "field032"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The system also includes Primitives, Tokens, Semantics, and Responsive Variables collections. Rather than leave the product card as an isolated arrangement of colors and corners, I bound its fill, stroke, and corner radii to variables. Those shared definitions give me a place to adjust repeated styling.</p>",
-          "variant": "field033"
-        }
-      ],
-      "content04": [
-        {
-          "_block": "subheading",
-          "text": "A palette organized by what each color does",
-          "variant": "field035"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Orange identifies primary actions, green supports secondary interactions, and warm neutrals give the storefront its surface and text colors. I documented the shades as surface, border, and text/icon roles. That distinction matters when a color moves from a large background to a small control: its purpose should still be clear.</p>",
-          "variant": "field036"
-        }
-      ],
-      "content05": [
-        {
-          "_block": "subheading",
-          "text": "Buttons that account for more than the default state",
-          "variant": "field040"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I built primary, secondary, and tertiary button variants in three sizes. The set covers default, hover, selected, focused, and disabled states, with text-only, leading-icon, trailing-icon, and icon-only arrangements.</p>",
-          "variant": "field041"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Separating those choices into variant properties meant I could choose the treatment a situation called for without redrawing the control. A focus treatment also belongs in the system from the start, although its behavior still needs to be checked in an implemented interface.</p>",
-          "variant": "field042"
-        }
-      ],
-      "content06": [
-        {
-          "_block": "subheading",
-          "text": "Product cards that adapt to browsing and playback",
-          "variant": "field045"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The product card brings artwork, a preview control, release details, and a purchase action into one reusable component. Desktop variants include default, hover, selected, focus, and playing states. The mobile versions use a horizontal arrangement, keeping the release recognizable while changing how the information fits.</p>",
-          "variant": "field046"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I also created cart-item variants for desktop and mobile, including disabled states. Reusing those parts connects product selection to order review without having to invent a different visual language for the cart.</p>",
-          "variant": "field047"
-        }
-      ],
-      "content07": [
-        {
-          "_block": "subheading",
-          "text": "Reusable inputs for the less glamorous screens",
-          "variant": "field050"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The form controls needed the same attention as the storefront. I made input variants in small, medium, and large sizes, with default, hover, typing, and filled states. Label and icon visibility are component properties, so the same base can be used in different contexts.</p>",
-          "variant": "field051"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>These pieces gave me a foundation for the responsive pages that follow. The system demonstrates how I organized the design; testing would establish whether those choices work as intended for shoppers.</p>",
-          "variant": "field052"
-        }
-      ],
+      "content01": [],
+      "content02": [],
+      "content03": [],
+      "content04": [],
+      "content05": [],
+      "content06": [],
+      "content07": [],
       "field094": "assets/images/community-radio/typography.webp",
       "field095": "Authored type specimens for Righteous display lettering and Fira Sans body copy",
       "field029": "The two typefaces and their intended roles, documented in Figma.",
@@ -247,122 +87,62 @@
       "field049": "Cart components carry the product information into the purchasing flow.",
       "field118": "assets/images/community-radio/inputs.webp",
       "field119": "Input component library arranged by three sizes and four states, with reusable labels and leading and trailing icons",
-      "field053": "Input sizes and states, documented together rather than left as one-off form fields."
+      "field053": "Input sizes and states, documented together rather than left as one-off form fields.",
+      "content01Body": "<p>The references helped me define a direction. To carry it through a catalogue, product pages, and checkout, I needed more than a convincing homepage. I created a small design system: type scales, color roles, variables, and reusable components with different sizes and interaction states.</p><p>That work made the later screens a matter of assembling and adapting familiar parts. The details below come directly from my working Figma file.</p>",
+      "content02Heading": "Typography with room for both personality and detail",
+      "content02Body": "<p>I paired Righteous for display text with Fira Sans for body and interface copy. The first establishes the broadcast-inspired character; the second handles the quieter work of descriptions, labels, and forms. I defined scales for headings, paragraphs, labels, and buttons, with separate desktop, tablet, and mobile values.</p>",
+      "content03Heading": "Variables that carry the rules between breakpoints",
+      "content03Body": "<p>I organized typography variables into Mobile, Tablet, and Desktop modes. The panel shows the families, sizes, and other type settings together, making the relationship between screen widths visible in the file itself.</p><p>The system also includes Primitives, Tokens, Semantics, and Responsive Variables collections. Rather than leave the product card as an isolated arrangement of colors and corners, I bound its fill, stroke, and corner radii to variables. Those shared definitions give me a place to adjust repeated styling.</p>",
+      "content04Heading": "A palette organized by what each color does",
+      "content04Body": "<p>Orange identifies primary actions, green supports secondary interactions, and warm neutrals give the storefront its surface and text colors. I documented the shades as surface, border, and text/icon roles. That distinction matters when a color moves from a large background to a small control: its purpose should still be clear.</p>",
+      "content05Heading": "Buttons that account for more than the default state",
+      "content05Body": "<p>I built primary, secondary, and tertiary button variants in three sizes. The set covers default, hover, selected, focused, and disabled states, with text-only, leading-icon, trailing-icon, and icon-only arrangements.</p><p>Separating those choices into variant properties meant I could choose the treatment a situation called for without redrawing the control. A focus treatment also belongs in the system from the start, although its behavior still needs to be checked in an implemented interface.</p>",
+      "content06Heading": "Product cards that adapt to browsing and playback",
+      "content06Body": "<p>The product card brings artwork, a preview control, release details, and a purchase action into one reusable component. Desktop variants include default, hover, selected, focus, and playing states. The mobile versions use a horizontal arrangement, keeping the release recognizable while changing how the information fits.</p><p>I also created cart-item variants for desktop and mobile, including disabled states. Reusing those parts connects product selection to order review without having to invent a different visual language for the cart.</p>",
+      "content07Heading": "Reusable inputs for the less glamorous screens",
+      "content07Body": "<p>The form controls needed the same attention as the storefront. I made input variants in small, medium, and large sizes, with default, hover, typing, and filled states. Label and icon visibility are component properties, so the same base can be used in different contexts.</p><p>These pieces gave me a foundation for the responsive pages that follow. The system demonstrates how I organized the design; testing would establish whether those choices work as intended for shoppers.</p>",
+      "sectionLabel": "Decision 01 · Building the design system",
+      "name": "Give the whole store a shared foundation"
     },
     {
       "_block": "layout05",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "Decision 02 · Discovery",
-          "variant": "field055"
-        },
-        {
-          "_block": "heading",
-          "text": "Start with an invitation",
-          "variant": "field056"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I organized the homepage around a weekly highlight, a featured collection, new arrivals, and an artist spotlight. These are different ways into the same inventory: a release to try, a theme to follow, or a person to get curious about.</p>",
-          "variant": "field057"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The practical tension was between atmosphere and orientation. Photography and artist stories establish the store’s personality, while Shop and Discover remain available in the navigation. Someone who already knows what they want can move toward the catalogue; someone browsing casually gets a place to begin.</p>",
-          "variant": "field058"
-        }
-      ],
+      "content01": [],
       "field120": "assets/images/community-radio/discovery.webp",
       "field121": "Homepage hero featuring a weekly highlight followed by the Local Legends curated collection",
-      "field054": "A weekly highlight gives the visitor a starting point; Local Legends opens another route into the catalogue."
+      "field054": "A weekly highlight gives the visitor a starting point; Local Legends opens another route into the catalogue.",
+      "content01Body": "<p>I organized the homepage around a weekly highlight, a featured collection, new arrivals, and an artist spotlight. These are different ways into the same inventory: a release to try, a theme to follow, or a person to get curious about.</p><p>The practical tension was between atmosphere and orientation. Photography and artist stories establish the store’s personality, while Shop and Discover remain available in the navigation. Someone who already knows what they want can move toward the catalogue; someone browsing casually gets a place to begin.</p>",
+      "sectionLabel": "Decision 02 · Discovery",
+      "name": "Start with an invitation"
     },
     {
       "_block": "layout06",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "Decision 03 · Listening and choosing",
-          "variant": "field060"
-        },
-        {
-          "_block": "heading",
-          "text": "Let the music help someone decide",
-          "variant": "field061"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Consistent play controls sit directly on audio product artwork. Each card also shows the release, artist, format, and price, so listening and comparing can happen in the same place. Format categories, genre filters, and sorting support a more deliberate search.</p>",
-          "variant": "field062"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>There is a tradeoff here. A card with artwork, playback, product information, and a purchase action can become crowded. I separated the controls through placement and color, but the screens alone cannot establish whether people distinguish them reliably. That is a question for a working prototype.</p>",
-          "variant": "field063"
-        }
-      ],
+      "content01": [],
       "field122": "assets/images/community-radio/catalog.webp",
       "field123": "Desktop catalogue with format navigation, genre filters, sorting, product prices, audio play controls, and add-to-cart buttons",
       "field059": "The catalogue brings the practical choices together: format, genre, price, and a preview.",
       "field124": "assets/images/community-radio/product.webp",
       "field125": "Buffalo Plains product page with vinyl, CD, and cassette options, quantity controls, descriptive details, and a six-track list",
-      "field064": "On the product page, the release becomes more specific: format options, physical details, and individual tracks."
+      "field064": "On the product page, the release becomes more specific: format options, physical details, and individual tracks.",
+      "content01Body": "<p>Consistent play controls sit directly on audio product artwork. Each card also shows the release, artist, format, and price, so listening and comparing can happen in the same place. Format categories, genre filters, and sorting support a more deliberate search.</p><p>There is a tradeoff here. A card with artwork, playback, product information, and a purchase action can become crowded. I separated the controls through placement and color, but the screens alone cannot establish whether people distinguish them reliably. That is a question for a working prototype.</p>",
+      "sectionLabel": "Decision 03 · Listening and choosing",
+      "name": "Let the music help someone decide"
     },
     {
       "_block": "layout07",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "Decision 04 · Responsive behavior",
-          "variant": "field067"
-        },
-        {
-          "_block": "heading",
-          "text": "Rearrange the experience, not just the pixels",
-          "variant": "field068"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>On desktop, the headline and featured artwork share a row. On mobile, they stack, navigation condenses, and the browsing sections continue down the page. The catalogue also replaces its persistent desktop sidebar with compact filter and sort controls.</p>",
-          "variant": "field069"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The extra tablet layout helped me work through that middle ground rather than assume the two required sizes would cover it. The same visual language appears at all three widths, although the Figma frames still need implementation and testing at the sizes between them.</p>",
-          "variant": "field070"
-        }
-      ],
+      "content01": [],
       "field126": "assets/images/community-radio/home-desktop.webp",
       "field127": "1512px desktop homepage with a side-by-side headline and weekly-highlight image",
       "field065": "Desktop · 1512px design",
       "field128": "assets/images/community-radio/home-mobile.webp",
       "field129": "393px mobile homepage with compact navigation and the headline stacked above the featured artwork",
-      "field066": "Mobile · 393px design"
+      "field066": "Mobile · 393px design",
+      "content01Body": "<p>On desktop, the headline and featured artwork share a row. On mobile, they stack, navigation condenses, and the browsing sections continue down the page. The catalogue also replaces its persistent desktop sidebar with compact filter and sort controls.</p><p>The extra tablet layout helped me work through that middle ground rather than assume the two required sizes would cover it. The same visual language appears at all three widths, although the Figma frames still need implementation and testing at the sizes between them.</p>",
+      "sectionLabel": "Decision 04 · Responsive behavior",
+      "name": "Rearrange the experience, not just the pixels"
     },
     {
       "_block": "layout08",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "Decision 05 · Finishing the purchase",
-          "variant": "field072"
-        },
-        {
-          "_block": "heading",
-          "text": "At checkout, clarity takes the lead",
-          "variant": "field073"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The shopping cart and checkout pull attention back to the transaction. The desktop form sits beside an order summary, keeping the items and total visible as someone enters their details. The palette stays consistent, but the composition is quieter than the discovery sections.</p>",
-          "variant": "field074"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Mobile is the harder case. The form becomes a long vertical sequence, with the summary further down the page. I would test whether shoppers can check the total without losing their place, then consider a collapsible summary if that turns out to be a problem.</p>",
-          "variant": "field075"
-        }
-      ],
+      "content01": [],
       "field130": "assets/images/community-radio/cart.webp",
       "field131": "Shopping cart showing two releases, quantity and removal controls, estimated shipping, total, and a checkout button",
       "field071": "The cart lets someone check the order and adjust quantities before continuing.",
@@ -371,68 +151,34 @@
       "field076": "Contact, delivery, and payment share a page with the order summary. This is a designed state, not a functioning payment flow.",
       "field134": "assets/images/community-radio/checkout-mobile.webp",
       "field135": "Full mobile checkout showing the long form followed by the order summary and payment action",
-      "field077": "The stacked form makes the distance to the final order summary visible."
+      "field077": "The stacked form makes the distance to the final order summary visible.",
+      "content01Body": "<p>The shopping cart and checkout pull attention back to the transaction. The desktop form sits beside an order summary, keeping the items and total visible as someone enters their details. The palette stays consistent, but the composition is quieter than the discovery sections.</p><p>Mobile is the harder case. The form becomes a long vertical sequence, with the summary further down the page. I would test whether shoppers can check the total without losing their place, then consider a collapsible summary if that turns out to be a problem.</p>",
+      "sectionLabel": "Decision 05 · Finishing the purchase",
+      "name": "At checkout, clarity takes the lead"
     },
     {
       "_block": "layout09",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "Reflection",
-          "variant": "field079"
-        },
-        {
-          "_block": "heading",
-          "text": "What came together—and what still needs work",
-          "variant": "field080"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The strongest part of the result is the connection between the storefront’s character and the way it invites exploration. The featured collection, artist spotlight, and preview controls give the visual direction a purpose beyond styling. Building reusable elements also helped carry that identity through less expressive screens, including checkout and error recovery.</p>",
-          "variant": "field081"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>There are unfinished details. The mobile homepage’s new-arrivals section repeats a sample release, so a content consistency pass is still needed. I would also check contrast on the dark sections, keyboard access to playback, focus states, and touch targets in an implemented interface. A coherent set of screens is a useful starting point; it is not an accessibility audit.</p>",
-          "variant": "field082"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The outcome I can point to is the design itself: 18 frames across three widths, a reusable component system, and a shopping journey that gives local music room to be discovered.</p>",
-          "variant": "field083"
-        }
-      ],
+      "content01": [],
       "field136": "assets/images/community-radio/404.webp",
       "field137": "Community Radio’s 404 screen uses an orange record as the zero and offers a Go back home button",
-      "field078": "Even a missing page belongs to the same store, with a direct route home."
+      "field078": "Even a missing page belongs to the same store, with a direct route home.",
+      "content01Body": "<p>The strongest part of the result is the connection between the storefront’s character and the way it invites exploration. The featured collection, artist spotlight, and preview controls give the visual direction a purpose beyond styling. Building reusable elements also helped carry that identity through less expressive screens, including checkout and error recovery.</p><p>There are unfinished details. The mobile homepage’s new-arrivals section repeats a sample release, so a content consistency pass is still needed. I would also check contrast on the dark sections, keyboard access to playback, focus states, and touch targets in an implemented interface. A coherent set of screens is a useful starting point; it is not an accessibility audit.</p><p>The outcome I can point to is the design itself: 18 frames across three widths, a reusable component system, and a shopping journey that gives local music room to be discovered.</p>",
+      "sectionLabel": "Reflection",
+      "name": "What came together—and what still needs work"
     },
     {
       "_block": "layout10",
-      "content01": [
-        {
-          "_block": "heading",
-          "text": "Next steps",
-          "variant": "field084"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>To build on these designs, I would turn the shopping journey into a working prototype, test it with listeners, and use what I learn to guide the next round of changes.</p>",
-          "variant": "field085"
-        }
-      ],
+      "content01": [],
       "field086": "<p><span>1</span>Build an interactive prototype covering browsing, audio previews, the cart, and checkout</p>",
       "field087": "<p><span>2</span>Run task-based usability sessions to understand completion, wrong turns, and how listeners interpret the controls</p>",
-      "field088": "<p><span>3</span>Refine the content and responsive layouts, and check contrast, keyboard access, focus states, and touch targets</p>"
+      "field088": "<p><span>3</span>Refine the content and responsive layouts, and check contrast, keyboard access, focus states, and touch targets</p>",
+      "content01Body": "<p>To build on these designs, I would turn the shopping journey into a working prototype, test it with listeners, and use what I learn to guide the next round of changes.</p>",
+      "name": "Next steps"
     },
     {
       "_block": "layout11",
-      "content01": [
-        {
-          "_block": "heading",
-          "text": "Explore the work",
-          "variant": "field089"
-        }
-      ]
+      "content01": [],
+      "name": "Explore the work"
     }
   ]
 }

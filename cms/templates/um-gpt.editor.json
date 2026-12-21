@@ -67,7 +67,8 @@
       "type": "block",
       "list": {
         "collapsible": {
-          "collapsed": true
+          "collapsed": true,
+          "summary": "{name}"
         }
       },
       "blocks": [
@@ -77,30 +78,64 @@
         },
         {
           "name": "layout01",
-          "label": "About",
+          "label": "Layout: About",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "About",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout02",
-          "label": "How can we increase student use?",
+          "label": "Layout: The problem",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "How can we increase student use?",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout03",
-          "label": "Original U-M GPT interface",
+          "label": "Layout: Original U-M GPT interface",
           "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
             {
               "name": "field036",
               "label": "Image — Original U-M GPT interface",
@@ -121,12 +156,29 @@
         },
         {
           "name": "layout04",
-          "label": "Early sketches",
+          "label": "Layout: Wireframing",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Early sketches",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field038",
@@ -145,9 +197,14 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content02",
-              "label": "Content blocks",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field040",
@@ -169,19 +226,36 @@
         },
         {
           "name": "layout05",
-          "label": "Low-fidelity wireframes",
+          "label": "Layout: Low-fidelity wireframes",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Low-fidelity wireframes",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout06",
-          "label": "Low-fidelity wireframes for three feature ideas",
+          "label": "Layout: Low-fidelity wireframes for three feature …",
           "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
             {
               "name": "field042",
               "label": "Image — Low-fidelity wireframes for three feature ideas",
@@ -202,8 +276,14 @@
         },
         {
           "name": "layout07",
-          "label": "Desktop bookmark dropdown wireframe",
+          "label": "Layout: Desktop bookmark dropdown wireframe",
           "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
             {
               "name": "field044",
               "label": "Image — Desktop bookmark dropdown wireframe",
@@ -288,8 +368,14 @@
         },
         {
           "name": "layout08",
-          "label": "Mobile bookmark dropdown wireframe",
+          "label": "Layout: Mobile bookmark dropdown wireframe",
           "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
             {
               "name": "field054",
               "label": "Image — Mobile bookmark dropdown wireframe",
@@ -374,30 +460,64 @@
         },
         {
           "name": "layout09",
-          "label": "Usability testing",
+          "label": "Layout: Usability testing",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Usability testing",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout10",
-          "label": "High-fidelity wireframes",
+          "label": "Layout: Final designs",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "High-fidelity wireframes",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout11",
-          "label": "High-fidelity U-M GPT desktop screens",
+          "label": "Layout: High-fidelity U-M GPT desktop screens",
           "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Section name",
+              "description": "For navigation in this editor only; this layout has no page heading."
+            },
             {
               "name": "field064",
               "label": "Image — High-fidelity U-M GPT desktop screens",
@@ -434,12 +554,24 @@
         },
         {
           "name": "layout12",
-          "label": "The final product!",
+          "label": "Layout: Prototype",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
               "name": "content01",
-              "label": "The final product!",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field068",
@@ -477,12 +609,23 @@
         },
         {
           "name": "layout13",
-          "label": "Wrapping it up",
+          "label": "Layout: Wrapping it up",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Wrapping it up",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         }

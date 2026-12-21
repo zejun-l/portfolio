@@ -13,211 +13,35 @@
   "sections": [
     {
       "_block": "layout01",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "Internship overview",
-          "variant": "field008"
-        },
-        {
-          "_block": "heading",
-          "text": "From research question to readout",
-          "variant": "field009"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>During my summer at Snap Finance, I had to oportunity to work on several projects across customer financing, account servicing, and research operations.</p>",
-          "variant": "field010"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I planned and ran three unmoderated usability studies with 45 participants, owning the process from writing the intial research plans and tasks to launching them in Askable, analyzing participant feedback, synthesizing the findings, and presenting my work to product and design partners. I also designed and built a research-operations tool as a self-initiated side project.</p>",
-          "variant": "field011"
-        }
-      ]
+      "content01": [],
+      "content01Body": "\n                        <p>During my summer at Snap Finance, I had to oportunity to work on several projects across customer financing, account servicing, and research operations.</p>\n                        <p>I planned and ran three unmoderated usability studies with 45 participants, owning the process from writing the intial research plans and tasks to launching them in Askable, analyzing participant feedback, synthesizing the findings, and presenting my work to product and design partners. I also designed and built a research-operations tool as a self-initiated side project.</p>",
+      "sectionLabel": "Internship overview",
+      "name": "From research question to readout"
     },
     {
       "_block": "layout02",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "Three projects",
-          "variant": "field012"
-        },
-        {
-          "_block": "heading",
-          "text": "What did I work on?",
-          "variant": "field013"
-        }
-      ],
-      "content02": [
-        {
-          "_block": "subheading",
-          "text": "Spending Power Education",
-          "variant": "field014"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p><strong>Challenge:</strong> Customers had different ideas about what Spending Power meant, how it was broken down, and how to use it.</p>",
-          "variant": "field015"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I tested whether an education experience helped customers build a clearer understanding before shopping.</p>",
-          "variant": "field016"
-        }
-      ],
-      "content03": [
-        {
-          "_block": "subheading",
-          "text": "Servicing Messages",
-          "variant": "field017"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p><strong>Challenge:</strong> Are account and payment messages clear, noticeable, and actionable?</p>",
-          "variant": "field018"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I tested urgent header alerts and lower-priority banners with 30 participants across two studies.</p>",
-          "variant": "field019"
-        }
-      ],
-      "content04": [
-        {
-          "_block": "subheading",
-          "text": "rastrack",
-          "variant": "field020"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p><strong>Challenge:</strong> Research recommendations were difficult to track once they were spread across slide decks.</p>",
-          "variant": "field021"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I designed and built a centralized tool for tracking recommendation adoption.</p>",
-          "variant": "field022"
-        }
-      ]
+      "content01": [],
+      "content02": [],
+      "content03": [],
+      "content04": [],
+      "content02Heading": "Spending Power Education",
+      "content02Body": "<p><strong>Challenge:</strong> Customers had different ideas about what Spending Power meant, how it was broken down, and how to use it.</p><p>I tested whether an education experience helped customers build a clearer understanding before shopping.</p>",
+      "content03Heading": "Servicing Messages",
+      "content03Body": "<p><strong>Challenge:</strong> Are account and payment messages clear, noticeable, and actionable?</p><p>I tested urgent header alerts and lower-priority banners with 30 participants across two studies.</p>",
+      "content04Heading": "rastrack",
+      "content04Body": "<p><strong>Challenge:</strong> Research recommendations were difficult to track once they were spread across slide decks.</p><p>I designed and built a centralized tool for tracking recommendation adoption.</p>",
+      "sectionLabel": "Three projects",
+      "name": "What did I work on?"
     },
     {
       "_block": "layout03",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "Featured Project",
-          "variant": "field023"
-        },
-        {
-          "_block": "heading",
-          "text": "Spending Power Education",
-          "variant": "field024"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>New and returning customers can receive an estimated Spending Power amount that represents how much they may be able to spend with Snap at participating stores.</p>",
-          "variant": "field025"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Customers can also see how that amount differs by financing option and open an education screen to learn more. The team wanted to know whether that content actually helped customers understand what Spending Power was and how to use it.</p>",
-          "variant": "field026"
-        }
-      ],
-      "content02": [
-        {
-          "_block": "label",
-          "text": "Problem",
-          "variant": "field029"
-        },
-        {
-          "_block": "heading",
-          "text": "Customers could see their Spending Power. But did they know what it meant?",
-          "variant": "field030"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Spending Power is a complex financial concept that Snap has been struggling to communicate effectively. Customers often interpret it as a loan, credit amount, spending limit, approved amount, or something else entirely.</p>",
-          "variant": "field031"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I wanted to understand the mental model customers started with, how the education experience changed that understanding, and what questions were still left unanswered.</p>",
-          "variant": "field032"
-        }
-      ],
-      "content03": [
-        {
-          "_block": "label",
-          "text": "Research goals and methodology",
-          "variant": "field033"
-        },
-        {
-          "_block": "heading",
-          "text": "What I needed to learn",
-          "variant": "field034"
-        }
-      ],
-      "content04": [
-        {
-          "_block": "heading",
-          "text": "Research approach",
-          "variant": "field040"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I ran an unmoderated usability study with 15 participants through Askable. The study combined prototype tasks with open-ended questions about what participants thought the information meant.</p>",
-          "variant": "field041"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Since I was testing comprehension, I asked participants to explain Spending Power in their own words before and after exploring the education experience.</p>",
-          "variant": "field042"
-        }
-      ],
-      "content05": [
-        {
-          "_block": "label",
-          "text": "Synthesis",
-          "variant": "field049"
-        },
-        {
-          "_block": "heading",
-          "text": "How I analyzed the responses",
-          "variant": "field050"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I coded participant responses by question, grouped similar answers, and looked for patterns across the study. I then compared those patterns against the research questions to identify the findings that mattered most.</p>",
-          "variant": "field051"
-        }
-      ],
-      "content06": [
-        {
-          "_block": "label",
-          "text": "Findings",
-          "variant": "field056"
-        },
-        {
-          "_block": "heading",
-          "text": "The education improved understanding, but some questions remained",
-          "variant": "field057"
-        }
-      ],
-      "content07": [
-        {
-          "_block": "subheading",
-          "text": "Initial mental models of Spending Power varied",
-          "variant": "field058"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Participants understood that Spending Power was connected to financing a purchase, but described it in different ways. Some saw it as a loan, credit amount, spending limit, approved amount, or estimate.</p>",
-          "variant": "field059"
-        }
-      ],
+      "content01": [],
+      "content02": [],
+      "content03": [],
+      "content04": [],
+      "content05": [],
+      "content06": [],
+      "content07": [],
       "content08": [
         {
           "_block": "quote",
@@ -230,18 +54,7 @@
           "variant": "field061"
         }
       ],
-      "content09": [
-        {
-          "_block": "subheading",
-          "text": "Interest and fees were still unclear",
-          "variant": "field062"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Participants naturally connected Spending Power with the cost of financing and wanted to know more about interest and fees. When that information wasn't available, some participants filled the gap with their own assumptions.</p>",
-          "variant": "field063"
-        }
-      ],
+      "content09": [],
       "content10": [
         {
           "_block": "quote",
@@ -254,18 +67,7 @@
           "variant": "field065"
         }
       ],
-      "content11": [
-        {
-          "_block": "subheading",
-          "text": "The education experience improved overall understanding",
-          "variant": "field066"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>After reviewing the education content, participants generally had a clearer understanding that Spending Power was an estimate and that the amount could differ by store or financing option.</p>",
-          "variant": "field067"
-        }
-      ],
+      "content11": [],
       "content12": [
         {
           "_block": "quote",
@@ -278,18 +80,7 @@
           "variant": "field069"
         }
       ],
-      "content13": [
-        {
-          "_block": "subheading",
-          "text": "Some users misinterpreted the financing breakdown",
-          "variant": "field070"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>A small group interpreted the lease-to-own and installment-loan amounts as combined, sequential, or as the amount borrowed compared with the amount repaid.</p>",
-          "variant": "field071"
-        }
-      ],
+      "content13": [],
       "content14": [
         {
           "_block": "quote",
@@ -302,18 +93,7 @@
           "variant": "field073"
         }
       ],
-      "content15": [
-        {
-          "_block": "subheading",
-          "text": "The estimate did not significantly reduce shopping confidence",
-          "variant": "field074"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Most participants said they would continue shopping even if their final Spending Power changed. Many expected some variation or wanted to see the final amount before deciding. A large or unclear change was more likely to create hesitation.</p>",
-          "variant": "field075"
-        }
-      ],
+      "content15": [],
       "content16": [
         {
           "_block": "quote",
@@ -326,40 +106,8 @@
           "variant": "field077"
         }
       ],
-      "content17": [
-        {
-          "_block": "label",
-          "text": "Recommendation",
-          "variant": "field078"
-        },
-        {
-          "_block": "heading",
-          "text": "Give customers an easier way to understand financing costs",
-          "variant": "field079"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p><strong>Add interest and fee information to the FAQ:</strong> Interest and fees were the clearest unanswered questions in the study. I recommended adding this information to the FAQ so customers could find it without adding more content to the main education experience.</p>",
-          "variant": "field080"
-        }
-      ],
-      "content18": [
-        {
-          "_block": "label",
-          "text": "Outcomes",
-          "variant": "field081"
-        },
-        {
-          "_block": "heading",
-          "text": "What the study answered",
-          "variant": "field082"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The education experience helped customers build a clearer understanding of Spending Power and showed that the estimated nature of Spending Power wasn't the main source of hesitation. Instead, financing costs remained a key information gap, which gave the team a clearer picture of what the education experience was already doing well and where customers still needed more information.</p>",
-          "variant": "field083"
-        }
-      ],
+      "content17": [],
+      "content18": [],
       "field141": "assets/images/snap-finance/spending-power.png",
       "field142": "Snap Finance Spending Power estimate with lease-to-own and installment-loan amounts",
       "field027": "Spending Power and financing breakdown",
@@ -380,61 +128,44 @@
       "field052": "Participant response",
       "field053": "Code",
       "field054": "Theme",
-      "field055": "Finding"
+      "field055": "Finding",
+      "content01Body": "\n                        <p>New and returning customers can receive an estimated Spending Power amount that represents how much they may be able to spend with Snap at participating stores.</p>\n                        <p>Customers can also see how that amount differs by financing option and open an education screen to learn more. The team wanted to know whether that content actually helped customers understand what Spending Power was and how to use it.</p>",
+      "content02Label1": "Problem",
+      "content02Heading": "Customers could see their Spending Power. But did they know what it meant?",
+      "content02Body": "\n                        <p>Spending Power is a complex financial concept that Snap has been struggling to communicate effectively. Customers often interpret it as a loan, credit amount, spending limit, approved amount, or something else entirely.</p>\n                        <p>I wanted to understand the mental model customers started with, how the education experience changed that understanding, and what questions were still left unanswered.</p>",
+      "content03Label1": "Research goals and methodology",
+      "content03Heading": "What I needed to learn",
+      "content04Heading": "Research approach",
+      "content04Body": "\n                        <p>I ran an unmoderated usability study with 15 participants through Askable. The study combined prototype tasks with open-ended questions about what participants thought the information meant.</p>\n                        <p>Since I was testing comprehension, I asked participants to explain Spending Power in their own words before and after exploring the education experience.</p>",
+      "content05Label1": "Synthesis",
+      "content05Heading": "How I analyzed the responses",
+      "content05Body": "\n                        <p>I coded participant responses by question, grouped similar answers, and looked for patterns across the study. I then compared those patterns against the research questions to identify the findings that mattered most.</p>",
+      "content06Label1": "Findings",
+      "content06Heading": "The education improved understanding, but some questions remained",
+      "content07Heading": "Initial mental models of Spending Power varied",
+      "content07Body": "<p>Participants understood that Spending Power was connected to financing a purchase, but described it in different ways. Some saw it as a loan, credit amount, spending limit, approved amount, or estimate.</p>",
+      "content09Heading": "Interest and fees were still unclear",
+      "content09Body": "<p>Participants naturally connected Spending Power with the cost of financing and wanted to know more about interest and fees. When that information wasn't available, some participants filled the gap with their own assumptions.</p>",
+      "content11Heading": "The education experience improved overall understanding",
+      "content11Body": "<p>After reviewing the education content, participants generally had a clearer understanding that Spending Power was an estimate and that the amount could differ by store or financing option.</p>",
+      "content13Heading": "Some users misinterpreted the financing breakdown",
+      "content13Body": "<p>A small group interpreted the lease-to-own and installment-loan amounts as combined, sequential, or as the amount borrowed compared with the amount repaid.</p>",
+      "content15Heading": "The estimate did not significantly reduce shopping confidence",
+      "content15Body": "<p>Most participants said they would continue shopping even if their final Spending Power changed. Many expected some variation or wanted to see the final amount before deciding. A large or unclear change was more likely to create hesitation.</p>",
+      "content17Label1": "Recommendation",
+      "content17Heading": "Give customers an easier way to understand financing costs",
+      "content17Body": "\n                        <p><strong>Add interest and fee information to the FAQ:</strong> Interest and fees were the clearest unanswered questions in the study. I recommended adding this information to the FAQ so customers could find it without adding more content to the main education experience.</p>",
+      "content18Label1": "Outcomes",
+      "content18Heading": "What the study answered",
+      "content18Body": "\n                        <p>The education experience helped customers build a clearer understanding of Spending Power and showed that the estimated nature of Spending Power wasn't the main source of hesitation. Instead, financing costs remained a key information gap, which gave the team a clearer picture of what the education experience was already doing well and where customers still needed more information.</p>",
+      "sectionLabel": "Featured Project",
+      "name": "Spending Power Education"
     },
     {
       "_block": "layout04",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "Project two",
-          "variant": "field084"
-        },
-        {
-          "_block": "heading",
-          "text": "Servicing Messages",
-          "variant": "field085"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Returning customers may see messages about their account and payment status when they return to the Snap Finance app after making a purchase.</p>",
-          "variant": "field086"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I ran two unmoderated usability studies with 30 total participants: one focused on urgent header alerts and the other on lower-priority banners.</p>",
-          "variant": "field087"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The goal was to understand whether customers noticed the messages, interpreted them correctly, understood the intended urgency, and knew what to do next.</p>",
-          "variant": "field088"
-        }
-      ],
-      "content02": [
-        {
-          "_block": "label",
-          "text": "Active header alerts",
-          "variant": "field089"
-        },
-        {
-          "_block": "heading",
-          "text": "Urgent payment alerts were clear and noticeable",
-          "variant": "field090"
-        }
-      ],
-      "content03": [
-        {
-          "_block": "subheading",
-          "text": "The alert was understood as payment-related and urgent",
-          "variant": "field092"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Participants generally understood that a payment was due or past due. The red color, bold styling, and placement at the top of the screen helped the message stand out and communicate that action was needed.</p>",
-          "variant": "field093"
-        }
-      ],
+      "content01": [],
+      "content02": [],
+      "content03": [],
       "content04": [
         {
           "_block": "quote",
@@ -447,18 +178,7 @@
           "variant": "field095"
         }
       ],
-      "content05": [
-        {
-          "_block": "subheading",
-          "text": "The alert also shaped how customers viewed Snap",
-          "variant": "field096"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Participants saw the alert as evidence that Snap was proactive about communicating important account and payment information; overall, this created a neutral to positive impression of the brand.</p>",
-          "variant": "field097"
-        }
-      ],
+      "content05": [],
       "content06": [
         {
           "_block": "quote",
@@ -471,30 +191,8 @@
           "variant": "field099"
         }
       ],
-      "content07": [
-        {
-          "_block": "label",
-          "text": "Passive banners",
-          "variant": "field100"
-        },
-        {
-          "_block": "heading",
-          "text": "The banner communicated the topic, but not the account status",
-          "variant": "field101"
-        }
-      ],
-      "content08": [
-        {
-          "_block": "subheading",
-          "text": "Customers read the banner as a payment reminder",
-          "variant": "field103"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The banner was meant to confirm that a payment had already been scheduled. Instead, participants often described it as an upcoming due-date reminder; they understood that the message was about a payment, but not the exact status it was trying to communicate.</p>",
-          "variant": "field104"
-        }
-      ],
+      "content07": [],
+      "content08": [],
       "content09": [
         {
           "_block": "quote",
@@ -507,18 +205,7 @@
           "variant": "field106"
         }
       ],
-      "content10": [
-        {
-          "_block": "subheading",
-          "text": "Shopping content drew more attention",
-          "variant": "field107"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Spending Power and shopping categories stood out more than the banner. Its lower visual salience made it easier to overlook unless participants were closely scanning the screen.</p>",
-          "variant": "field108"
-        }
-      ],
+      "content10": [],
       "content11": [
         {
           "_block": "quote",
@@ -531,18 +218,7 @@
           "variant": "field110"
         }
       ],
-      "content12": [
-        {
-          "_block": "subheading",
-          "text": "Payment status raised questions about Spending Power",
-          "variant": "field111"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Some participants wondered whether a missed or past-due payment would affect their available Spending Power and ability to keep shopping.</p>",
-          "variant": "field112"
-        }
-      ],
+      "content12": [],
       "content13": [
         {
           "_block": "quote",
@@ -555,152 +231,65 @@
           "variant": "field114"
         }
       ],
-      "content14": [
-        {
-          "_block": "label",
-          "text": "Recommendation",
-          "variant": "field115"
-        },
-        {
-          "_block": "heading",
-          "text": "Make positive account updates easier to notice",
-          "variant": "field116"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p><strong>Increase banner salience and use green for positive account statuses:</strong> I recommended changing the banner treatment to green to help it stand out and reinforce that the message represented a positive account status, such as a payment already being scheduled.</p>",
-          "variant": "field117"
-        }
-      ],
-      "content15": [
-        {
-          "_block": "label",
-          "text": "Outcomes",
-          "variant": "field118"
-        },
-        {
-          "_block": "heading",
-          "text": "What the study answered",
-          "variant": "field119"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The studies validated that the active header alert could communicate urgent payment information effectively and  also identified a comprehension and visibility risk in the passive banner, giving the team direction for strengthening its visual salience and making account status clearer.</p>",
-          "variant": "field120"
-        }
-      ],
+      "content14": [],
+      "content15": [],
       "field145": "assets/images/snap-finance/header-alert.png",
       "field146": "Red overdue-payment header alert at the top of the Snap Finance app",
       "field091": "Active header alert for an overdue payment",
       "field147": "assets/images/snap-finance/passive-banner.png",
       "field148": "Scheduled-payment banner below Spending Power in the Snap Finance app",
-      "field102": "Passive banner confirming a scheduled payment"
+      "field102": "Passive banner confirming a scheduled payment",
+      "content01Body": "\n                        <p>Returning customers may see messages about their account and payment status when they return to the Snap Finance app after making a purchase.</p>\n                        <p>I ran two unmoderated usability studies with 30 total participants: one focused on urgent header alerts and the other on lower-priority banners.</p>\n                        <p>The goal was to understand whether customers noticed the messages, interpreted them correctly, understood the intended urgency, and knew what to do next.</p>",
+      "content02Label1": "Active header alerts",
+      "content02Heading": "Urgent payment alerts were clear and noticeable",
+      "content03Heading": "The alert was understood as payment-related and urgent",
+      "content03Body": "<p>Participants generally understood that a payment was due or past due. The red color, bold styling, and placement at the top of the screen helped the message stand out and communicate that action was needed.</p>",
+      "content05Heading": "The alert also shaped how customers viewed Snap",
+      "content05Body": "<p>Participants saw the alert as evidence that Snap was proactive about communicating important account and payment information; overall, this created a neutral to positive impression of the brand.</p>",
+      "content07Label1": "Passive banners",
+      "content07Heading": "The banner communicated the topic, but not the account status",
+      "content08Heading": "Customers read the banner as a payment reminder",
+      "content08Body": "<p>The banner was meant to confirm that a payment had already been scheduled. Instead, participants often described it as an upcoming due-date reminder; they understood that the message was about a payment, but not the exact status it was trying to communicate.</p>",
+      "content10Heading": "Shopping content drew more attention",
+      "content10Body": "<p>Spending Power and shopping categories stood out more than the banner. Its lower visual salience made it easier to overlook unless participants were closely scanning the screen.</p>",
+      "content12Heading": "Payment status raised questions about Spending Power",
+      "content12Body": "<p>Some participants wondered whether a missed or past-due payment would affect their available Spending Power and ability to keep shopping.</p>",
+      "content14Label1": "Recommendation",
+      "content14Heading": "Make positive account updates easier to notice",
+      "content14Body": "\n                        <p><strong>Increase banner salience and use green for positive account statuses:</strong> I recommended changing the banner treatment to green to help it stand out and reinforce that the message represented a positive account status, such as a payment already being scheduled.</p>",
+      "content15Label1": "Outcomes",
+      "content15Heading": "What the study answered",
+      "content15Body": "\n                        <p>The studies validated that the active header alert could communicate urgent payment information effectively and  also identified a comprehension and visibility risk in the passive banner, giving the team direction for strengthening its visual salience and making account status clearer.</p>",
+      "sectionLabel": "Project two",
+      "name": "Servicing Messages"
     },
     {
       "_block": "layout05",
-      "content01": [
-        {
-          "_block": "label",
-          "text": "Project three",
-          "variant": "field121"
-        },
-        {
-          "_block": "heading",
-          "text": "rastrack",
-          "variant": "field122"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Research recommendations can become difficult to follow after a readout, especially when their status is spread across different slide decks and conversations.</p>",
-          "variant": "field123"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I noticed that gap during my internship and explored how a centralized tool could make recommendation adoption easier to track.</p>",
-          "variant": "field124"
-        }
-      ],
-      "content02": [
-        {
-          "_block": "subheading",
-          "text": "The problem",
-          "variant": "field125"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>There was no central place to see whether a recommendation had been adopted, committed, communicated, or canceled.</p>",
-          "variant": "field126"
-        }
-      ],
-      "content03": [
-        {
-          "_block": "subheading",
-          "text": "The concept",
-          "variant": "field127"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I used the Nielsen Norman Group's Recommendation Adoption Score (RAS) as a starting point and translated it into a workflow for tracking recommendations, status, impact, and adoption trends.</p>",
-          "variant": "field128"
-        }
-      ],
-      "content04": [
-        {
-          "_block": "subheading",
-          "text": "What I did",
-          "variant": "field129"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>I identified gaps in the existing process, defined the product requirements, designed the interface, and built a working web prototype. I also used AI tools throughout the design and development process.</p>",
-          "variant": "field130"
-        }
-      ],
-      "content05": [
-        {
-          "_block": "heading",
-          "text": "What rastrack could help make visible",
-          "variant": "field132"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>The goal was to make research impact easier to track over time: where recommendations stalled, which high-impact items needed follow-up, and how much research work ultimately made its way into the product.</p>",
-          "variant": "field133"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Unlike the usability studies, rastrack was an exploratory side project, so I treat these as potential outcomes rather than measured impact.</p>",
-          "variant": "field134"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>You can visit the site at this url: rastrack.vercel.app</p>",
-          "variant": "field135"
-        }
-      ],
+      "content01": [],
+      "content02": [],
+      "content03": [],
+      "content04": [],
+      "content05": [],
       "field149": "assets/images/snap-finance/rastrack.png",
       "field150": "rastrack dashboard showing Recommendation Adoption Score, study metrics, recommendation statuses, trends, and items needing attention",
-      "field131": "rastrack dashboard for tracking research recommendations and adoption"
+      "field131": "rastrack dashboard for tracking research recommendations and adoption",
+      "content01Body": "\n                        <p>Research recommendations can become difficult to follow after a readout, especially when their status is spread across different slide decks and conversations.</p>\n                        <p>I noticed that gap during my internship and explored how a centralized tool could make recommendation adoption easier to track.</p>",
+      "content02Heading": "The problem",
+      "content02Body": "<p>There was no central place to see whether a recommendation had been adopted, committed, communicated, or canceled.</p>",
+      "content03Heading": "The concept",
+      "content03Body": "<p>I used the Nielsen Norman Group's Recommendation Adoption Score (RAS) as a starting point and translated it into a workflow for tracking recommendations, status, impact, and adoption trends.</p>",
+      "content04Heading": "What I did",
+      "content04Body": "<p>I identified gaps in the existing process, defined the product requirements, designed the interface, and built a working web prototype. I also used AI tools throughout the design and development process.</p>",
+      "content05Heading": "What rastrack could help make visible",
+      "content05Body": "\n                        <p>The goal was to make research impact easier to track over time: where recommendations stalled, which high-impact items needed follow-up, and how much research work ultimately made its way into the product.</p>\n                        <p>Unlike the usability studies, rastrack was an exploratory side project, so I treat these as potential outcomes rather than measured impact.</p>\n                        <p>You can visit the site at this url: rastrack.vercel.app</p>",
+      "sectionLabel": "Project three",
+      "name": "rastrack"
     },
     {
       "_block": "layout06",
-      "content01": [
-        {
-          "_block": "heading",
-          "text": "Takeaways",
-          "variant": "field136"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>This internship taught me how research fits into day-to-day product decisions. I learned to start with the decision a team needed to make, then design the study around the evidence they needed. I also became more comfortable with qualitative analysis: I had experience coding participant feedback, but the harder part was deciding which patterns mattered and turning them into a clear story for stakeholders.</p>",
-          "variant": "field137"
-        },
-        {
-          "_block": "paragraph",
-          "body": "<p>Working across product research and rastrack also changed how I think about research impact. A study doesn't end when the readout is presented, and what happens to those recommendations afterward matters too.</p>",
-          "variant": "field138"
-        }
-      ]
+      "content01": [],
+      "content01Body": "\n                        <p>This internship taught me how research fits into day-to-day product decisions. I learned to start with the decision a team needed to make, then design the study around the evidence they needed. I also became more comfortable with qualitative analysis: I had experience coding participant feedback, but the harder part was deciding which patterns mattered and turning them into a clear story for stakeholders.</p>\n                        <p>Working across product research and rastrack also changed how I think about research impact. A study doesn't end when the readout is presented, and what happens to those recommendations afterward matters too.</p>",
+      "name": "Takeaways"
     }
   ]
 }

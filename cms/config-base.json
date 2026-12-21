@@ -412,7 +412,8 @@
           "description": "Add, remove or reorder sections. Each section contains its own flexible content blocks.",
           "list": {
             "collapsible": {
-              "collapsed": true
+              "collapsed": true,
+              "summary": "{name}"
             }
           },
           "blocks": [
@@ -667,25 +668,36 @@
       "type": "object",
       "fields": [
         {
+          "name": "name",
+          "label": "Heading",
+          "type": "string",
+          "description": "Leave blank for a section without a heading."
+        },
+        {
+          "name": "sectionLabel",
+          "label": "Section label (optional)",
+          "type": "string"
+        },
+        {
+          "name": "body",
+          "label": "Body",
+          "component": "cms_writer"
+        },
+        {
           "name": "blocks",
-          "component": "cms_content",
-          "label": "Contents",
-          "default": [
-            {
-              "_block": "paragraph",
-              "body": "<p></p>"
-            }
-          ]
+          "label": "Additional blocks",
+          "component": "cms_content"
         }
       ]
     },
     "cms_content": {
       "type": "block",
       "label": "Contents",
-      "description": "Add a Text block to write multiple paragraphs, headings, lists or quotes with the / menu. Use separate image or gallery blocks for custom image arrangements. Drag blocks to rearrange them.",
+      "description": "Add blocks only when you need to move them separately.",
       "list": {
         "collapsible": {
-          "collapsed": false
+          "collapsed": true,
+          "summary": "{_block}"
         }
       },
       "blocks": [
@@ -734,6 +746,34 @@
           "component": "cms_divider"
         }
       ]
+    },
+    "cms_writer": {
+      "label": "Write content",
+      "type": "rich-text",
+      "options": {
+        "format": "html",
+        "media": "images",
+        "switcher": false,
+        "html": {
+          "keep": [
+            "div.cms-section-label",
+            "div.cms-callout"
+          ]
+        },
+        "snippets": [
+          {
+            "label": "Section label",
+            "source": "<div class=\"cms-section-label\"><p>Section label</p></div>",
+            "format": "html"
+          },
+          {
+            "label": "Callout",
+            "source": "<div class=\"cms-callout\"><p>Write a key takeaway.</p></div>",
+            "format": "html"
+          }
+        ]
+      },
+      "description": "Type / for formatting and images. Press Enter for another paragraph."
     }
   }
 }

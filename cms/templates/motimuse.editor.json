@@ -67,7 +67,8 @@
       "type": "block",
       "list": {
         "collapsible": {
-          "collapsed": true
+          "collapsed": true,
+          "summary": "{name}"
         }
       },
       "blocks": [
@@ -77,34 +78,79 @@
         },
         {
           "name": "layout01",
-          "label": "About",
+          "label": "Layout: About",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "About",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout02",
-          "label": "How can we motivate students to practice their instruments?",
+          "label": "Layout: The problem",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "How can we motivate students to practice their instruments?",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout03",
-          "label": "Gamifying music practice",
+          "label": "Layout: Solution",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Gamifying music practice",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field062",
@@ -126,12 +172,29 @@
         },
         {
           "name": "layout04",
-          "label": "What are the pain points?",
+          "label": "Layout: Discovery",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "What are the pain points?",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field064",
@@ -150,30 +213,71 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content02",
-              "label": "Inconsistent Practice",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content03",
-              "label": "Motivation Barriers",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content04Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content04Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content04",
-              "label": "Accountability Challenges",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout05",
-          "label": "Competitive analysis",
+          "label": "Layout: Competitive analysis",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Competitive analysis",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field066",
@@ -195,12 +299,29 @@
         },
         {
           "name": "layout06",
-          "label": "Early sketches",
+          "label": "Layout: Wireframing",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Early sketches",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field068",
@@ -222,12 +343,23 @@
         },
         {
           "name": "layout07",
-          "label": "Low-fidelity wireframes",
+          "label": "Layout: Low-fidelity wireframes",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Low-fidelity wireframes",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field070",
@@ -281,17 +413,44 @@
         },
         {
           "name": "layout08",
-          "label": "Main features",
+          "label": "Layout: Final designs",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Main features",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content02",
-              "label": "Building Consistency",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field076",
@@ -326,9 +485,19 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content03",
-              "label": "Making Practice Fun",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field080",
@@ -363,9 +532,19 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content04Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content04Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content04",
-              "label": "Fostering Motivation",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field084",
@@ -384,9 +563,19 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content05Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content05Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content05",
-              "label": "Ensuring Accountability",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field086",
@@ -424,17 +613,38 @@
         },
         {
           "name": "layout09",
-          "label": "Additional features",
+          "label": "Layout: Additional features",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Additional features",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content02",
-              "label": "Regulating tech use",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field090",
@@ -469,9 +679,19 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content03",
-              "label": "Tracking Student Progress",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field094",
@@ -509,12 +729,24 @@
         },
         {
           "name": "layout10",
-          "label": "The final product!",
+          "label": "Layout: Prototype",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
               "name": "content01",
-              "label": "The final product!",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field098",
@@ -536,12 +768,23 @@
         },
         {
           "name": "layout11",
-          "label": "Next steps",
+          "label": "Layout: Next steps",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Next steps",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field055",
@@ -577,12 +820,23 @@
         },
         {
           "name": "layout12",
-          "label": "Wrapping it up",
+          "label": "Layout: Wrapping it up",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Wrapping it up",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         }

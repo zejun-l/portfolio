@@ -77,7 +77,8 @@
       "type": "block",
       "list": {
         "collapsible": {
-          "collapsed": true
+          "collapsed": true,
+          "summary": "{name}"
         }
       },
       "blocks": [
@@ -87,30 +88,76 @@
         },
         {
           "name": "layout01",
-          "label": "A record store for the person who hasn’t picked a record yet",
+          "label": "Layout: The project at a glance",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "A record store for the person who hasn’t picked a record yet",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout02",
-          "label": "Give a familiar transaction an unfamiliar character",
+          "label": "Layout: The brief",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Give a familiar transaction an unfamiliar character",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout03",
-          "label": "A shop can have an editorial voice",
+          "label": "Layout: Looking outward",
           "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
             {
               "name": "field092",
               "label": "Image — Original inspiration analysis comparing Rough Trade’s editorial storef",
@@ -133,25 +180,57 @@
               "type": "string"
             },
             {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "A shop can have an editorial voice",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout04",
-          "label": "Give the whole store a shared foundation",
+          "label": "Layout: Decision 01 · Building the design system",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Give the whole store a shared foundation",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content02",
-              "label": "Typography with room for both personality and detail",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field094",
@@ -212,9 +291,19 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content03",
-              "label": "Variables that carry the rules between breakpoints",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field100",
@@ -254,9 +343,19 @@
               "description": "Describe what the image shows for accessibility."
             },
             {
+              "name": "content04Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content04Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content04",
-              "label": "A palette organized by what each color does",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field104",
@@ -322,9 +421,19 @@
               "type": "string"
             },
             {
+              "name": "content05Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content05Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content05",
-              "label": "Buttons that account for more than the default state",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field110",
@@ -369,9 +478,19 @@
               "type": "string"
             },
             {
+              "name": "content06Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content06Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content06",
-              "label": "Product cards that adapt to browsing and playback",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field114",
@@ -416,9 +535,19 @@
               "type": "string"
             },
             {
+              "name": "content07Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content07Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content07",
-              "label": "Reusable inputs for the less glamorous screens",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field118",
@@ -445,8 +574,20 @@
         },
         {
           "name": "layout05",
-          "label": "Start with an invitation",
+          "label": "Layout: Decision 02 · Discovery",
           "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
             {
               "name": "field120",
               "label": "Image — Homepage hero featuring a weekly highlight followed by the Local Legen",
@@ -469,16 +610,33 @@
               "type": "string"
             },
             {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Start with an invitation",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout06",
-          "label": "Let the music help someone decide",
+          "label": "Layout: Decision 03 · Listening and choosing",
           "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
             {
               "name": "field122",
               "label": "Image — Desktop catalogue with format navigation, genre filters, sorting, prod",
@@ -501,9 +659,14 @@
               "type": "string"
             },
             {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Let the music help someone decide",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field124",
@@ -530,8 +693,20 @@
         },
         {
           "name": "layout07",
-          "label": "Rearrange the experience, not just the pixels",
+          "label": "Layout: Decision 04 · Responsive behavior",
           "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
             {
               "name": "field126",
               "label": "Image — 1512px desktop homepage with a side-by-side headline and weekly-highli",
@@ -575,16 +750,33 @@
               "type": "string"
             },
             {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Rearrange the experience, not just the pixels",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout08",
-          "label": "At checkout, clarity takes the lead",
+          "label": "Layout: Decision 05 · Finishing the purchase",
           "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
             {
               "name": "field130",
               "label": "Image — Shopping cart showing two releases, quantity and removal controls, est",
@@ -607,9 +799,14 @@
               "type": "string"
             },
             {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "At checkout, clarity takes the lead",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field132",
@@ -657,8 +854,20 @@
         },
         {
           "name": "layout09",
-          "label": "What came together—and what still needs work",
+          "label": "Layout: Reflection",
           "fields": [
+            {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
             {
               "name": "field136",
               "label": "Image — Community Radio’s 404 screen uses an orange record as the zero and off",
@@ -681,20 +890,36 @@
               "type": "string"
             },
             {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "What came together—and what still needs work",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout10",
-          "label": "Next steps",
+          "label": "Layout: Next steps",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Next steps",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field086",
@@ -730,12 +955,18 @@
         },
         {
           "name": "layout11",
-          "label": "Explore the work",
+          "label": "Layout: Explore the work",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
               "name": "content01",
-              "label": "Explore the work",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         }

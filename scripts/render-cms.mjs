@@ -67,10 +67,19 @@ export function renderSections(sections,metadata={layouts:{},variants:{}},specs=
     if(sections==null)return '';
     if(!Array.isArray(sections))throw new Error('Case study sections must be a list.');
     return sections.map(section=>{
-        if(section._block==='section')return '<section class="case-study-section cms-extra-section">'+renderBlocks(section.blocks,metadata.variants)+'</section>';
+        if(section._block==='section')return '<section class="case-study-section cms-extra-section">'+
+            (section.sectionLabel?'<p class="case-study-kicker">'+escapeText(section.sectionLabel)+'</p>':'')+
+            (section.name?'<h2>'+escapeText(section.name)+'</h2>':'')+
+            rich(section.body)+renderBlocks(section.blocks,metadata.variants)+'</section>';
         const layout=metadata.layouts[section._block];
         if(!layout)throw new Error('Unknown case study section: '+section._block);
-        return layout.html.replace(/%%CMS_LIST_(content\d+)%%/g,(_,key)=>renderBlocks(section[key],metadata.variants))
+        const direct=metadata.direct?.[section._block]||{};
+        return layout.html.replace(/%%CMS_DIRECT_([a-zA-Z0-9]+)%%/g,(_,key)=>{
+            const field=direct[key];
+            if(!field)throw new Error('Missing direct field mapping: '+key);
+            if(field.kind==='rich')return rich(section[key]);
+            return section[key]?field.prefix+field.html.replace('%%VALUE%%',()=>escapeText(section[key])):'';
+        }).replace(/%%CMS_LIST_(content\d+)%%/g,(_,key)=>renderBlocks(section[key],metadata.variants))
             .replace(/%%CMS_(field\d+)%%/g,(_,key)=>renderField(section[key],specs[key],key));
     }).join('');
 }

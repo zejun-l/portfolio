@@ -67,7 +67,8 @@
       "type": "block",
       "list": {
         "collapsible": {
-          "collapsed": true
+          "collapsed": true,
+          "summary": "{name}"
         }
       },
       "blocks": [
@@ -77,49 +78,125 @@
         },
         {
           "name": "layout01",
-          "label": "From research question to readout",
+          "label": "Layout: Internship overview",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "From research question to readout",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout02",
-          "label": "What did I work on?",
+          "label": "Layout: Three projects",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
               "name": "content01",
-              "label": "What did I work on?",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content02",
-              "label": "Spending Power Education",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content03",
-              "label": "Servicing Messages",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content04Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content04Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content04",
-              "label": "rastrack",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout03",
-          "label": "Spending Power Education",
+          "label": "Layout: Featured Project",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Spending Power Education",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field141",
@@ -164,14 +241,39 @@
               "type": "string"
             },
             {
+              "name": "content02Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content02",
-              "label": "Customers could see their Spending Power. But did they know what it meant?",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content03Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
             },
             {
               "name": "content03",
-              "label": "What I needed to learn",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field035",
@@ -224,9 +326,19 @@
               }
             },
             {
+              "name": "content04Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content04Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content04",
-              "label": "Research approach",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field043",
@@ -259,9 +371,24 @@
               "type": "string"
             },
             {
+              "name": "content05Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content05Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content05Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content05",
-              "label": "How I analyzed the responses",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field052",
@@ -284,14 +411,34 @@
               "type": "string"
             },
             {
+              "name": "content06Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content06Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
               "name": "content06",
-              "label": "The education improved understanding, but some questions remained",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content07Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content07Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content07",
-              "label": "Initial mental models of Spending Power varied",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "content08",
@@ -299,9 +446,19 @@
               "component": "cms_content"
             },
             {
+              "name": "content09Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content09Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content09",
-              "label": "Interest and fees were still unclear",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "content10",
@@ -309,9 +466,19 @@
               "component": "cms_content"
             },
             {
+              "name": "content11Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content11Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content11",
-              "label": "The education experience improved overall understanding",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "content12",
@@ -319,9 +486,19 @@
               "component": "cms_content"
             },
             {
+              "name": "content13Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content13Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content13",
-              "label": "Some users misinterpreted the financing breakdown",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "content14",
@@ -329,9 +506,19 @@
               "component": "cms_content"
             },
             {
+              "name": "content15Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content15Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content15",
-              "label": "The estimate did not significantly reduce shopping confidence",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "content16",
@@ -339,30 +526,87 @@
               "component": "cms_content"
             },
             {
+              "name": "content17Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content17Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content17Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content17",
-              "label": "Give customers an easier way to understand financing costs",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content18Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content18Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content18Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content18",
-              "label": "What the study answered",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout04",
-          "label": "Servicing Messages",
+          "label": "Layout: Project two",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Servicing Messages",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
             },
             {
               "name": "content02",
-              "label": "Urgent payment alerts were clear and noticeable",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field145",
@@ -386,9 +630,19 @@
               "type": "string"
             },
             {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content03",
-              "label": "The alert was understood as payment-related and urgent",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "content04",
@@ -396,9 +650,19 @@
               "component": "cms_content"
             },
             {
+              "name": "content05Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content05Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content05",
-              "label": "The alert also shaped how customers viewed Snap",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "content06",
@@ -406,9 +670,19 @@
               "component": "cms_content"
             },
             {
+              "name": "content07Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content07Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
               "name": "content07",
-              "label": "The banner communicated the topic, but not the account status",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field147",
@@ -432,9 +706,19 @@
               "type": "string"
             },
             {
+              "name": "content08Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content08Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content08",
-              "label": "Customers read the banner as a payment reminder",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "content09",
@@ -442,9 +726,19 @@
               "component": "cms_content"
             },
             {
+              "name": "content10Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content10Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content10",
-              "label": "Shopping content drew more attention",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "content11",
@@ -452,9 +746,19 @@
               "component": "cms_content"
             },
             {
+              "name": "content12Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content12Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content12",
-              "label": "Payment status raised questions about Spending Power",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "content13",
@@ -462,40 +766,117 @@
               "component": "cms_content"
             },
             {
+              "name": "content14Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content14Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content14Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content14",
-              "label": "Make positive account updates easier to notice",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content15Label1",
+              "type": "string",
+              "label": "Section label (optional)"
+            },
+            {
+              "name": "content15Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content15Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content15",
-              "label": "What the study answered",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout05",
-          "label": "rastrack",
+          "label": "Layout: Project three",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "sectionLabel",
+              "type": "string",
+              "label": "Section label (optional)",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "rastrack",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content02Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content02Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content02",
-              "label": "The problem",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content03Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content03Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content03",
-              "label": "The concept",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
+            },
+            {
+              "name": "content04Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content04Body",
+              "component": "cms_writer",
+              "label": "Body"
             },
             {
               "name": "content04",
-              "label": "What I did",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             },
             {
               "name": "field149",
@@ -519,20 +900,41 @@
               "type": "string"
             },
             {
+              "name": "content05Heading",
+              "type": "string",
+              "label": "Subheading"
+            },
+            {
+              "name": "content05Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content05",
-              "label": "What rastrack could help make visible",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         },
         {
           "name": "layout06",
-          "label": "Takeaways",
+          "label": "Layout: Takeaways",
           "fields": [
             {
+              "name": "name",
+              "type": "string",
+              "label": "Heading",
+              "description": "Leave blank to hide this text."
+            },
+            {
+              "name": "content01Body",
+              "component": "cms_writer",
+              "label": "Body"
+            },
+            {
               "name": "content01",
-              "label": "Takeaways",
-              "component": "cms_content"
+              "component": "cms_content",
+              "label": "Additional blocks"
             }
           ]
         }

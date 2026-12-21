@@ -1,22 +1,22 @@
 {
   "layouts": {
     "layout01": {
-      "html": "\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content01%%\n                    </section>"
+      "html": "\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%\n                    </section>"
     },
     "layout02": {
-      "html": "\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content01%%\n                        <div class=\"case-study-insights snap-project-overview\">\n                            <section class=\"snap-featured-project\"><span>01</span>%%CMS_LIST_content02%%</section>\n                            <section><span>02</span>%%CMS_LIST_content03%%</section>\n                            <section><span>03</span>%%CMS_LIST_content04%%</section>\n                        </div>\n                    </section>"
+      "html": "\n\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_LIST_content01%%\n                        <div class=\"case-study-insights snap-project-overview\">\n                            <section class=\"snap-featured-project\"><span>01</span>%%CMS_DIRECT_content02Heading%%%%CMS_DIRECT_content02Body%%%%CMS_LIST_content02%%</section>\n                            <section><span>02</span>%%CMS_DIRECT_content03Heading%%%%CMS_DIRECT_content03Body%%%%CMS_LIST_content03%%</section>\n                            <section><span>03</span>%%CMS_DIRECT_content04Heading%%%%CMS_DIRECT_content04Body%%%%CMS_LIST_content04%%</section>\n                        </div>\n                    </section>"
     },
     "layout03": {
-      "html": "\n                    <div class=\"snap-project-group snap-project-spending-power\">\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content01%%\n                        <div class=\"snap-screen-pair\">\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field141%%\" alt=\"%%CMS_field142%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field027%%</figcaption></figure>\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field143%%\" alt=\"%%CMS_field144%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field028%%</figcaption></figure>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content02%%\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content03%%\n                        <ul class=\"snap-learning-list\">\n                            <li>%%CMS_field035%%</li>\n                            <li>%%CMS_field036%%</li>\n                            <li>%%CMS_field037%%</li>\n                            <li>%%CMS_field038%%</li>\n                            <li>%%CMS_field039%%</li>\n                        </ul>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content04%%\n                        <ol class=\"case-study-flow snap-study-flow\">\n                            <li>%%CMS_field043%%</li><li>%%CMS_field044%%</li><li>%%CMS_field045%%</li><li>%%CMS_field046%%</li><li>%%CMS_field047%%</li><li>%%CMS_field048%%</li>\n                        </ol>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content05%%\n                        <ol class=\"case-study-flow snap-analysis-flow\"><li>%%CMS_field052%%</li><li>%%CMS_field053%%</li><li>%%CMS_field054%%</li><li>%%CMS_field055%%</li></ol>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content06%%\n                        <div class=\"case-study-feature-grid snap-findings snap-numbered-findings\">\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_LIST_content07%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content08%%</div></div></section>\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_LIST_content09%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content10%%</div></div></section>\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_LIST_content11%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content12%%</div></div></section>\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_LIST_content13%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content14%%</div></div></section>\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_LIST_content15%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content16%%</div></div></section>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content17%%\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content18%%\n                    </section>\n                    </div>"
+      "html": "\n                    <div class=\"snap-project-group snap-project-spending-power\">\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%\n                        <div class=\"snap-screen-pair\">\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field141%%\" alt=\"%%CMS_field142%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field027%%</figcaption></figure>\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field143%%\" alt=\"%%CMS_field144%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field028%%</figcaption></figure>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_content02Label1%%%%CMS_DIRECT_content02Heading%%%%CMS_DIRECT_content02Body%%%%CMS_LIST_content02%%\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_content03Label1%%%%CMS_DIRECT_content03Heading%%%%CMS_LIST_content03%%\n                        <ul class=\"snap-learning-list\">\n                            <li>%%CMS_field035%%</li>\n                            <li>%%CMS_field036%%</li>\n                            <li>%%CMS_field037%%</li>\n                            <li>%%CMS_field038%%</li>\n                            <li>%%CMS_field039%%</li>\n                        </ul>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_content04Heading%%%%CMS_DIRECT_content04Body%%%%CMS_LIST_content04%%\n                        <ol class=\"case-study-flow snap-study-flow\">\n                            <li>%%CMS_field043%%</li><li>%%CMS_field044%%</li><li>%%CMS_field045%%</li><li>%%CMS_field046%%</li><li>%%CMS_field047%%</li><li>%%CMS_field048%%</li>\n                        </ol>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_content05Label1%%%%CMS_DIRECT_content05Heading%%%%CMS_DIRECT_content05Body%%%%CMS_LIST_content05%%\n                        <ol class=\"case-study-flow snap-analysis-flow\"><li>%%CMS_field052%%</li><li>%%CMS_field053%%</li><li>%%CMS_field054%%</li><li>%%CMS_field055%%</li></ol>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_content06Label1%%%%CMS_DIRECT_content06Heading%%%%CMS_LIST_content06%%\n                        <div class=\"case-study-feature-grid snap-findings snap-numbered-findings\">\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_DIRECT_content07Heading%%%%CMS_DIRECT_content07Body%%%%CMS_LIST_content07%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content08%%</div></div></section>\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_DIRECT_content09Heading%%%%CMS_DIRECT_content09Body%%%%CMS_LIST_content09%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content10%%</div></div></section>\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_DIRECT_content11Heading%%%%CMS_DIRECT_content11Body%%%%CMS_LIST_content11%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content12%%</div></div></section>\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_DIRECT_content13Heading%%%%CMS_DIRECT_content13Body%%%%CMS_LIST_content13%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content14%%</div></div></section>\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_DIRECT_content15Heading%%%%CMS_DIRECT_content15Body%%%%CMS_LIST_content15%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content16%%</div></div></section>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_content17Label1%%%%CMS_DIRECT_content17Heading%%%%CMS_DIRECT_content17Body%%%%CMS_LIST_content17%%\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_content18Label1%%%%CMS_DIRECT_content18Heading%%%%CMS_DIRECT_content18Body%%%%CMS_LIST_content18%%\n                    </section>\n                    </div>"
     },
     "layout04": {
-      "html": "\n                    <div class=\"snap-project-group snap-project-servicing\">\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content01%%\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content02%%\n                        <figure class=\"case-study-media snap-message-screen\"><img src=\"../%%CMS_field145%%\" alt=\"%%CMS_field146%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field091%%</figcaption></figure>\n                        <div class=\"case-study-feature-grid snap-findings\">\n                            <section>%%CMS_LIST_content03%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content04%%</div></section>\n                            <section>%%CMS_LIST_content05%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content06%%</div></section>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content07%%\n                        <figure class=\"case-study-media snap-message-screen\"><img src=\"../%%CMS_field147%%\" alt=\"%%CMS_field148%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field102%%</figcaption></figure>\n                        <div class=\"case-study-feature-grid snap-findings\">\n                            <section>%%CMS_LIST_content08%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content09%%</div></section>\n                            <section>%%CMS_LIST_content10%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content11%%</div></section>\n                            <section>%%CMS_LIST_content12%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content13%%</div></section>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content14%%\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content15%%\n                    </section>\n                    </div>"
+      "html": "\n                    <div class=\"snap-project-group snap-project-servicing\">\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_content02Label1%%%%CMS_DIRECT_content02Heading%%%%CMS_LIST_content02%%\n                        <figure class=\"case-study-media snap-message-screen\"><img src=\"../%%CMS_field145%%\" alt=\"%%CMS_field146%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field091%%</figcaption></figure>\n                        <div class=\"case-study-feature-grid snap-findings\">\n                            <section>%%CMS_DIRECT_content03Heading%%%%CMS_DIRECT_content03Body%%%%CMS_LIST_content03%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content04%%</div></section>\n                            <section>%%CMS_DIRECT_content05Heading%%%%CMS_DIRECT_content05Body%%%%CMS_LIST_content05%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content06%%</div></section>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_content07Label1%%%%CMS_DIRECT_content07Heading%%%%CMS_LIST_content07%%\n                        <figure class=\"case-study-media snap-message-screen\"><img src=\"../%%CMS_field147%%\" alt=\"%%CMS_field148%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field102%%</figcaption></figure>\n                        <div class=\"case-study-feature-grid snap-findings\">\n                            <section>%%CMS_DIRECT_content08Heading%%%%CMS_DIRECT_content08Body%%%%CMS_LIST_content08%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content09%%</div></section>\n                            <section>%%CMS_DIRECT_content10Heading%%%%CMS_DIRECT_content10Body%%%%CMS_LIST_content10%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content11%%</div></section>\n                            <section>%%CMS_DIRECT_content12Heading%%%%CMS_DIRECT_content12Body%%%%CMS_LIST_content12%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content13%%</div></section>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_content14Label1%%%%CMS_DIRECT_content14Heading%%%%CMS_DIRECT_content14Body%%%%CMS_LIST_content14%%\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_content15Label1%%%%CMS_DIRECT_content15Heading%%%%CMS_DIRECT_content15Body%%%%CMS_LIST_content15%%\n                    </section>\n                    </div>"
     },
     "layout05": {
-      "html": "\n                    <div class=\"snap-project-group snap-project-rastrack\">\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content01%%\n                        <div class=\"case-study-insights snap-ras-grid\">\n                            <section>%%CMS_LIST_content02%%</section>\n                            <section>%%CMS_LIST_content03%%</section>\n                            <section>%%CMS_LIST_content04%%</section>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        <figure class=\"case-study-media snap-rastrack-screen\"><img src=\"../%%CMS_field149%%\" alt=\"%%CMS_field150%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field131%%</figcaption></figure>\n                        %%CMS_LIST_content05%%\n                    </section>\n                    </div>"
+      "html": "\n                    <div class=\"snap-project-group snap-project-rastrack\">\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%\n                        <div class=\"case-study-insights snap-ras-grid\">\n                            <section>%%CMS_DIRECT_content02Heading%%%%CMS_DIRECT_content02Body%%%%CMS_LIST_content02%%</section>\n                            <section>%%CMS_DIRECT_content03Heading%%%%CMS_DIRECT_content03Body%%%%CMS_LIST_content03%%</section>\n                            <section>%%CMS_DIRECT_content04Heading%%%%CMS_DIRECT_content04Body%%%%CMS_LIST_content04%%</section>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        <figure class=\"case-study-media snap-rastrack-screen\"><img src=\"../%%CMS_field149%%\" alt=\"%%CMS_field150%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field131%%</figcaption></figure>\n                        %%CMS_DIRECT_content05Heading%%%%CMS_DIRECT_content05Body%%%%CMS_LIST_content05%%\n                    </section>\n                    </div>"
     },
     "layout06": {
-      "html": "\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content01%%\n                    </section>"
+      "html": "\n                    <section class=\"case-study-section\">\n                        %%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%\n                    </section>"
     }
   },
   "variants": {
@@ -574,6 +574,352 @@
       "html": "<p>%%VALUE%%</p>",
       "kind": "rich",
       "prefix": "\n                        "
+    }
+  },
+  "direct": {
+    "layout01": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout02": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content02Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content02Body": {
+        "kind": "rich"
+      },
+      "content03Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content03Body": {
+        "kind": "rich"
+      },
+      "content04Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content04Body": {
+        "kind": "rich"
+      }
+    },
+    "layout03": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content01Body": {
+        "kind": "rich"
+      },
+      "content02Label1": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "content02Heading": {
+        "kind": "text",
+        "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content02Body": {
+        "kind": "rich"
+      },
+      "content03Label1": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "content03Heading": {
+        "kind": "text",
+        "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content04Heading": {
+        "kind": "text",
+        "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content04Body": {
+        "kind": "rich"
+      },
+      "content05Label1": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "content05Heading": {
+        "kind": "text",
+        "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content05Body": {
+        "kind": "rich"
+      },
+      "content06Label1": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "content06Heading": {
+        "kind": "text",
+        "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content07Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content07Body": {
+        "kind": "rich"
+      },
+      "content09Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content09Body": {
+        "kind": "rich"
+      },
+      "content11Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content11Body": {
+        "kind": "rich"
+      },
+      "content13Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content13Body": {
+        "kind": "rich"
+      },
+      "content15Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content15Body": {
+        "kind": "rich"
+      },
+      "content17Label1": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "content17Heading": {
+        "kind": "text",
+        "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content17Body": {
+        "kind": "rich"
+      },
+      "content18Label1": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "content18Heading": {
+        "kind": "text",
+        "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content18Body": {
+        "kind": "rich"
+      }
+    },
+    "layout04": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content01Body": {
+        "kind": "rich"
+      },
+      "content02Label1": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "content02Heading": {
+        "kind": "text",
+        "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content03Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content03Body": {
+        "kind": "rich"
+      },
+      "content05Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content05Body": {
+        "kind": "rich"
+      },
+      "content07Label1": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "content07Heading": {
+        "kind": "text",
+        "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content08Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content08Body": {
+        "kind": "rich"
+      },
+      "content10Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content10Body": {
+        "kind": "rich"
+      },
+      "content12Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content12Body": {
+        "kind": "rich"
+      },
+      "content14Label1": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "content14Heading": {
+        "kind": "text",
+        "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content14Body": {
+        "kind": "rich"
+      },
+      "content15Label1": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "content15Heading": {
+        "kind": "text",
+        "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content15Body": {
+        "kind": "rich"
+      }
+    },
+    "layout05": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": "\n                        "
+      },
+      "content01Body": {
+        "kind": "rich"
+      },
+      "content02Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content02Body": {
+        "kind": "rich"
+      },
+      "content03Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content03Body": {
+        "kind": "rich"
+      },
+      "content04Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content04Body": {
+        "kind": "rich"
+      },
+      "content05Heading": {
+        "kind": "text",
+        "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content05Body": {
+        "kind": "rich"
+      }
+    },
+    "layout06": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
     }
   }
 }

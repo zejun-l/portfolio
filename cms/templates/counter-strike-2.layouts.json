@@ -1,16 +1,16 @@
 {
   "layouts": {
     "layout01": {
-      "html": "\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout02": {
-      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout03": {
-      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout04": {
-      "html": "\n                    <div class=\"case-study-loop\">%%CMS_LIST_content01%%</div>"
+      "html": "\n                    <div class=\"case-study-loop\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</div>"
     },
     "layout05": {
       "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field068%%\" alt=\"%%CMS_field069%%\" loading=\"lazy\" decoding=\"async\"></figure>"
@@ -19,49 +19,49 @@
       "html": "\n                    %%CMS_LIST_content01%%"
     },
     "layout07": {
-      "html": "\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout08": {
-      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout09": {
       "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field070%%\" alt=\"%%CMS_field071%%\" loading=\"lazy\" decoding=\"async\"></figure>"
     },
     "layout10": {
-      "html": "\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout11": {
-      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout12": {
-      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_LIST_content01%%</section>"
     },
     "layout13": {
       "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field072%%\" alt=\"%%CMS_field073%%\" loading=\"lazy\" decoding=\"async\"></figure>"
     },
     "layout14": {
-      "html": "\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout15": {
-      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_LIST_content01%%</section>"
     },
     "layout16": {
       "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field074%%\" alt=\"%%CMS_field075%%\" loading=\"lazy\" decoding=\"async\"></figure>"
     },
     "layout17": {
-      "html": "\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout18": {
-      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_LIST_content01%%</section>"
     },
     "layout19": {
       "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field076%%\" alt=\"%%CMS_field077%%\" loading=\"lazy\" decoding=\"async\"></figure>"
     },
     "layout20": {
-      "html": "\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout21": {
-      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout22": {
       "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
@@ -88,13 +88,13 @@
       "html": "\n                    <figure class=\"case-study-media\"><img src=\"../%%CMS_field082%%\" alt=\"%%CMS_field083%%\" loading=\"lazy\" decoding=\"async\"></figure>"
     },
     "layout30": {
-      "html": "\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout31": {
       "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
     },
     "layout32": {
-      "html": "\n                    <div class=\"case-study-recommendations\"><section><span>1</span>%%CMS_LIST_content01%%</section><section><span>2</span>%%CMS_LIST_content02%%</section></div>"
+      "html": "\n                    <div class=\"case-study-recommendations\"><section><span>1</span>%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section><section><span>2</span>%%CMS_DIRECT_content02Heading%%%%CMS_DIRECT_content02Body%%%%CMS_LIST_content02%%</section></div>"
     },
     "layout33": {
       "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
@@ -421,5 +421,157 @@
       "kind": "rich",
       "prefix": ""
     }
+  },
+  "direct": {
+    "layout01": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout02": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout03": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout04": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout05": {},
+    "layout06": {},
+    "layout07": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout08": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout09": {},
+    "layout10": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout11": {
+      "name": {
+        "kind": "text",
+        "html": "<h2 class=\"case-study-kicker cs2-section-heading\">%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout12": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      }
+    },
+    "layout13": {},
+    "layout14": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout15": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      }
+    },
+    "layout16": {},
+    "layout17": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout18": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      }
+    },
+    "layout19": {},
+    "layout20": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout21": {
+      "name": {
+        "kind": "text",
+        "html": "<h2 class=\"case-study-kicker cs2-section-heading\">%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout22": {},
+    "layout23": {},
+    "layout24": {},
+    "layout25": {},
+    "layout26": {},
+    "layout27": {},
+    "layout28": {},
+    "layout29": {},
+    "layout30": {
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout31": {},
+    "layout32": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      },
+      "content02Heading": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content02Body": {
+        "kind": "rich"
+      }
+    },
+    "layout33": {}
   }
 }

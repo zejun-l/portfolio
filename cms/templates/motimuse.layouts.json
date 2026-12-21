@@ -1,40 +1,40 @@
 {
   "layouts": {
     "layout01": {
-      "html": "\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout02": {
-      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     },
     "layout03": {
-      "html": "\n\n                    <div class=\"motimuse-split motimuse-split-narrow\">\n                        <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>\n                        <figure class=\"case-study-media motimuse-phone\"><img src=\"../%%CMS_field062%%\" alt=\"%%CMS_field063%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                    </div>"
+      "html": "\n\n                    <div class=\"motimuse-split motimuse-split-narrow\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                        <figure class=\"case-study-media motimuse-phone\"><img src=\"../%%CMS_field062%%\" alt=\"%%CMS_field063%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                    </div>"
     },
     "layout04": {
-      "html": "\n\n                    <div class=\"motimuse-section-group\">\n                        <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>\n                        <figure class=\"case-study-media motimuse-centered-wide\"><img src=\"../%%CMS_field064%%\" alt=\"%%CMS_field065%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                        <div class=\"case-study-insights\">\n                            <section><span>1</span>%%CMS_LIST_content02%%</section>\n                            <section><span>2</span>%%CMS_LIST_content03%%</section>\n                            <section><span>3</span>%%CMS_LIST_content04%%</section>\n                        </div>\n                    </div>"
+      "html": "\n\n                    <div class=\"motimuse-section-group\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                        <figure class=\"case-study-media motimuse-centered-wide\"><img src=\"../%%CMS_field064%%\" alt=\"%%CMS_field065%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                        <div class=\"case-study-insights\">\n                            <section><span>1</span>%%CMS_DIRECT_content02Heading%%%%CMS_DIRECT_content02Body%%%%CMS_LIST_content02%%</section>\n                            <section><span>2</span>%%CMS_DIRECT_content03Heading%%%%CMS_DIRECT_content03Body%%%%CMS_LIST_content03%%</section>\n                            <section><span>3</span>%%CMS_DIRECT_content04Heading%%%%CMS_DIRECT_content04Body%%%%CMS_LIST_content04%%</section>\n                        </div>\n                    </div>"
     },
     "layout05": {
-      "html": "\n\n                    <div class=\"motimuse-section-group\">\n                        <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>\n                        <figure class=\"case-study-media motimuse-centered-wide\"><img src=\"../%%CMS_field066%%\" alt=\"%%CMS_field067%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                    </div>"
+      "html": "\n\n                    <div class=\"motimuse-section-group\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                        <figure class=\"case-study-media motimuse-centered-wide\"><img src=\"../%%CMS_field066%%\" alt=\"%%CMS_field067%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                    </div>"
     },
     "layout06": {
-      "html": "\n\n                    <div class=\"motimuse-section-group\">\n                        <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>\n                        <figure class=\"case-study-media motimuse-user-flow\"><img src=\"../%%CMS_field068%%\" alt=\"%%CMS_field069%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                    </div>"
+      "html": "\n\n                    <div class=\"motimuse-section-group\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                        <figure class=\"case-study-media motimuse-user-flow\"><img src=\"../%%CMS_field068%%\" alt=\"%%CMS_field069%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                    </div>"
     },
     "layout07": {
-      "html": "\n\n                    <div class=\"motimuse-section-group\">\n                        <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>\n                        <div class=\"motimuse-wireframes\">\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field070%%\" alt=\"%%CMS_field071%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field072%%\" alt=\"%%CMS_field073%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field074%%\" alt=\"%%CMS_field075%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                        </div>\n                    </div>"
+      "html": "\n\n                    <div class=\"motimuse-section-group\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                        <div class=\"motimuse-wireframes\">\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field070%%\" alt=\"%%CMS_field071%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field072%%\" alt=\"%%CMS_field073%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field074%%\" alt=\"%%CMS_field075%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                        </div>\n                    </div>"
     },
     "layout08": {
-      "html": "\n\n                    <div class=\"motimuse-section-group\">\n                        <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>\n                        <div class=\"motimuse-feature-rows\">\n                            <section class=\"motimuse-feature-row\"><div>%%CMS_LIST_content02%%</div><div class=\"motimuse-phone-pair\"><figure class=\"case-study-media\"><img src=\"../%%CMS_field076%%\" alt=\"%%CMS_field077%%\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"case-study-media\"><img src=\"../%%CMS_field078%%\" alt=\"%%CMS_field079%%\" loading=\"lazy\" decoding=\"async\"></figure></div></section>\n                            <section class=\"motimuse-feature-row motimuse-feature-row-reverse\"><div>%%CMS_LIST_content03%%</div><div class=\"motimuse-phone-pair\"><figure class=\"case-study-media\"><img src=\"../%%CMS_field080%%\" alt=\"%%CMS_field081%%\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"case-study-media\"><img src=\"../%%CMS_field082%%\" alt=\"%%CMS_field083%%\" loading=\"lazy\" decoding=\"async\"></figure></div></section>\n                            <section class=\"motimuse-feature-row\"><div>%%CMS_LIST_content04%%</div><div class=\"motimuse-phone-single\"><figure class=\"case-study-media\"><img src=\"../%%CMS_field084%%\" alt=\"%%CMS_field085%%\" loading=\"lazy\" decoding=\"async\"></figure></div></section>\n                            <section class=\"motimuse-feature-row motimuse-feature-row-reverse\"><div>%%CMS_LIST_content05%%</div><div class=\"motimuse-phone-pair\"><figure class=\"case-study-media\"><img src=\"../%%CMS_field086%%\" alt=\"%%CMS_field087%%\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"case-study-media\"><img src=\"../%%CMS_field088%%\" alt=\"%%CMS_field089%%\" loading=\"lazy\" decoding=\"async\"></figure></div></section>\n                        </div>\n                    </div>"
+      "html": "\n\n                    <div class=\"motimuse-section-group\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                        <div class=\"motimuse-feature-rows\">\n                            <section class=\"motimuse-feature-row\"><div>%%CMS_DIRECT_content02Heading%%%%CMS_DIRECT_content02Body%%%%CMS_LIST_content02%%</div><div class=\"motimuse-phone-pair\"><figure class=\"case-study-media\"><img src=\"../%%CMS_field076%%\" alt=\"%%CMS_field077%%\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"case-study-media\"><img src=\"../%%CMS_field078%%\" alt=\"%%CMS_field079%%\" loading=\"lazy\" decoding=\"async\"></figure></div></section>\n                            <section class=\"motimuse-feature-row motimuse-feature-row-reverse\"><div>%%CMS_DIRECT_content03Heading%%%%CMS_DIRECT_content03Body%%%%CMS_LIST_content03%%</div><div class=\"motimuse-phone-pair\"><figure class=\"case-study-media\"><img src=\"../%%CMS_field080%%\" alt=\"%%CMS_field081%%\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"case-study-media\"><img src=\"../%%CMS_field082%%\" alt=\"%%CMS_field083%%\" loading=\"lazy\" decoding=\"async\"></figure></div></section>\n                            <section class=\"motimuse-feature-row\"><div>%%CMS_DIRECT_content04Heading%%%%CMS_DIRECT_content04Body%%%%CMS_LIST_content04%%</div><div class=\"motimuse-phone-single\"><figure class=\"case-study-media\"><img src=\"../%%CMS_field084%%\" alt=\"%%CMS_field085%%\" loading=\"lazy\" decoding=\"async\"></figure></div></section>\n                            <section class=\"motimuse-feature-row motimuse-feature-row-reverse\"><div>%%CMS_DIRECT_content05Heading%%%%CMS_DIRECT_content05Body%%%%CMS_LIST_content05%%</div><div class=\"motimuse-phone-pair\"><figure class=\"case-study-media\"><img src=\"../%%CMS_field086%%\" alt=\"%%CMS_field087%%\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"case-study-media\"><img src=\"../%%CMS_field088%%\" alt=\"%%CMS_field089%%\" loading=\"lazy\" decoding=\"async\"></figure></div></section>\n                        </div>\n                    </div>"
     },
     "layout09": {
-      "html": "\n\n                    <div class=\"motimuse-section-group motimuse-additional-features\">\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>\n\n                    <div class=\"motimuse-split\">\n                        <section class=\"case-study-section\">%%CMS_LIST_content02%%</section>\n                        <div><div class=\"motimuse-phone-pair\"><figure class=\"case-study-media\"><img src=\"data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=\" data-src=\"../%%CMS_field090%%\" alt=\"%%CMS_field091%%\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"case-study-media\"><img src=\"data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=\" data-src=\"../%%CMS_field092%%\" alt=\"%%CMS_field093%%\" loading=\"lazy\" decoding=\"async\"></figure></div><div class=\"motimuse-pov-pair\"><span>Student POV</span><span>Teacher POV</span></div></div>\n                    </div>\n\n                    <div class=\"motimuse-split motimuse-split-reverse\">\n                        <section class=\"case-study-section\">%%CMS_LIST_content03%%</section>\n                        <div><div class=\"motimuse-phone-pair\"><figure class=\"case-study-media\"><img src=\"data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=\" data-src=\"../%%CMS_field094%%\" alt=\"%%CMS_field095%%\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"case-study-media\"><img src=\"data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=\" data-src=\"../%%CMS_field096%%\" alt=\"%%CMS_field097%%\" loading=\"lazy\" decoding=\"async\"></figure></div><div class=\"motimuse-pov-pair\"><span>Parent POV</span><span>Teacher POV</span></div></div>\n                    </div>\n                    </div>"
+      "html": "\n\n                    <div class=\"motimuse-section-group motimuse-additional-features\">\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n\n                    <div class=\"motimuse-split\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_content02Heading%%%%CMS_DIRECT_content02Body%%%%CMS_LIST_content02%%</section>\n                        <div><div class=\"motimuse-phone-pair\"><figure class=\"case-study-media\"><img src=\"data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=\" data-src=\"../%%CMS_field090%%\" alt=\"%%CMS_field091%%\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"case-study-media\"><img src=\"data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=\" data-src=\"../%%CMS_field092%%\" alt=\"%%CMS_field093%%\" loading=\"lazy\" decoding=\"async\"></figure></div><div class=\"motimuse-pov-pair\"><span>Student POV</span><span>Teacher POV</span></div></div>\n                    </div>\n\n                    <div class=\"motimuse-split motimuse-split-reverse\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_content03Heading%%%%CMS_DIRECT_content03Body%%%%CMS_LIST_content03%%</section>\n                        <div><div class=\"motimuse-phone-pair\"><figure class=\"case-study-media\"><img src=\"data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=\" data-src=\"../%%CMS_field094%%\" alt=\"%%CMS_field095%%\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"case-study-media\"><img src=\"data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=\" data-src=\"../%%CMS_field096%%\" alt=\"%%CMS_field097%%\" loading=\"lazy\" decoding=\"async\"></figure></div><div class=\"motimuse-pov-pair\"><span>Parent POV</span><span>Teacher POV</span></div></div>\n                    </div>\n                    </div>"
     },
     "layout10": {
-      "html": "\n\n                    <div class=\"motimuse-split motimuse-prototype-layout\">\n                        <section class=\"case-study-section\">%%CMS_LIST_content01%%<p><a class=\"case-study-cta\" href=\"https://www.figma.com/proto/NUIIMz7UYYzGZc6f0sHFBc/TIJ-Wireframes?page-id=0%3A1&amp;node-id=3-2&amp;p=f&amp;viewport=285%2C191%2C0.14&amp;t=29u0fXsqcfGSTucH-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=3%3A2&amp;show-proto-sidebar=1\" target=\"_blank\" rel=\"noopener\">View interactive prototype<span class=\"material-symbols-outlined\" aria-hidden=\"true\">arrow_forward</span></a></p></section>\n                        <figure class=\"case-study-media motimuse-phone\"><img src=\"../%%CMS_field098%%\" alt=\"%%CMS_field099%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                    </div>"
+      "html": "\n\n                    <div class=\"motimuse-split motimuse-prototype-layout\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_sectionLabel%%%%CMS_DIRECT_name%%%%CMS_LIST_content01%%<p><a class=\"case-study-cta\" href=\"https://www.figma.com/proto/NUIIMz7UYYzGZc6f0sHFBc/TIJ-Wireframes?page-id=0%3A1&amp;node-id=3-2&amp;p=f&amp;viewport=285%2C191%2C0.14&amp;t=29u0fXsqcfGSTucH-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=3%3A2&amp;show-proto-sidebar=1\" target=\"_blank\" rel=\"noopener\">View interactive prototype<span class=\"material-symbols-outlined\" aria-hidden=\"true\">arrow_forward</span></a></p></section>\n                        <figure class=\"case-study-media motimuse-phone\"><img src=\"../%%CMS_field098%%\" alt=\"%%CMS_field099%%\" loading=\"lazy\" decoding=\"async\"></figure>\n                    </div>"
     },
     "layout11": {
-      "html": "\n\n                    <div class=\"motimuse-section-group\">\n                        <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>\n                        <ol class=\"case-study-steps motimuse-next-steps\"><li>%%CMS_field055%%</li><li>%%CMS_field056%%</li><li>%%CMS_field057%%</li></ol>\n                    </div>"
+      "html": "\n\n                    <div class=\"motimuse-section-group\">\n                        <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>\n                        <ol class=\"case-study-steps motimuse-next-steps\"><li>%%CMS_field055%%</li><li>%%CMS_field056%%</li><li>%%CMS_field057%%</li></ol>\n                    </div>"
     },
     "layout12": {
-      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_LIST_content01%%</section>"
+      "html": "\n\n                    <section class=\"case-study-section\">%%CMS_DIRECT_name%%%%CMS_DIRECT_content01Body%%%%CMS_LIST_content01%%</section>"
     }
   },
   "variants": {
@@ -282,6 +282,227 @@
       "html": "<p>%%VALUE%%</p>",
       "kind": "rich",
       "prefix": ""
+    }
+  },
+  "direct": {
+    "layout01": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout02": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout03": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout04": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      },
+      "content02Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content02Body": {
+        "kind": "rich"
+      },
+      "content03Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content03Body": {
+        "kind": "rich"
+      },
+      "content04Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content04Body": {
+        "kind": "rich"
+      }
+    },
+    "layout05": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout06": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout07": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout08": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      },
+      "content02Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content02Body": {
+        "kind": "rich"
+      },
+      "content03Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content03Body": {
+        "kind": "rich"
+      },
+      "content04Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content04Body": {
+        "kind": "rich"
+      },
+      "content05Heading": {
+        "kind": "text",
+        "html": "<h3>%%VALUE%%</h3>",
+        "prefix": ""
+      },
+      "content05Body": {
+        "kind": "rich"
+      }
+    },
+    "layout09": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      },
+      "content02Heading": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content02Body": {
+        "kind": "rich"
+      },
+      "content03Heading": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content03Body": {
+        "kind": "rich"
+      }
+    },
+    "layout10": {
+      "sectionLabel": {
+        "kind": "text",
+        "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+        "prefix": ""
+      },
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      }
+    },
+    "layout11": {
+      "name": {
+        "kind": "text",
+        "html": "<h2 class=\"motimuse-next-heading\">%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
+    },
+    "layout12": {
+      "name": {
+        "kind": "text",
+        "html": "<h2>%%VALUE%%</h2>",
+        "prefix": ""
+      },
+      "content01Body": {
+        "kind": "rich"
+      }
     }
   }
 }
