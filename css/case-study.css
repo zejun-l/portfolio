@@ -1447,3 +1447,13 @@ body.dark-mode .case-study-section .case-study-cta:hover { background: #aecbfa; 
     .case-study-recommendations { grid-template-columns: 1fr; }
     .case-study-pov-labels { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Standard content blocks for Pages CMS-created sections. Existing layouts are unchanged. */
+.cms-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--case-study-grid-gap, 16px); margin-block: 20px; align-items: start; }
+.cms-gallery .case-study-media { width: 100%; min-width: 0; margin: 0; }
+.cms-callout { border-inline-start: 3px solid var(--drive-blue); background: rgba(26, 115, 232, .07); padding: 16px 20px; margin-block: 20px; }
+body.dark-mode .cms-callout { border-color: var(--drive-blue-dark); background: rgba(138, 180, 248, .09); }
+.cms-callout > :last-child { margin-bottom: 0; }
+.cms-caption { font-size: 14px !important; opacity: .8; }
+.cms-divider { border: 0; border-top: 1px solid currentColor; opacity: .18; margin-block: 32px; }
+@media (max-width: 600px) { .cms-gallery { grid-template-columns: minmax(0, 1fr); } }

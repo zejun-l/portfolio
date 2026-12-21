@@ -23,35 +23,7 @@
             <header class="case-study-hero"><h1>%%CMS_field001%%</h1></header>
             <figure class="case-study-cover case-study-cover-image"><img src="../%%CMS_field034%%" alt="%%CMS_field035%%" loading="eager" decoding="async" fetchpriority="high"></figure>
             <dl class="case-study-meta"><div><dt>%%CMS_field002%%</dt><dd>%%CMS_field003%%</dd></div><div><dt>%%CMS_field004%%</dt><dd>%%CMS_field005%%</dd></div><div><dt>%%CMS_field006%%</dt><dd>%%CMS_field007%%</dd></div></dl>
-            <div class="case-study-content">
-                <section class="case-study-section"><h2>%%CMS_field008%%</h2><p>%%CMS_field009%%</p></section>
-
-                <section class="case-study-section"><p class="case-study-kicker">%%CMS_field010%%</p><h2>%%CMS_field011%%</h2><p>%%CMS_field012%%</p><p>%%CMS_field013%%</p></section>
-                <figure class="case-study-media"><img src="../%%CMS_field036%%" alt="%%CMS_field037%%" loading="lazy" decoding="async"></figure>
-
-                <div class="case-study-early-sketches">
-                    <section class="case-study-section"><p class="case-study-kicker">%%CMS_field014%%</p><h2>%%CMS_field015%%</h2><p>%%CMS_field016%%</p></section>
-                    <figure class="case-study-media"><img src="../%%CMS_field038%%" alt="%%CMS_field039%%" loading="lazy" decoding="async"></figure>
-                    <section class="case-study-section"><p>%%CMS_field017%%</p></section>
-                    <figure class="case-study-media"><img src="../%%CMS_field040%%" alt="%%CMS_field041%%" loading="lazy" decoding="async"></figure>
-                </div>
-
-                <section class="case-study-section"><h2>%%CMS_field018%%</h2><p>%%CMS_field019%%</p><p>%%CMS_field020%%</p><p>%%CMS_field021%%</p><p>%%CMS_field022%%</p><p>%%CMS_field023%%</p></section>
-                <figure class="case-study-media"><img src="../%%CMS_field042%%" alt="%%CMS_field043%%" loading="lazy" decoding="async"></figure>
-                <div class="case-study-desktop-grid"><figure class="case-study-media"><img src="../%%CMS_field044%%" alt="%%CMS_field045%%" loading="lazy" decoding="async"></figure><figure class="case-study-media"><img src="../%%CMS_field046%%" alt="%%CMS_field047%%" loading="lazy" decoding="async"></figure><figure class="case-study-media"><img src="../%%CMS_field048%%" alt="%%CMS_field049%%" loading="lazy" decoding="async"></figure><figure class="case-study-media"><img src="../%%CMS_field050%%" alt="%%CMS_field051%%" loading="lazy" decoding="async"></figure><figure class="case-study-media"><img src="../%%CMS_field052%%" alt="%%CMS_field053%%" loading="lazy" decoding="async"></figure></div>
-                <div class="case-study-screen-grid"><figure class="case-study-media"><img src="../%%CMS_field054%%" alt="%%CMS_field055%%" loading="lazy" decoding="async"></figure><figure class="case-study-media"><img src="../%%CMS_field056%%" alt="%%CMS_field057%%" loading="lazy" decoding="async"></figure><figure class="case-study-media"><img src="../%%CMS_field058%%" alt="%%CMS_field059%%" loading="lazy" decoding="async"></figure><figure class="case-study-media"><img src="../%%CMS_field060%%" alt="%%CMS_field061%%" loading="lazy" decoding="async"></figure><figure class="case-study-media"><img src="../%%CMS_field062%%" alt="%%CMS_field063%%" loading="lazy" decoding="async"></figure></div>
-
-                <section class="case-study-section"><h2>%%CMS_field024%%</h2><p>%%CMS_field025%%</p></section>
-
-                <section class="case-study-section"><p class="case-study-kicker">%%CMS_field026%%</p><h2>%%CMS_field027%%</h2><p>%%CMS_field028%%</p><p>%%CMS_field029%%</p></section>
-                <div class="case-study-final-views"><figure class="case-study-media"><img src="../%%CMS_field064%%" alt="%%CMS_field065%%" loading="lazy" decoding="async"></figure><figure class="case-study-media"><img src="../%%CMS_field066%%" alt="%%CMS_field067%%" loading="lazy" decoding="async"></figure></div>
-
-                <div class="case-study-prototype-layout">
-                    <section class="case-study-section"><p class="case-study-kicker">%%CMS_field030%%</p><h2>%%CMS_field031%%</h2><p><a class="case-study-cta" href="https://www.figma.com/proto/ZmybxfnVOPvn1fuHxLId3A/Zejun-Li---SI-307--Lab-?page-id=521%3A19884&amp;node-id=521-22780&amp;viewport=119%2C-159%2C0.18&amp;t=1ZEq7rgt3ZDsu1HA-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=521%3A22780&amp;show-proto-sidebar=1" target="_blank" rel="noopener">View interactive prototype<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a></p></section>
-                    <div class="case-study-mockup-grid"><figure class="case-study-media"><img src="../%%CMS_field068%%" alt="%%CMS_field069%%" loading="lazy" decoding="async"></figure><figure class="case-study-media"><img src="../%%CMS_field070%%" alt="%%CMS_field071%%" loading="lazy" decoding="async"></figure></div>
-                </div>
-
-                <section class="case-study-section"><h2>%%CMS_field032%%</h2><p>%%CMS_field033%%</p></section>
+            <div class="case-study-content">%%CMS_SECTIONS%%
             </div>
         </article><footer class="case-study-footer">© 2026 Zejun Li</footer>
     </main></div><script src="../js/data.js?v=20261127-2"></script>

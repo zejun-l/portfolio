@@ -9,7 +9,9 @@ for (const project of data.projects) {
     const editor = await readJSON('cms/templates/' + slug + '.editor.json');
     items.push({...editor, label: project.title});
 }
-config.content.push({name: 'case-studies', label: 'Case studies', type: 'group', items});
+const create = config.content.find(item => item.name === 'new-case-studies');
+config.content = config.content.filter(item => item !== create);
+config.content.push({name: 'case-studies', label: 'Case studies', type: 'group', items: [...items, ...(create ? [create] : [])]});
 // JSON is valid YAML, but emit readable YAML for the CMS configuration editor.
 function yaml(value, indent = 0) {
     const pad = ' '.repeat(indent);

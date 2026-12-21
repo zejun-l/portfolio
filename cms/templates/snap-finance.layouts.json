@@ -1,0 +1,579 @@
+{
+  "layouts": {
+    "layout01": {
+      "html": "\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content01%%\n                    </section>"
+    },
+    "layout02": {
+      "html": "\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content01%%\n                        <div class=\"case-study-insights snap-project-overview\">\n                            <section class=\"snap-featured-project\"><span>01</span>%%CMS_LIST_content02%%</section>\n                            <section><span>02</span>%%CMS_LIST_content03%%</section>\n                            <section><span>03</span>%%CMS_LIST_content04%%</section>\n                        </div>\n                    </section>"
+    },
+    "layout03": {
+      "html": "\n                    <div class=\"snap-project-group snap-project-spending-power\">\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content01%%\n                        <div class=\"snap-screen-pair\">\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field141%%\" alt=\"%%CMS_field142%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field027%%</figcaption></figure>\n                            <figure class=\"case-study-media\"><img src=\"../%%CMS_field143%%\" alt=\"%%CMS_field144%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field028%%</figcaption></figure>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content02%%\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content03%%\n                        <ul class=\"snap-learning-list\">\n                            <li>%%CMS_field035%%</li>\n                            <li>%%CMS_field036%%</li>\n                            <li>%%CMS_field037%%</li>\n                            <li>%%CMS_field038%%</li>\n                            <li>%%CMS_field039%%</li>\n                        </ul>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content04%%\n                        <ol class=\"case-study-flow snap-study-flow\">\n                            <li>%%CMS_field043%%</li><li>%%CMS_field044%%</li><li>%%CMS_field045%%</li><li>%%CMS_field046%%</li><li>%%CMS_field047%%</li><li>%%CMS_field048%%</li>\n                        </ol>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content05%%\n                        <ol class=\"case-study-flow snap-analysis-flow\"><li>%%CMS_field052%%</li><li>%%CMS_field053%%</li><li>%%CMS_field054%%</li><li>%%CMS_field055%%</li></ol>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content06%%\n                        <div class=\"case-study-feature-grid snap-findings snap-numbered-findings\">\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_LIST_content07%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content08%%</div></div></section>\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_LIST_content09%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content10%%</div></div></section>\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_LIST_content11%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content12%%</div></div></section>\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_LIST_content13%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content14%%</div></div></section>\n                            <section class=\"snap-finding-pair\"><div class=\"snap-finding-card\">%%CMS_LIST_content15%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content16%%</div></div></section>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content17%%\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content18%%\n                    </section>\n                    </div>"
+    },
+    "layout04": {
+      "html": "\n                    <div class=\"snap-project-group snap-project-servicing\">\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content01%%\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content02%%\n                        <figure class=\"case-study-media snap-message-screen\"><img src=\"../%%CMS_field145%%\" alt=\"%%CMS_field146%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field091%%</figcaption></figure>\n                        <div class=\"case-study-feature-grid snap-findings\">\n                            <section>%%CMS_LIST_content03%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content04%%</div></section>\n                            <section>%%CMS_LIST_content05%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content06%%</div></section>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content07%%\n                        <figure class=\"case-study-media snap-message-screen\"><img src=\"../%%CMS_field147%%\" alt=\"%%CMS_field148%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field102%%</figcaption></figure>\n                        <div class=\"case-study-feature-grid snap-findings\">\n                            <section>%%CMS_LIST_content08%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content09%%</div></section>\n                            <section>%%CMS_LIST_content10%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content11%%</div></section>\n                            <section>%%CMS_LIST_content12%%<div class=\"snap-finding-quotes\">%%CMS_LIST_content13%%</div></section>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content14%%\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content15%%\n                    </section>\n                    </div>"
+    },
+    "layout05": {
+      "html": "\n                    <div class=\"snap-project-group snap-project-rastrack\">\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content01%%\n                        <div class=\"case-study-insights snap-ras-grid\">\n                            <section>%%CMS_LIST_content02%%</section>\n                            <section>%%CMS_LIST_content03%%</section>\n                            <section>%%CMS_LIST_content04%%</section>\n                        </div>\n                    </section>\n\n                    <section class=\"case-study-section\">\n                        <figure class=\"case-study-media snap-rastrack-screen\"><img src=\"../%%CMS_field149%%\" alt=\"%%CMS_field150%%\" loading=\"lazy\" decoding=\"async\"><figcaption>%%CMS_field131%%</figcaption></figure>\n                        %%CMS_LIST_content05%%\n                    </section>\n                    </div>"
+    },
+    "layout06": {
+      "html": "\n                    <section class=\"case-study-section\">\n                        %%CMS_LIST_content01%%\n                    </section>"
+    }
+  },
+  "variants": {
+    "field008": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field009": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field010": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field011": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field012": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field013": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field014": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field015": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field016": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field017": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field018": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field019": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field020": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field021": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field022": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field023": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field024": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field025": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field026": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field029": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field030": {
+      "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field031": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field032": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field033": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field034": {
+      "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field040": {
+      "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field041": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field042": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field049": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field050": {
+      "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field051": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field056": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field057": {
+      "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field058": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field059": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field060": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field061": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field062": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field063": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field064": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field065": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field066": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field067": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field068": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field069": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field070": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field071": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field072": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field073": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field074": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field075": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field076": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field077": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field078": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field079": {
+      "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field080": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field081": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field082": {
+      "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field083": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field084": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field085": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field086": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field087": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field088": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field089": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field090": {
+      "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field092": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field093": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field094": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field095": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field096": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field097": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field098": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field099": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field100": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field101": {
+      "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field103": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field104": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field105": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field106": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field107": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field108": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field109": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field110": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field111": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field112": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field113": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field114": {
+      "html": "<blockquote class=\"snap-participant-quote\">%%VALUE%%</blockquote>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field115": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field116": {
+      "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field117": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field118": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field119": {
+      "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field120": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field121": {
+      "html": "<p class=\"case-study-kicker\">%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field122": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": "\n                        "
+    },
+    "field123": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field124": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field125": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field126": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field127": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field128": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field129": {
+      "html": "<h3>%%VALUE%%</h3>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field130": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": ""
+    },
+    "field132": {
+      "html": "<h2 class=\"snap-featured-subheading\">%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field133": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field134": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field135": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field136": {
+      "html": "<h2>%%VALUE%%</h2>",
+      "kind": "text",
+      "prefix": ""
+    },
+    "field137": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    },
+    "field138": {
+      "html": "<p>%%VALUE%%</p>",
+      "kind": "rich",
+      "prefix": "\n                        "
+    }
+  }
+}

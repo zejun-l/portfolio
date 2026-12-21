@@ -5,22 +5,13 @@
   "path": "cms/case-studies/stardew-valley.json",
   "fields": [
     {
-      "name": "section01",
+      "name": "overview",
       "label": "Project overview",
       "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
       "fields": [
         {
           "name": "field001",
-          "label": "Heading",
+          "label": "Case study title",
           "type": "string"
         },
         {
@@ -29,7 +20,8 @@
           "type": "image",
           "options": {
             "media": "images"
-          }
+          },
+          "required": true
         },
         {
           "name": "field055",
@@ -66,710 +58,452 @@
           "label": "Stardew Valley Game Remake · dd 6",
           "type": "string"
         }
-      ]
+      ],
+      "description": "[View published case study](https://zejun-l.github.io/portfolio/projects/stardew-valley/). The title and cover retain their existing layout."
     },
     {
-      "name": "section02",
-      "label": "About",
-      "type": "object",
-      "required": true,
+      "name": "sections",
+      "label": "Case study sections",
+      "type": "block",
       "list": {
-        "min": 1,
-        "max": 1,
         "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
+          "collapsed": true
         }
       },
-      "fields": [
+      "blocks": [
         {
-          "name": "field008",
-          "label": "Heading",
-          "type": "string"
+          "name": "section",
+          "component": "cms_section"
         },
         {
-          "name": "field009",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
+          "name": "layout01",
+          "label": "About",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "About",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout02",
+          "label": "How can we improve co-op play?",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "How can we improve co-op play?",
+              "component": "cms_content"
+            },
+            {
+              "name": "field056",
+              "label": "Image — Stardew Valley forum research",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field057",
+              "label": "Image description — Stardew Valley forum research",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field058",
+              "label": "Image — Stardew Valley Reddit research",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field059",
+              "label": "Image description — Stardew Valley Reddit research",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout03",
+          "label": "Research plan and methodology",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Research plan and methodology",
+              "component": "cms_content"
+            },
+            {
+              "name": "field060",
+              "label": "Image — Stardew Valley research plan",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field061",
+              "label": "Image description — Stardew Valley research plan",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field062",
+              "label": "Image — Stardew Valley research methodology",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field063",
+              "label": "Image description — Stardew Valley research methodology",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content02",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "field064",
+              "label": "Image — Stardew Valley participant survey results",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field065",
+              "label": "Image description — Stardew Valley participant survey results",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout04",
+          "label": "Thematic analysis",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Thematic analysis",
+              "component": "cms_content"
+            },
+            {
+              "name": "field066",
+              "label": "Image — Highlighted Stardew Valley interview transcript",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field067",
+              "label": "Image description — Highlighted Stardew Valley interview transcript",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content02",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "field068",
+              "label": "Image — Stardew Valley thematic analysis affinity diagram",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field069",
+              "label": "Image description — Stardew Valley thematic analysis affinity diagram",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content03",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout05",
+          "label": "The big findings",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "The big findings",
+              "component": "cms_content"
+            },
+            {
+              "name": "field070",
+              "label": "Image — Finding about sharing items efficiently",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field071",
+              "label": "Image description — Finding about sharing items efficiently",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content02",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "field072",
+              "label": "Image — Finding about co-op game timing",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field073",
+              "label": "Image description — Finding about co-op game timing",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content03",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout06",
+          "label": "Item transfer solutions",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Item transfer solutions",
+              "component": "cms_content"
+            },
+            {
+              "name": "content02",
+              "label": "Near another player",
+              "component": "cms_content"
+            },
+            {
+              "name": "field074",
+              "label": "Image — Nearby player item-sharing feature",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field075",
+              "label": "Image description — Nearby player item-sharing feature",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field032",
+              "label": "Near another player · List item 2",
+              "type": "string"
+            },
+            {
+              "name": "field033",
+              "label": "Near another player · List item 3",
+              "type": "string"
+            },
+            {
+              "name": "field034",
+              "label": "Near another player · List item 4",
+              "type": "string"
+            },
+            {
+              "name": "content03",
+              "label": "Across the map",
+              "component": "cms_content"
+            },
+            {
+              "name": "field076",
+              "label": "Image — Homing pigeon remote item-transfer feature",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field077",
+              "label": "Image description — Homing pigeon remote item-transfer feature",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field037",
+              "label": "Across the map · List item 2",
+              "type": "string"
+            },
+            {
+              "name": "field038",
+              "label": "Across the map · List item 3",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "name": "layout07",
+          "label": "Timing issue solutions",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Timing issue solutions",
+              "component": "cms_content"
+            },
+            {
+              "name": "content02",
+              "label": "Day length setting",
+              "component": "cms_content"
+            },
+            {
+              "name": "field078",
+              "label": "Image — Adjustable day-length setting",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field079",
+              "label": "Image description — Adjustable day-length setting",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content03",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content04",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content05",
+              "label": "Universal pause",
+              "component": "cms_content"
+            },
+            {
+              "name": "field080",
+              "label": "Image — Universal pause voting feature",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field081",
+              "label": "Image description — Universal pause voting feature",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content06",
+              "label": "Content blocks",
+              "component": "cms_content"
+            },
+            {
+              "name": "content07",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout08",
+          "label": "Next steps",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Next steps",
+              "component": "cms_content"
+            },
+            {
+              "name": "field049",
+              "label": "Next steps · List item 2",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            },
+            {
+              "name": "field050",
+              "label": "Next steps · List item 3",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            },
+            {
+              "name": "field051",
+              "label": "Next steps · List item 4",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            }
+          ]
+        },
+        {
+          "name": "layout09",
+          "label": "Wrapping it up",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Wrapping it up",
+              "component": "cms_content"
+            }
+          ]
         }
-      ]
-    },
-    {
-      "name": "section03",
-      "label": "The problem — How can we improve co-op play?",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field010",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field011",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field012",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field056",
-          "label": "Image — Stardew Valley forum research",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field057",
-          "label": "Image description — Stardew Valley forum research",
-          "type": "string"
-        },
-        {
-          "name": "field058",
-          "label": "Image — Stardew Valley Reddit research",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field059",
-          "label": "Image description — Stardew Valley Reddit research",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section04",
-      "label": "Research plan and methodology",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field013",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field014",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field060",
-          "label": "Image — Stardew Valley research plan",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field061",
-          "label": "Image description — Stardew Valley research plan",
-          "type": "string"
-        },
-        {
-          "name": "field062",
-          "label": "Image — Stardew Valley research methodology",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field063",
-          "label": "Image description — Stardew Valley research methodology",
-          "type": "string"
-        },
-        {
-          "name": "field015",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field064",
-          "label": "Image — Stardew Valley participant survey results",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field065",
-          "label": "Image description — Stardew Valley participant survey results",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section05",
-      "label": "Data synthesis — Thematic analysis",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field016",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field017",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field018",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field019",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field066",
-          "label": "Image — Highlighted Stardew Valley interview transcript",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field067",
-          "label": "Image description — Highlighted Stardew Valley interview transcript",
-          "type": "string"
-        },
-        {
-          "name": "field020",
-          "label": "Paragraph 3",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field068",
-          "label": "Image — Stardew Valley thematic analysis affinity diagram",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field069",
-          "label": "Image description — Stardew Valley thematic analysis affinity diagram",
-          "type": "string"
-        },
-        {
-          "name": "field021",
-          "label": "Paragraph 4",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section06",
-      "label": "The big findings",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field022",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field070",
-          "label": "Image — Finding about sharing items efficiently",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field071",
-          "label": "Image description — Finding about sharing items efficiently",
-          "type": "string"
-        },
-        {
-          "name": "field023",
-          "label": "The big findings · blockquote 1",
-          "type": "string"
-        },
-        {
-          "name": "field024",
-          "label": "The big findings · blockquote 2",
-          "type": "string"
-        },
-        {
-          "name": "field072",
-          "label": "Image — Finding about co-op game timing",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field073",
-          "label": "Image description — Finding about co-op game timing",
-          "type": "string"
-        },
-        {
-          "name": "field025",
-          "label": "The big findings · blockquote 3",
-          "type": "string"
-        },
-        {
-          "name": "field026",
-          "label": "The big findings · blockquote 4",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section07",
-      "label": "Design updates — Item transfer solutions",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field027",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field028",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field029",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section08",
-      "label": "Near another player",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field030",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field031",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field074",
-          "label": "Image — Nearby player item-sharing feature",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field075",
-          "label": "Image description — Nearby player item-sharing feature",
-          "type": "string"
-        },
-        {
-          "name": "field032",
-          "label": "Near another player · List item 2",
-          "type": "string"
-        },
-        {
-          "name": "field033",
-          "label": "Near another player · List item 3",
-          "type": "string"
-        },
-        {
-          "name": "field034",
-          "label": "Near another player · List item 4",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section09",
-      "label": "Across the map",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field035",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field036",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field076",
-          "label": "Image — Homing pigeon remote item-transfer feature",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field077",
-          "label": "Image description — Homing pigeon remote item-transfer feature",
-          "type": "string"
-        },
-        {
-          "name": "field037",
-          "label": "Across the map · List item 2",
-          "type": "string"
-        },
-        {
-          "name": "field038",
-          "label": "Across the map · List item 3",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section10",
-      "label": "Timing issue solutions",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field039",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field040",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section11",
-      "label": "Day length setting",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field041",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field078",
-          "label": "Image — Adjustable day-length setting",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field079",
-          "label": "Image description — Adjustable day-length setting",
-          "type": "string"
-        },
-        {
-          "name": "field042",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field043",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section12",
-      "label": "Universal pause",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field044",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field080",
-          "label": "Image — Universal pause voting feature",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field081",
-          "label": "Image description — Universal pause voting feature",
-          "type": "string"
-        },
-        {
-          "name": "field045",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field046",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section13",
-      "label": "Next steps",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field047",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field048",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field049",
-          "label": "Next steps · List item 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field050",
-          "label": "Next steps · List item 3",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field051",
-          "label": "Next steps · List item 4",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section14",
-      "label": "Wrapping it up",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field052",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field053",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
+      ],
+      "description": "Drag sections to reorder; add a new section with its own content blocks. Existing layouts retain their custom styling."
     }
   ]
 }

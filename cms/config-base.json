@@ -313,6 +313,402 @@
           ]
         }
       ]
+    },
+    {
+      "name": "new-case-studies",
+      "label": "Create case studies",
+      "type": "collection",
+      "path": "cms/new-case-studies",
+      "filename": "{primary}.json",
+      "format": "json",
+      "subfolders": false,
+      "operations": {
+        "rename": false
+      },
+      "view": {
+        "primary": "title",
+        "fields": [
+          "title",
+          "status",
+          "date"
+        ],
+        "search": [
+          "title",
+          "description"
+        ]
+      },
+      "fields": [
+        {
+          "name": "title",
+          "label": "Project title",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "label": "Short project description",
+          "description": "Shown on the homepage and project listing.",
+          "required": true
+        },
+        {
+          "name": "date",
+          "label": "Date",
+          "type": "string",
+          "description": "For example, Dec 2026."
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Status",
+          "options": {
+            "values": [
+              "Completed",
+              "In progress"
+            ]
+          },
+          "default": "Completed"
+        },
+        {
+          "name": "tags",
+          "type": "string",
+          "label": "Tags",
+          "list": true
+        },
+        {
+          "name": "role",
+          "label": "Role",
+          "type": "string"
+        },
+        {
+          "name": "teamSize",
+          "label": "Team size",
+          "type": "string"
+        },
+        {
+          "name": "timeline",
+          "label": "Timeline",
+          "type": "string"
+        },
+        {
+          "name": "cover",
+          "type": "image",
+          "label": "Cover image",
+          "required": true,
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "coverAlt",
+          "label": "Cover image alt text",
+          "type": "string",
+          "description": "Describe the image for accessibility."
+        },
+        {
+          "name": "sections",
+          "type": "block",
+          "label": "Case study sections",
+          "description": "Add, remove or reorder sections. Each section contains its own flexible content blocks.",
+          "list": {
+            "collapsible": {
+              "collapsed": true
+            }
+          },
+          "blocks": [
+            {
+              "name": "section",
+              "component": "cms_section"
+            }
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "components": {
+    "cms_label": {
+      "label": "Section label",
+      "type": "object",
+      "fields": [
+        {
+          "name": "text",
+          "label": "Label",
+          "type": "string"
+        },
+        {
+          "name": "variant",
+          "type": "string",
+          "hidden": true
+        }
+      ]
+    },
+    "cms_heading": {
+      "label": "Heading",
+      "type": "object",
+      "fields": [
+        {
+          "name": "text",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "variant",
+          "type": "string",
+          "hidden": true
+        }
+      ]
+    },
+    "cms_subheading": {
+      "label": "Subheading",
+      "type": "object",
+      "fields": [
+        {
+          "name": "text",
+          "label": "Subheading",
+          "type": "string"
+        },
+        {
+          "name": "variant",
+          "type": "string",
+          "hidden": true
+        }
+      ]
+    },
+    "cms_paragraph": {
+      "label": "Paragraph",
+      "type": "object",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Text",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false,
+            "switcher": false
+          }
+        },
+        {
+          "name": "variant",
+          "type": "string",
+          "hidden": true
+        }
+      ]
+    },
+    "cms_image": {
+      "label": "Image",
+      "type": "object",
+      "fields": [
+        {
+          "name": "image",
+          "label": "Image",
+          "type": "image",
+          "required": true,
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "alt",
+          "label": "Alt text",
+          "type": "string",
+          "description": "Describe what the image shows for accessibility."
+        },
+        {
+          "name": "caption",
+          "label": "Caption",
+          "type": "string"
+        }
+      ]
+    },
+    "cms_gallery": {
+      "label": "Image gallery",
+      "type": "object",
+      "fields": [
+        {
+          "name": "images",
+          "type": "object",
+          "label": "Images",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{alt}"
+            }
+          },
+          "fields": [
+            {
+              "name": "image",
+              "label": "Image",
+              "type": "image",
+              "required": true,
+              "options": {
+                "media": "images"
+              }
+            },
+            {
+              "name": "alt",
+              "label": "Alt text",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    "cms_quote": {
+      "label": "Quote",
+      "type": "object",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Quote",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false,
+            "switcher": false
+          }
+        },
+        {
+          "name": "variant",
+          "type": "string",
+          "hidden": true
+        }
+      ]
+    },
+    "cms_callout": {
+      "label": "Callout",
+      "type": "object",
+      "fields": [
+        {
+          "name": "title",
+          "label": "Heading (optional)",
+          "type": "string"
+        },
+        {
+          "name": "body",
+          "label": "Text",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false,
+            "switcher": false
+          }
+        }
+      ]
+    },
+    "cms_button": {
+      "label": "Button / link",
+      "type": "object",
+      "fields": [
+        {
+          "name": "text",
+          "label": "Button label",
+          "type": "string"
+        },
+        {
+          "name": "url",
+          "label": "Link URL",
+          "type": "string",
+          "description": "Use the complete URL beginning with https://.",
+          "required": true
+        }
+      ]
+    },
+    "cms_caption": {
+      "label": "Caption",
+      "type": "object",
+      "fields": [
+        {
+          "name": "text",
+          "label": "Caption",
+          "type": "string"
+        }
+      ]
+    },
+    "cms_divider": {
+      "label": "Divider",
+      "type": "object",
+      "fields": [
+        {
+          "name": "divider",
+          "type": "boolean",
+          "hidden": true,
+          "default": true
+        }
+      ]
+    },
+    "cms_section": {
+      "label": "New flexible section",
+      "type": "object",
+      "fields": [
+        {
+          "name": "blocks",
+          "component": "cms_content",
+          "label": "Contents"
+        }
+      ]
+    },
+    "cms_content": {
+      "type": "block",
+      "label": "Contents",
+      "description": "Add blocks in the order you want them to appear. Drag to rearrange or remove anything you no longer need.",
+      "list": {
+        "collapsible": {
+          "collapsed": true
+        }
+      },
+      "blocks": [
+        {
+          "name": "label",
+          "component": "cms_label"
+        },
+        {
+          "name": "heading",
+          "component": "cms_heading"
+        },
+        {
+          "name": "subheading",
+          "component": "cms_subheading"
+        },
+        {
+          "name": "paragraph",
+          "component": "cms_paragraph"
+        },
+        {
+          "name": "image",
+          "component": "cms_image"
+        },
+        {
+          "name": "gallery",
+          "component": "cms_gallery"
+        },
+        {
+          "name": "quote",
+          "component": "cms_quote"
+        },
+        {
+          "name": "callout",
+          "component": "cms_callout"
+        },
+        {
+          "name": "button",
+          "component": "cms_button"
+        },
+        {
+          "name": "caption",
+          "component": "cms_caption"
+        },
+        {
+          "name": "divider",
+          "component": "cms_divider"
+        }
+      ]
+    }
+  }
 }

@@ -22,18 +22,28 @@ The Snap Finance password screen is a client-side gate on a static site. Actual 
 
 ## Pages CMS editing
 
-Open https://app.pagescms.org/ and select the repository and branch. The root .pages.yml configures the profile, project cards, existing case study text, image paths and captions. The CMS changes data.json and cms/case-studies/*.json; the HTML templates live in cms/templates and the build script renders them. Do not edit generated case-study index.html files directly. To change a layout, edit its template. To add or delete a project, update the layout/template and field configuration as well as project data.
+Use https://app.pagescms.org/github/zejun-l/portfolio/main after the CMS setup has been merged and publishing has been enabled.
 
-Before publishing, in GitHub Settings > Pages select GitHub Actions as the source. The Publish portfolio workflow builds and checks the site on each main-branch push and deploys the artifact. The existing client-side Snap Finance password gate is unchanged and is not true access control. The public repository still exposes its source.
+- Open **Case studies** and choose an existing project. Its overview has fixed title/cover/metadata controls. Its sections are reorderable and removable. Within existing custom layouts, content blocks can be added, moved and removed in the editable regions. Specialized grids and cards retain their authored HTML and their image/content fields.
+- Use **New flexible section** to add sections containing any mixture of standard blocks. Drag handles reorder items, trash removes them. Collapse sections while navigating.
+- In **Case studies → Create case studies**, create an entry to publish a new standard-layout portfolio case study. Enter its title, summary, cover, and metadata, then build its sections with the same blocks. A project card, search entry, and page are generated automatically. The filename determines its stable URL; renaming is disabled deliberately.
+- Use the image picker rather than pasting paths. Add useful alternative text and captions. Paragraphs use the rich-text editor; add headings, images, and other elements as their own blocks for more control.
+- Save commits to the selected GitHub branch. On main, the Publish portfolio workflow builds and deploys the site. There is no direct in-page preview; open the published case study after the build completes. Review changes on a separate branch when necessary.
 
-### Add a future case study
+### Custom designs and maintenance
 
-Keep the site's custom layouts. Add a project entry to data.json and create projects/<slug>/index.html using an article element, semantic headings and paragraphs, and image paths like ../assets/images/<slug>/cover.webp. Then run:
+Current case studies retain individual authored layouts. CMS content is in cms/case-studies; layout templates, registered original element variants and editor definitions are in cms/templates. Shared reusable field components are in cms/config-base.json. Run node scripts/sync-cms-config.mjs after editing these schemas.
+
+For a future fully custom HTML layout (not necessary for standard case studies), add its metadata to data.json, create projects/<slug>/index.html with an article and a .case-study-content container, then run:
 
 ```sh
 node scripts/add-case-study.mjs <slug>
+python scripts/convert-case-study.py <slug>
+node scripts/sync-cms-config.mjs
 node scripts/build-data.mjs
 node scripts/check-links.mjs
 ```
 
-The onboarding script registers the page's actual headings and images as ordered, collapsible editing sections, with rich-text paragraph editors; it does not force a Community Radio layout. It refuses to overwrite an already registered case study. When changing an existing layout, update its template and corresponding field metadata/content as necessary; run node scripts/sync-cms-config.mjs to regenerate .pages.yml from cms/config-base.json and each project's editor schema. The templates' per-element identifiers must remain unique. Custom interactive elements and CTA markup remain in templates, not in the rich-text editor. Case study section groups are fixed containers for the custom layout, not a drag-and-drop page builder.
+The converters refuse to overwrite an already registered layout. Existing special layouts retain their individual styling and some fixed structural fields. To alter their fundamental grid or interactive markup, edit the custom template; this CMS is not a drag-and-drop canvas designer.
+
+Before publishing, select **GitHub Actions** as Source in GitHub Settings > Pages. The workflow publishes only the built static site files. The Snap Finance client-side password gate is unchanged and is not real access control; the public repository still exposes its source.

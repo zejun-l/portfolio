@@ -5,22 +5,13 @@
   "path": "cms/case-studies/community-radio.json",
   "fields": [
     {
-      "name": "section01",
+      "name": "overview",
       "label": "Project overview",
       "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
       "fields": [
         {
           "name": "field001",
-          "label": "Heading",
+          "label": "Case study title",
           "type": "string"
         },
         {
@@ -29,7 +20,8 @@
           "type": "rich-text",
           "options": {
             "format": "html",
-            "media": false
+            "media": false,
+            "switcher": false
           }
         },
         {
@@ -38,7 +30,8 @@
           "type": "image",
           "options": {
             "media": "images"
-          }
+          },
+          "required": true
         },
         {
           "name": "field091",
@@ -75,1151 +68,679 @@
           "label": "Community Radio · dd 7",
           "type": "string"
         }
-      ]
+      ],
+      "description": "[View published case study](https://zejun-l.github.io/portfolio/projects/community-radio/). The title and cover retain their existing layout."
     },
     {
-      "name": "section02",
-      "label": "The project at a glance — A record store for the person who hasn’t picked a record yet",
-      "type": "object",
-      "required": true,
+      "name": "sections",
+      "label": "Case study sections",
+      "type": "block",
       "list": {
-        "min": 1,
-        "max": 1,
         "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
+          "collapsed": true
         }
       },
-      "fields": [
+      "blocks": [
         {
-          "name": "field009",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
+          "name": "section",
+          "component": "cms_section"
         },
         {
-          "name": "field010",
-          "label": "Heading",
-          "type": "string"
+          "name": "layout01",
+          "label": "A record store for the person who hasn’t picked a record yet",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "A record store for the person who hasn’t picked a record yet",
+              "component": "cms_content"
+            }
+          ]
         },
         {
-          "name": "field011",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
+          "name": "layout02",
+          "label": "Give a familiar transaction an unfamiliar character",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Give a familiar transaction an unfamiliar character",
+              "component": "cms_content"
+            }
+          ]
         },
         {
-          "name": "field012",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
+          "name": "layout03",
+          "label": "A shop can have an editorial voice",
+          "fields": [
+            {
+              "name": "field092",
+              "label": "Image — Original inspiration analysis comparing Rough Trade’s editorial storef",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field093",
+              "label": "Image description — Original inspiration analysis comparing Rough Trade’s editorial storef",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field018",
+              "label": "Caption — Two references, two useful lessons: curate the browse, and let people ",
+              "type": "string"
+            },
+            {
+              "name": "content01",
+              "label": "A shop can have an editorial voice",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout04",
+          "label": "Give the whole store a shared foundation",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Give the whole store a shared foundation",
+              "component": "cms_content"
+            },
+            {
+              "name": "content02",
+              "label": "Typography with room for both personality and detail",
+              "component": "cms_content"
+            },
+            {
+              "name": "field094",
+              "label": "Image — Authored type specimens for Righteous display lettering and Fira Sans ",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field095",
+              "label": "Image description — Authored type specimens for Righteous display lettering and Fira Sans ",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field029",
+              "label": "Caption — The two typefaces and their intended roles, documented in Figma.",
+              "type": "string"
+            },
+            {
+              "name": "field096",
+              "label": "Image — Desktop heading scale showing six levels with font-size, line-height, ",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field097",
+              "label": "Image description — Desktop heading scale showing six levels with font-size, line-height, ",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field030",
+              "label": "Caption — The heading scale makes hierarchy explicit instead of setting each tit",
+              "type": "string"
+            },
+            {
+              "name": "field098",
+              "label": "Image — Full desktop typography documentation covering headings, paragraphs, l",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field099",
+              "label": "Image description — Full desktop typography documentation covering headings, paragraphs, l",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content03",
+              "label": "Variables that carry the rules between breakpoints",
+              "component": "cms_content"
+            },
+            {
+              "name": "field100",
+              "label": "Image — Actual Figma variables-panel screenshot with the Typography collection",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field101",
+              "label": "Image description — Actual Figma variables-panel screenshot with the Typography collection",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field034",
+              "label": "Caption — The variables panel saved in my design file. Each breakpoint is a mode",
+              "type": "string"
+            },
+            {
+              "name": "field102",
+              "label": "Image — Second original variables-panel screenshot showing additional typograp",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field103",
+              "label": "Image description — Second original variables-panel screenshot showing additional typograp",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "content04",
+              "label": "A palette organized by what each color does",
+              "component": "cms_content"
+            },
+            {
+              "name": "field104",
+              "label": "Image — Primary semantic palette documenting orange surface, border, and text/",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field105",
+              "label": "Image description — Primary semantic palette documenting orange surface, border, and text/",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field037",
+              "label": "Caption — Primary · orange action hierarchy",
+              "type": "string"
+            },
+            {
+              "name": "field106",
+              "label": "Image — Secondary semantic palette documenting green surface, border, and text",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field107",
+              "label": "Image description — Secondary semantic palette documenting green surface, border, and text",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field038",
+              "label": "Caption — Secondary · green supporting interactions",
+              "type": "string"
+            },
+            {
+              "name": "field108",
+              "label": "Image — Neutral palette with surface, border, and text/icon shades ranging fro",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field109",
+              "label": "Image description — Neutral palette with surface, border, and text/icon shades ranging fro",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field039",
+              "label": "Caption — Neutral roles support the backgrounds, divisions, and text throughout ",
+              "type": "string"
+            },
+            {
+              "name": "content05",
+              "label": "Buttons that account for more than the default state",
+              "component": "cms_content"
+            },
+            {
+              "name": "field110",
+              "label": "Image — Close-up of primary button components showing three sizes, five intera",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field111",
+              "label": "Image description — Close-up of primary button components showing three sizes, five intera",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field043",
+              "label": "Caption — A closer look at the primary family: sizes run down the sheet; interac",
+              "type": "string"
+            },
+            {
+              "name": "field112",
+              "label": "Image — Complete original button sheet with primary, secondary, and tertiary f",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field113",
+              "label": "Image description — Complete original button sheet with primary, secondary, and tertiary f",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field044",
+              "label": "Caption — The complete component sheet. Open the image to inspect individual var",
+              "type": "string"
+            },
+            {
+              "name": "content06",
+              "label": "Product cards that adapt to browsing and playback",
+              "component": "cms_content"
+            },
+            {
+              "name": "field114",
+              "label": "Image — Product-card component set showing five desktop states and three horiz",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field115",
+              "label": "Image description — Product-card component set showing five desktop states and three horiz",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field048",
+              "label": "Caption — The same release shown across desktop states and the more compact mobi",
+              "type": "string"
+            },
+            {
+              "name": "field116",
+              "label": "Image — Cart-item component set showing desktop and mobile layouts in default ",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field117",
+              "label": "Image description — Cart-item component set showing desktop and mobile layouts in default ",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field049",
+              "label": "Caption — Cart components carry the product information into the purchasing flow",
+              "type": "string"
+            },
+            {
+              "name": "content07",
+              "label": "Reusable inputs for the less glamorous screens",
+              "component": "cms_content"
+            },
+            {
+              "name": "field118",
+              "label": "Image — Input component library arranged by three sizes and four states, with ",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field119",
+              "label": "Image description — Input component library arranged by three sizes and four states, with ",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field053",
+              "label": "Caption — Input sizes and states, documented together rather than left as one-of",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "name": "layout05",
+          "label": "Start with an invitation",
+          "fields": [
+            {
+              "name": "field120",
+              "label": "Image — Homepage hero featuring a weekly highlight followed by the Local Legen",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field121",
+              "label": "Image description — Homepage hero featuring a weekly highlight followed by the Local Legen",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field054",
+              "label": "Caption — A weekly highlight gives the visitor a starting point; Local Legends o",
+              "type": "string"
+            },
+            {
+              "name": "content01",
+              "label": "Start with an invitation",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout06",
+          "label": "Let the music help someone decide",
+          "fields": [
+            {
+              "name": "field122",
+              "label": "Image — Desktop catalogue with format navigation, genre filters, sorting, prod",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field123",
+              "label": "Image description — Desktop catalogue with format navigation, genre filters, sorting, prod",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field059",
+              "label": "Caption — The catalogue brings the practical choices together: format, genre, pr",
+              "type": "string"
+            },
+            {
+              "name": "content01",
+              "label": "Let the music help someone decide",
+              "component": "cms_content"
+            },
+            {
+              "name": "field124",
+              "label": "Image — Buffalo Plains product page with vinyl, CD, and cassette options, quan",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field125",
+              "label": "Image description — Buffalo Plains product page with vinyl, CD, and cassette options, quan",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field064",
+              "label": "Caption — On the product page, the release becomes more specific: format options",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "name": "layout07",
+          "label": "Rearrange the experience, not just the pixels",
+          "fields": [
+            {
+              "name": "field126",
+              "label": "Image — 1512px desktop homepage with a side-by-side headline and weekly-highli",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field127",
+              "label": "Image description — 1512px desktop homepage with a side-by-side headline and weekly-highli",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field065",
+              "label": "Caption — Desktop · 1512px design",
+              "type": "string"
+            },
+            {
+              "name": "field128",
+              "label": "Image — 393px mobile homepage with compact navigation and the headline stacked",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field129",
+              "label": "Image description — 393px mobile homepage with compact navigation and the headline stacked",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field066",
+              "label": "Caption — Mobile · 393px design",
+              "type": "string"
+            },
+            {
+              "name": "content01",
+              "label": "Rearrange the experience, not just the pixels",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout08",
+          "label": "At checkout, clarity takes the lead",
+          "fields": [
+            {
+              "name": "field130",
+              "label": "Image — Shopping cart showing two releases, quantity and removal controls, est",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field131",
+              "label": "Image description — Shopping cart showing two releases, quantity and removal controls, est",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field071",
+              "label": "Caption — The cart lets someone check the order and adjust quantities before con",
+              "type": "string"
+            },
+            {
+              "name": "content01",
+              "label": "At checkout, clarity takes the lead",
+              "component": "cms_content"
+            },
+            {
+              "name": "field132",
+              "label": "Image — Desktop checkout with contact, delivery, payment, billing address, and",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field133",
+              "label": "Image description — Desktop checkout with contact, delivery, payment, billing address, and",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field076",
+              "label": "Caption — Contact, delivery, and payment share a page with the order summary. Th",
+              "type": "string"
+            },
+            {
+              "name": "field134",
+              "label": "Image — Full mobile checkout showing the long form followed by the order summa",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field135",
+              "label": "Image description — Full mobile checkout showing the long form followed by the order summa",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field077",
+              "label": "Caption — The stacked form makes the distance to the final order summary visible",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "name": "layout09",
+          "label": "What came together—and what still needs work",
+          "fields": [
+            {
+              "name": "field136",
+              "label": "Image — Community Radio’s 404 screen uses an orange record as the zero and off",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field137",
+              "label": "Image description — Community Radio’s 404 screen uses an orange record as the zero and off",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "field078",
+              "label": "Caption — Even a missing page belongs to the same store, with a direct route hom",
+              "type": "string"
+            },
+            {
+              "name": "content01",
+              "label": "What came together—and what still needs work",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout10",
+          "label": "Next steps",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Next steps",
+              "component": "cms_content"
+            },
+            {
+              "name": "field086",
+              "label": "Next steps · List item 2",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            },
+            {
+              "name": "field087",
+              "label": "Next steps · List item 3",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            },
+            {
+              "name": "field088",
+              "label": "Next steps · List item 4",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            }
+          ]
+        },
+        {
+          "name": "layout11",
+          "label": "Explore the work",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Explore the work",
+              "component": "cms_content"
+            }
+          ]
         }
-      ]
-    },
-    {
-      "name": "section03",
-      "label": "The brief — Give a familiar transaction an unfamiliar character",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field013",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field014",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field015",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field016",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field017",
-          "label": "Give a familiar transaction an unfamiliar character · blockquote 3",
-          "type": "string"
-        },
-        {
-          "name": "field092",
-          "label": "Image — Original inspiration analysis comparing Rough Trade’s editorial storef",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field093",
-          "label": "Image description — Original inspiration analysis comparing Rough Trade’s editorial storef",
-          "type": "string"
-        },
-        {
-          "name": "field018",
-          "label": "Caption — Two references, two useful lessons: curate the browse, and let people ",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section04",
-      "label": "Looking outward — A shop can have an editorial voice",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field019",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field020",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field021",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field022",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section05",
-      "label": "Decision 01 · Building the design system — Give the whole store a shared foundation",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field023",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field024",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field025",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field026",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section06",
-      "label": "Typography with room for both personality and detail",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field027",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field028",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field094",
-          "label": "Image — Authored type specimens for Righteous display lettering and Fira Sans ",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field095",
-          "label": "Image description — Authored type specimens for Righteous display lettering and Fira Sans ",
-          "type": "string"
-        },
-        {
-          "name": "field029",
-          "label": "Caption — The two typefaces and their intended roles, documented in Figma.",
-          "type": "string"
-        },
-        {
-          "name": "field096",
-          "label": "Image — Desktop heading scale showing six levels with font-size, line-height, ",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field097",
-          "label": "Image description — Desktop heading scale showing six levels with font-size, line-height, ",
-          "type": "string"
-        },
-        {
-          "name": "field030",
-          "label": "Caption — The heading scale makes hierarchy explicit instead of setting each tit",
-          "type": "string"
-        },
-        {
-          "name": "field098",
-          "label": "Image — Full desktop typography documentation covering headings, paragraphs, l",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field099",
-          "label": "Image description — Full desktop typography documentation covering headings, paragraphs, l",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section07",
-      "label": "Variables that carry the rules between breakpoints",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field031",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field032",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field033",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field100",
-          "label": "Image — Actual Figma variables-panel screenshot with the Typography collection",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field101",
-          "label": "Image description — Actual Figma variables-panel screenshot with the Typography collection",
-          "type": "string"
-        },
-        {
-          "name": "field034",
-          "label": "Caption — The variables panel saved in my design file. Each breakpoint is a mode",
-          "type": "string"
-        },
-        {
-          "name": "field102",
-          "label": "Image — Second original variables-panel screenshot showing additional typograp",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field103",
-          "label": "Image description — Second original variables-panel screenshot showing additional typograp",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section08",
-      "label": "A palette organized by what each color does",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field035",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field036",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field104",
-          "label": "Image — Primary semantic palette documenting orange surface, border, and text/",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field105",
-          "label": "Image description — Primary semantic palette documenting orange surface, border, and text/",
-          "type": "string"
-        },
-        {
-          "name": "field037",
-          "label": "Caption — Primary · orange action hierarchy",
-          "type": "string"
-        },
-        {
-          "name": "field106",
-          "label": "Image — Secondary semantic palette documenting green surface, border, and text",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field107",
-          "label": "Image description — Secondary semantic palette documenting green surface, border, and text",
-          "type": "string"
-        },
-        {
-          "name": "field038",
-          "label": "Caption — Secondary · green supporting interactions",
-          "type": "string"
-        },
-        {
-          "name": "field108",
-          "label": "Image — Neutral palette with surface, border, and text/icon shades ranging fro",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field109",
-          "label": "Image description — Neutral palette with surface, border, and text/icon shades ranging fro",
-          "type": "string"
-        },
-        {
-          "name": "field039",
-          "label": "Caption — Neutral roles support the backgrounds, divisions, and text throughout ",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section09",
-      "label": "Buttons that account for more than the default state",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field040",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field041",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field042",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field110",
-          "label": "Image — Close-up of primary button components showing three sizes, five intera",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field111",
-          "label": "Image description — Close-up of primary button components showing three sizes, five intera",
-          "type": "string"
-        },
-        {
-          "name": "field043",
-          "label": "Caption — A closer look at the primary family: sizes run down the sheet; interac",
-          "type": "string"
-        },
-        {
-          "name": "field112",
-          "label": "Image — Complete original button sheet with primary, secondary, and tertiary f",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field113",
-          "label": "Image description — Complete original button sheet with primary, secondary, and tertiary f",
-          "type": "string"
-        },
-        {
-          "name": "field044",
-          "label": "Caption — The complete component sheet. Open the image to inspect individual var",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section10",
-      "label": "Product cards that adapt to browsing and playback",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field045",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field046",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field047",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field114",
-          "label": "Image — Product-card component set showing five desktop states and three horiz",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field115",
-          "label": "Image description — Product-card component set showing five desktop states and three horiz",
-          "type": "string"
-        },
-        {
-          "name": "field048",
-          "label": "Caption — The same release shown across desktop states and the more compact mobi",
-          "type": "string"
-        },
-        {
-          "name": "field116",
-          "label": "Image — Cart-item component set showing desktop and mobile layouts in default ",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field117",
-          "label": "Image description — Cart-item component set showing desktop and mobile layouts in default ",
-          "type": "string"
-        },
-        {
-          "name": "field049",
-          "label": "Caption — Cart components carry the product information into the purchasing flow",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section11",
-      "label": "Reusable inputs for the less glamorous screens",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field050",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field051",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field052",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field118",
-          "label": "Image — Input component library arranged by three sizes and four states, with ",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field119",
-          "label": "Image description — Input component library arranged by three sizes and four states, with ",
-          "type": "string"
-        },
-        {
-          "name": "field053",
-          "label": "Caption — Input sizes and states, documented together rather than left as one-of",
-          "type": "string"
-        },
-        {
-          "name": "field120",
-          "label": "Image — Homepage hero featuring a weekly highlight followed by the Local Legen",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field121",
-          "label": "Image description — Homepage hero featuring a weekly highlight followed by the Local Legen",
-          "type": "string"
-        },
-        {
-          "name": "field054",
-          "label": "Caption — A weekly highlight gives the visitor a starting point; Local Legends o",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section12",
-      "label": "Decision 02 · Discovery — Start with an invitation",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field055",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field056",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field057",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field058",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field122",
-          "label": "Image — Desktop catalogue with format navigation, genre filters, sorting, prod",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field123",
-          "label": "Image description — Desktop catalogue with format navigation, genre filters, sorting, prod",
-          "type": "string"
-        },
-        {
-          "name": "field059",
-          "label": "Caption — The catalogue brings the practical choices together: format, genre, pr",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section13",
-      "label": "Decision 03 · Listening and choosing — Let the music help someone decide",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field060",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field061",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field062",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field063",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field124",
-          "label": "Image — Buffalo Plains product page with vinyl, CD, and cassette options, quan",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field125",
-          "label": "Image description — Buffalo Plains product page with vinyl, CD, and cassette options, quan",
-          "type": "string"
-        },
-        {
-          "name": "field064",
-          "label": "Caption — On the product page, the release becomes more specific: format options",
-          "type": "string"
-        },
-        {
-          "name": "field126",
-          "label": "Image — 1512px desktop homepage with a side-by-side headline and weekly-highli",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field127",
-          "label": "Image description — 1512px desktop homepage with a side-by-side headline and weekly-highli",
-          "type": "string"
-        },
-        {
-          "name": "field065",
-          "label": "Caption — Desktop · 1512px design",
-          "type": "string"
-        },
-        {
-          "name": "field128",
-          "label": "Image — 393px mobile homepage with compact navigation and the headline stacked",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field129",
-          "label": "Image description — 393px mobile homepage with compact navigation and the headline stacked",
-          "type": "string"
-        },
-        {
-          "name": "field066",
-          "label": "Caption — Mobile · 393px design",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section14",
-      "label": "Decision 04 · Responsive behavior — Rearrange the experience, not just the pixels",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field067",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field068",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field069",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field070",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field130",
-          "label": "Image — Shopping cart showing two releases, quantity and removal controls, est",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field131",
-          "label": "Image description — Shopping cart showing two releases, quantity and removal controls, est",
-          "type": "string"
-        },
-        {
-          "name": "field071",
-          "label": "Caption — The cart lets someone check the order and adjust quantities before con",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section15",
-      "label": "Decision 05 · Finishing the purchase — At checkout, clarity takes the lead",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field072",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field073",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field074",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field075",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field132",
-          "label": "Image — Desktop checkout with contact, delivery, payment, billing address, and",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field133",
-          "label": "Image description — Desktop checkout with contact, delivery, payment, billing address, and",
-          "type": "string"
-        },
-        {
-          "name": "field076",
-          "label": "Caption — Contact, delivery, and payment share a page with the order summary. Th",
-          "type": "string"
-        },
-        {
-          "name": "field134",
-          "label": "Image — Full mobile checkout showing the long form followed by the order summa",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field135",
-          "label": "Image description — Full mobile checkout showing the long form followed by the order summa",
-          "type": "string"
-        },
-        {
-          "name": "field077",
-          "label": "Caption — The stacked form makes the distance to the final order summary visible",
-          "type": "string"
-        },
-        {
-          "name": "field136",
-          "label": "Image — Community Radio’s 404 screen uses an orange record as the zero and off",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field137",
-          "label": "Image description — Community Radio’s 404 screen uses an orange record as the zero and off",
-          "type": "string"
-        },
-        {
-          "name": "field078",
-          "label": "Caption — Even a missing page belongs to the same store, with a direct route hom",
-          "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "section16",
-      "label": "Reflection — What came together—and what still needs work",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field079",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field080",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field081",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field082",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field083",
-          "label": "Paragraph 3",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section17",
-      "label": "Next steps",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field084",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field085",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field086",
-          "label": "Next steps · List item 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field087",
-          "label": "Next steps · List item 3",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field088",
-          "label": "Next steps · List item 4",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section18",
-      "label": "Explore the work",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field089",
-          "label": "Heading",
-          "type": "string"
-        }
-      ]
+      ],
+      "description": "Drag sections to reorder; add a new section with its own content blocks. Existing layouts retain their custom styling."
     }
   ]
 }

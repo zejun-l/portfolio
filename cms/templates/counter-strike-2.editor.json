@@ -5,22 +5,13 @@
   "path": "cms/case-studies/counter-strike-2.json",
   "fields": [
     {
-      "name": "section01",
+      "name": "overview",
       "label": "Project overview",
       "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
       "fields": [
         {
           "name": "field001",
-          "label": "Heading",
+          "label": "Case study title",
           "type": "string"
         },
         {
@@ -29,802 +20,489 @@
           "type": "image",
           "options": {
             "media": "images"
-          }
+          },
+          "required": true
         },
         {
           "name": "field067",
           "label": "Image description — Counter-Strike 2 gameplay",
           "type": "string"
         }
-      ]
+      ],
+      "description": "[View published case study](https://zejun-l.github.io/portfolio/projects/counter-strike-2/). The title and cover retain their existing layout."
     },
     {
-      "name": "section02",
-      "label": "About",
-      "type": "object",
-      "required": true,
+      "name": "sections",
+      "label": "Case study sections",
+      "type": "block",
       "list": {
-        "min": 1,
-        "max": 1,
         "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
+          "collapsed": true
         }
       },
-      "fields": [
+      "blocks": [
         {
-          "name": "field002",
-          "label": "Heading",
-          "type": "string"
+          "name": "section",
+          "component": "cms_section"
         },
         {
-          "name": "field003",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
+          "name": "layout01",
+          "label": "About",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "About",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout02",
+          "label": "Why Counter-Strike 2?",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Why Counter-Strike 2?",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout03",
+          "label": "Core Gameplay Loop",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Core Gameplay Loop",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout04",
+          "label": "Case study loop",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout05",
+          "label": "Counter-Strike 2 core gameplay loop",
+          "fields": [
+            {
+              "name": "field068",
+              "label": "Image — Counter-Strike 2 core gameplay loop",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field069",
+              "label": "Image description — Counter-Strike 2 core gameplay loop",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout06",
+          "label": "Case study credit",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout07",
+          "label": "Case study section",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout08",
+          "label": "Monetization Model",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Monetization Model",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout09",
+          "label": "Counter-Strike 2 in-game store",
+          "fields": [
+            {
+              "name": "field070",
+              "label": "Image — Counter-Strike 2 in-game store",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field071",
+              "label": "Image description — Counter-Strike 2 in-game store",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout10",
+          "label": "Case study section",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout11",
+          "label": "Usability heuristics",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Usability heuristics",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout12",
+          "label": "Visibility of System Status",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Visibility of System Status",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout13",
+          "label": "Counter-Strike 2 heads-up display showing player status",
+          "fields": [
+            {
+              "name": "field072",
+              "label": "Image — Counter-Strike 2 heads-up display showing player status",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field073",
+              "label": "Image description — Counter-Strike 2 heads-up display showing player status",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout14",
+          "label": "Case study section",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout15",
+          "label": "Match Between System and Real World",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Match Between System and Real World",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout16",
+          "label": "Counter-Strike 2 weapon inventory",
+          "fields": [
+            {
+              "name": "field074",
+              "label": "Image — Counter-Strike 2 weapon inventory",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field075",
+              "label": "Image description — Counter-Strike 2 weapon inventory",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout17",
+          "label": "Case study section",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout18",
+          "label": "Recognition Rather Than Recall",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Recognition Rather Than Recall",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout19",
+          "label": "Counter-Strike 2 buy menu with visible controls",
+          "fields": [
+            {
+              "name": "field076",
+              "label": "Image — Counter-Strike 2 buy menu with visible controls",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field077",
+              "label": "Image description — Counter-Strike 2 buy menu with visible controls",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout20",
+          "label": "Case study section",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout21",
+          "label": "A different lens",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "A different lens",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout22",
+          "label": "Case study section",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout23",
+          "label": "Case study section",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout24",
+          "label": "Comparison of controls in similar first-person shooters",
+          "fields": [
+            {
+              "name": "field078",
+              "label": "Image — Comparison of controls in similar first-person shooters",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field079",
+              "label": "Image description — Comparison of controls in similar first-person shooters",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout25",
+          "label": "Case study credit",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout26",
+          "label": "Case study section",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout27",
+          "label": "Counter-Strike 2 game mode options",
+          "fields": [
+            {
+              "name": "field080",
+              "label": "Image — Counter-Strike 2 game mode options",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field081",
+              "label": "Image description — Counter-Strike 2 game mode options",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout28",
+          "label": "Case study section",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout29",
+          "label": "Counter-Strike 2 customizable practice mode",
+          "fields": [
+            {
+              "name": "field082",
+              "label": "Image — Counter-Strike 2 customizable practice mode",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose or upload a portfolio image.",
+              "required": true
+            },
+            {
+              "name": "field083",
+              "label": "Image description — Counter-Strike 2 customizable practice mode",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            }
+          ]
+        },
+        {
+          "name": "layout30",
+          "label": "Case study section",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout31",
+          "label": "Case study section",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout32",
+          "label": "Improved onboarding",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Improved onboarding",
+              "component": "cms_content"
+            },
+            {
+              "name": "content02",
+              "label": "Smarter practice modes",
+              "component": "cms_content"
+            }
+          ]
+        },
+        {
+          "name": "layout33",
+          "label": "Case study section",
+          "fields": [
+            {
+              "name": "content01",
+              "label": "Content blocks",
+              "component": "cms_content"
+            }
+          ]
         }
-      ]
-    },
-    {
-      "name": "section03",
-      "label": "Why Counter-Strike 2?",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field004",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field005",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field006",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field007",
-          "label": "Paragraph 3",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field008",
-          "label": "Paragraph 4",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section04",
-      "label": "Core Gameplay Loop",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field009",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field010",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field011",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field012",
-          "label": "Paragraph 3",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field013",
-          "label": "Paragraph 4",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field014",
-          "label": "Paragraph 5",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field068",
-          "label": "Image — Counter-Strike 2 core gameplay loop",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field069",
-          "label": "Image description — Counter-Strike 2 core gameplay loop",
-          "type": "string"
-        },
-        {
-          "name": "field015",
-          "label": "Paragraph 6",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field016",
-          "label": "Paragraph 7",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field017",
-          "label": "Paragraph 8",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section05",
-      "label": "Monetization Model",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field018",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field019",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field020",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field021",
-          "label": "Paragraph 3",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field022",
-          "label": "Paragraph 4",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field023",
-          "label": "Paragraph 5",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field070",
-          "label": "Image — Counter-Strike 2 in-game store",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field071",
-          "label": "Image description — Counter-Strike 2 in-game store",
-          "type": "string"
-        },
-        {
-          "name": "field024",
-          "label": "Paragraph 6",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section06",
-      "label": "Usability heuristics",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field025",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field026",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section07",
-      "label": "Visibility of System Status",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field027",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field028",
-          "label": "Visibility of System Status · blockquote 1",
-          "type": "string"
-        },
-        {
-          "name": "field029",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field072",
-          "label": "Image — Counter-Strike 2 heads-up display showing player status",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field073",
-          "label": "Image description — Counter-Strike 2 heads-up display showing player status",
-          "type": "string"
-        },
-        {
-          "name": "field030",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section08",
-      "label": "Match Between System and Real World",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field031",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field032",
-          "label": "Match Between System and Real World · blockquote 1",
-          "type": "string"
-        },
-        {
-          "name": "field033",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field074",
-          "label": "Image — Counter-Strike 2 weapon inventory",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field075",
-          "label": "Image description — Counter-Strike 2 weapon inventory",
-          "type": "string"
-        },
-        {
-          "name": "field034",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section09",
-      "label": "Recognition Rather Than Recall",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field035",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field036",
-          "label": "Recognition Rather Than Recall · blockquote 1",
-          "type": "string"
-        },
-        {
-          "name": "field037",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field076",
-          "label": "Image — Counter-Strike 2 buy menu with visible controls",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field077",
-          "label": "Image description — Counter-Strike 2 buy menu with visible controls",
-          "type": "string"
-        },
-        {
-          "name": "field038",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section10",
-      "label": "A different lens",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field039",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field040",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field041",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field042",
-          "label": "Paragraph 3",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field043",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field044",
-          "label": "Paragraph 4",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field045",
-          "label": "A different lens · blockquote 5",
-          "type": "string"
-        },
-        {
-          "name": "field046",
-          "label": "Paragraph 5",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field047",
-          "label": "Paragraph 6",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field048",
-          "label": "Paragraph 7",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field078",
-          "label": "Image — Comparison of controls in similar first-person shooters",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field079",
-          "label": "Image description — Comparison of controls in similar first-person shooters",
-          "type": "string"
-        },
-        {
-          "name": "field049",
-          "label": "Paragraph 8",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field050",
-          "label": "A different lens · blockquote 10",
-          "type": "string"
-        },
-        {
-          "name": "field051",
-          "label": "Paragraph 9",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field052",
-          "label": "Paragraph 10",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field080",
-          "label": "Image — Counter-Strike 2 game mode options",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field081",
-          "label": "Image description — Counter-Strike 2 game mode options",
-          "type": "string"
-        },
-        {
-          "name": "field053",
-          "label": "A different lens · blockquote 13",
-          "type": "string"
-        },
-        {
-          "name": "field054",
-          "label": "Paragraph 11",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field055",
-          "label": "Paragraph 12",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field082",
-          "label": "Image — Counter-Strike 2 customizable practice mode",
-          "type": "image",
-          "options": {
-            "media": "images"
-          }
-        },
-        {
-          "name": "field083",
-          "label": "Image description — Counter-Strike 2 customizable practice mode",
-          "type": "string"
-        },
-        {
-          "name": "field056",
-          "label": "Paragraph 13",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field057",
-          "label": "Paragraph 14",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field058",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field059",
-          "label": "Paragraph 15",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section11",
-      "label": "Improved onboarding",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field060",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field061",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
-    },
-    {
-      "name": "section12",
-      "label": "Smarter practice modes",
-      "type": "object",
-      "required": true,
-      "list": {
-        "min": 1,
-        "max": 1,
-        "collapsible": {
-          "collapsed": true,
-          "summary": "Edit section"
-        }
-      },
-      "fields": [
-        {
-          "name": "field062",
-          "label": "Heading",
-          "type": "string"
-        },
-        {
-          "name": "field063",
-          "label": "Paragraph 1",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field064",
-          "label": "Section label",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        },
-        {
-          "name": "field065",
-          "label": "Paragraph 2",
-          "type": "rich-text",
-          "options": {
-            "format": "html",
-            "media": false
-          }
-        }
-      ]
+      ],
+      "description": "Drag sections to reorder; add a new section with its own content blocks. Existing layouts retain their custom styling."
     }
   ]
 }
