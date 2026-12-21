@@ -1,0 +1,1584 @@
+{
+  "name": "snap-finance",
+  "label": "Snap Finance UXR Internship",
+  "type": "file",
+  "path": "cms/case-studies/snap-finance.json",
+  "fields": [
+    {
+      "name": "section01",
+      "label": "Project overview",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field001",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field139",
+          "label": "Image — Snap Finance logo",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field140",
+          "label": "Image description — Snap Finance logo",
+          "type": "string"
+        },
+        {
+          "name": "field002",
+          "label": "Snap Finance UXR Internship · dt 1",
+          "type": "string"
+        },
+        {
+          "name": "field003",
+          "label": "Snap Finance UXR Internship · dd 2",
+          "type": "string"
+        },
+        {
+          "name": "field004",
+          "label": "Snap Finance UXR Internship · dt 3",
+          "type": "string"
+        },
+        {
+          "name": "field005",
+          "label": "Snap Finance UXR Internship · dd 4",
+          "type": "string"
+        },
+        {
+          "name": "field006",
+          "label": "Snap Finance UXR Internship · dt 5",
+          "type": "string"
+        },
+        {
+          "name": "field007",
+          "label": "Snap Finance UXR Internship · dd 6",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section02",
+      "label": "Internship overview — From research question to readout",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field008",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field009",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field010",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field011",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section03",
+      "label": "Three projects — What did I work on?",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field012",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field013",
+          "label": "Heading",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section04",
+      "label": "Spending Power Education",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field014",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field015",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field016",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section05",
+      "label": "Servicing Messages",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field017",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field018",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field019",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section06",
+      "label": "rastrack",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field020",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field021",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field022",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section07",
+      "label": "Featured Project — Spending Power Education",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field023",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field024",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field025",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field026",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field141",
+          "label": "Image — Snap Finance Spending Power estimate with lease-to-own and installment",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field142",
+          "label": "Image description — Snap Finance Spending Power estimate with lease-to-own and installment",
+          "type": "string"
+        },
+        {
+          "name": "field027",
+          "label": "Caption — Spending Power and financing breakdown",
+          "type": "string"
+        },
+        {
+          "name": "field143",
+          "label": "Image — Spending Power education screen explaining the estimate and financing ",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field144",
+          "label": "Image description — Spending Power education screen explaining the estimate and financing ",
+          "type": "string"
+        },
+        {
+          "name": "field028",
+          "label": "Caption — Spending Power education screen",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section08",
+      "label": "Problem — Customers could see their Spending Power. But did they know what it meant?",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field029",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field030",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field031",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field032",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section09",
+      "label": "Research goals and methodology — What I needed to learn",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field033",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field034",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field035",
+          "label": "What I needed to learn · List item 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field036",
+          "label": "What I needed to learn · List item 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field037",
+          "label": "What I needed to learn · List item 3",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field038",
+          "label": "What I needed to learn · List item 4",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field039",
+          "label": "What I needed to learn · List item 5",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section10",
+      "label": "Research approach",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field040",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field041",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field042",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field043",
+          "label": "Research approach · List item 3",
+          "type": "string"
+        },
+        {
+          "name": "field044",
+          "label": "Research approach · List item 4",
+          "type": "string"
+        },
+        {
+          "name": "field045",
+          "label": "Research approach · List item 5",
+          "type": "string"
+        },
+        {
+          "name": "field046",
+          "label": "Research approach · List item 6",
+          "type": "string"
+        },
+        {
+          "name": "field047",
+          "label": "Research approach · List item 7",
+          "type": "string"
+        },
+        {
+          "name": "field048",
+          "label": "Research approach · List item 8",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section11",
+      "label": "Synthesis — How I analyzed the responses",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field049",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field050",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field051",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field052",
+          "label": "How I analyzed the responses · List item 2",
+          "type": "string"
+        },
+        {
+          "name": "field053",
+          "label": "How I analyzed the responses · List item 3",
+          "type": "string"
+        },
+        {
+          "name": "field054",
+          "label": "How I analyzed the responses · List item 4",
+          "type": "string"
+        },
+        {
+          "name": "field055",
+          "label": "How I analyzed the responses · List item 5",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section12",
+      "label": "Findings — The education improved understanding, but some questions remained",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field056",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field057",
+          "label": "Heading",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section13",
+      "label": "Initial mental models of Spending Power varied",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field058",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field059",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field060",
+          "label": "Initial mental models of Spending Power varied · blockquote 2",
+          "type": "string"
+        },
+        {
+          "name": "field061",
+          "label": "Initial mental models of Spending Power varied · blockquote 3",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section14",
+      "label": "Interest and fees were still unclear",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field062",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field063",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field064",
+          "label": "Interest and fees were still unclear · blockquote 2",
+          "type": "string"
+        },
+        {
+          "name": "field065",
+          "label": "Interest and fees were still unclear · blockquote 3",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section15",
+      "label": "The education experience improved overall understanding",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field066",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field067",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field068",
+          "label": "The education experience improved overall understanding · blockquote 2",
+          "type": "string"
+        },
+        {
+          "name": "field069",
+          "label": "The education experience improved overall understanding · blockquote 3",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section16",
+      "label": "Some users misinterpreted the financing breakdown",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field070",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field071",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field072",
+          "label": "Some users misinterpreted the financing breakdown · blockquote 2",
+          "type": "string"
+        },
+        {
+          "name": "field073",
+          "label": "Some users misinterpreted the financing breakdown · blockquote 3",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section17",
+      "label": "The estimate did not significantly reduce shopping confidence",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field074",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field075",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field076",
+          "label": "The estimate did not significantly reduce shopping confidence · blockquote 2",
+          "type": "string"
+        },
+        {
+          "name": "field077",
+          "label": "The estimate did not significantly reduce shopping confidence · blockquote 3",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section18",
+      "label": "Recommendation — Give customers an easier way to understand financing costs",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field078",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field079",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field080",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section19",
+      "label": "Outcomes — What the study answered",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field081",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field082",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field083",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section20",
+      "label": "Project two — Servicing Messages",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field084",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field085",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field086",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field087",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field088",
+          "label": "Paragraph 3",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section21",
+      "label": "Active header alerts — Urgent payment alerts were clear and noticeable",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field089",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field090",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field145",
+          "label": "Image — Red overdue-payment header alert at the top of the Snap Finance app",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field146",
+          "label": "Image description — Red overdue-payment header alert at the top of the Snap Finance app",
+          "type": "string"
+        },
+        {
+          "name": "field091",
+          "label": "Caption — Active header alert for an overdue payment",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section22",
+      "label": "The alert was understood as payment-related and urgent",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field092",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field093",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field094",
+          "label": "The alert was understood as payment-related and urgent · blockquote 2",
+          "type": "string"
+        },
+        {
+          "name": "field095",
+          "label": "The alert was understood as payment-related and urgent · blockquote 3",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section23",
+      "label": "The alert also shaped how customers viewed Snap",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field096",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field097",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field098",
+          "label": "The alert also shaped how customers viewed Snap · blockquote 2",
+          "type": "string"
+        },
+        {
+          "name": "field099",
+          "label": "The alert also shaped how customers viewed Snap · blockquote 3",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section24",
+      "label": "Passive banners — The banner communicated the topic, but not the account status",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field100",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field101",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field147",
+          "label": "Image — Scheduled-payment banner below Spending Power in the Snap Finance app",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field148",
+          "label": "Image description — Scheduled-payment banner below Spending Power in the Snap Finance app",
+          "type": "string"
+        },
+        {
+          "name": "field102",
+          "label": "Caption — Passive banner confirming a scheduled payment",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section25",
+      "label": "Customers read the banner as a payment reminder",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field103",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field104",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field105",
+          "label": "Customers read the banner as a payment reminder · blockquote 2",
+          "type": "string"
+        },
+        {
+          "name": "field106",
+          "label": "Customers read the banner as a payment reminder · blockquote 3",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section26",
+      "label": "Shopping content drew more attention",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field107",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field108",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field109",
+          "label": "Shopping content drew more attention · blockquote 2",
+          "type": "string"
+        },
+        {
+          "name": "field110",
+          "label": "Shopping content drew more attention · blockquote 3",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section27",
+      "label": "Payment status raised questions about Spending Power",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field111",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field112",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field113",
+          "label": "Payment status raised questions about Spending Power · blockquote 2",
+          "type": "string"
+        },
+        {
+          "name": "field114",
+          "label": "Payment status raised questions about Spending Power · blockquote 3",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section28",
+      "label": "Recommendation — Make positive account updates easier to notice",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field115",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field116",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field117",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section29",
+      "label": "Outcomes — What the study answered",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field118",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field119",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field120",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section30",
+      "label": "Project three — rastrack",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field121",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field122",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field123",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field124",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section31",
+      "label": "The problem",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field125",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field126",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section32",
+      "label": "The concept",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field127",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field128",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section33",
+      "label": "What I did",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field129",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field130",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field149",
+          "label": "Image — rastrack dashboard showing Recommendation Adoption Score, study metric",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field150",
+          "label": "Image description — rastrack dashboard showing Recommendation Adoption Score, study metric",
+          "type": "string"
+        },
+        {
+          "name": "field131",
+          "label": "Caption — rastrack dashboard for tracking research recommendations and adoption",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section34",
+      "label": "What rastrack could help make visible",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field132",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field133",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field134",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field135",
+          "label": "Paragraph 3",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section35",
+      "label": "Takeaways",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field136",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field137",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field138",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    }
+  ]
+}

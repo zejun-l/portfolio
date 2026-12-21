@@ -1,101 +1,189 @@
 {
-  "field001": "MotiMuse: Music Practice App",
-  "field002": "Role:",
-  "field003": "Product Manager & UX Designer",
-  "field004": "Team Size:",
-  "field005": "5",
-  "field006": "Time Frame:",
-  "field007": "October 2025 - November 2025",
-  "field008": "About",
-  "field009": "MotiMuse is a motivational music practice tool designed by a cross-functional team of five over the course of six weeks for the U-M Ross Business+Tech Innovation Jam. Our design won 1st place in the EdTech track and 2nd overall out of 72 teams, receiving a total of $4,500 in seed funding.",
-  "field010": "The problem",
-  "field011": "How can we motivate students to practice their instruments?",
-  "field012": "50% of children and students aged 10–17 quit their musical activities, with most leaving between ages 15 and 17 (Ruth & Müllensiefen, 2021). This loss matters beyond music: studies consistently show that students who play an instrument outperform their peers in subjects like science, English, and math. Musical participation is also linked to lower anxiety levels, higher conscientiousness, and improved memory. In addition, music has long been central to human connection and community-building. Addressing declining motivation in young musicians is therefore critical, not only for individual development, but for sustaining stronger, more connected communities.",
-  "field013": "Solution",
-  "field014": "Gamifying music practice",
-  "field015": "To address this issue, we designed a music motivation app that makes practice fun and rewards consistency and progress.",
-  "field016": "Discovery",
-  "field017": "What are the pain points?",
-  "field018": "To better understand what factors prevent students from continuing to play an instrument beyond adolescence, we interviewed 5 students aged 7-17 who play an instrument.",
-  "field019": "After conducting these user interviews, we conducted a thematic analysis using affinity mapping to uncover the patterns and themes to help drive our design decisions",
-  "field020": "Our user research revealed three main insights that directly informed our design decisions:",
-  "field021": "Inconsistent Practice",
-  "field022": "\"I'll practice it [the flute] whenever I have free time. I don't really have, like, a schedule.\" - P2",
-  "field023": "Motivation Barriers",
-  "field024": "\"Oh, it's [practicing the violin] kind of a task, I'm not really motivated to do it.\" - P1",
-  "field025": "Accountability Challenges",
-  "field026": "\"Most of the time, my parents have to remind me to practice\" - P3",
-  "field027": "Competitive analysis",
-  "field028": "We also conducted a competitive analysis to evaluate competitors' products to identify strengths, weaknesses, and market gaps MotiMuse could fill. While many apps feature gamified characters, streaks, and practice verification, none offer in-game currency or classroom and parental management tools, giving MotiMuse a clear opportunity to provide these unique features.",
-  "field029": "Wireframing",
-  "field030": "Early sketches",
-  "field031": "After the discovery stage, it was time to begin the wireframing process by sketching out a very rough task flow to show possible user interactions in the app.",
-  "field032": "Low-fidelity wireframes",
-  "field033": "Building on the sketches, I created low-fidelity wireframes showing the key screens and features of the app.",
-  "field034": "Final designs",
-  "field035": "Main features",
-  "field036": "After multiple iterations and incorporating feedback from my team and the competition judges, I finalized my design with high-fidelity wireframes and created a clickable prototype.",
-  "field037": "Building Consistency",
-  "field038": "<p>The <strong>practice tracker</strong> helps users visualize their daily practice time. Each day that they practice, they build their streak, reminding them that they’re building momentum and making progress.</p>",
-  "field039": "Making Practice Fun",
-  "field040": "Users choose a customizable avatar that levels up with their progress, turning music practice into a gamified experience",
-  "field041": "Fostering Motivation",
-  "field042": "As users practice, they earn in-game currency that can be spent in the shop to buy new outfits and accessories for their avatar.",
-  "field043": "Ensuring Accountability",
-  "field044": "The AI listening feature ensures the user is actually practicing and not using a recording or playing random notes.",
-  "field045": "Additional features",
-  "field046": "We also designed additional features provide more flexibility and support for different users.",
-  "field047": "Regulating tech use",
-  "field048": "The optional time limit feature allows parents to limit the amount of time their kids spend on the MotiMuse, as the app isn’t meant to be an addiction; it’s meant to serve as a foundation for healthy practice habits..",
-  "field049": "Tracking Student Progress",
-  "field050": "MotiMuse provides role-based dashboards for parents and teachers to monitor student practice and progress.",
-  "field051": "Prototype",
-  "field052": "The final product!",
-  "field053": "Next steps",
-  "field054": "Two of our team members are working to develop MotiMuse into a fully functioning app for their computer science capstone course. Our steps to build on our current designs and prototype are outlined below:",
-  "field055": "<p><span>1</span>Integrate the prototype with backend functionality</p>",
-  "field056": "<p><span>2</span>Conduct usability testing to uncover opportunities for improvement</p>",
-  "field057": "<p><span>3</span>Refine the app experience and ensure reliability</p>",
-  "field058": "Wrapping it up",
-  "field059": "MotiMuse was my first time being both a UX designer and a product manager. I had to learn how to efficiently delegate tasks to every member of my team based on their strengths and weaknesses, ensuring everyone was comfortable and confident in their role. It was a highly rewarding experience to be able to collaborate with such talented individuals on a project we're all passionate about. All the late nights working on this app were worth it!",
-  "field060": "assets/images/motimuse/motimuse cover slide.png",
-  "field061": "MotiMuse cover slide",
-  "field062": "assets/images/motimuse/login screen.png",
-  "field063": "MotiMuse login screen",
-  "field064": "assets/images/motimuse/thematic analysis.jpg",
-  "field065": "MotiMuse thematic analysis affinity map",
-  "field066": "assets/images/motimuse/competitive analysis.png",
-  "field067": "MotiMuse competitive analysis",
-  "field068": "assets/images/motimuse/user flow.png",
-  "field069": "MotiMuse user flow",
-  "field070": "assets/images/motimuse/wireframes 1.png",
-  "field071": "MotiMuse low-fidelity wireframes, part one",
-  "field072": "assets/images/motimuse/wireframes 2.png",
-  "field073": "MotiMuse low-fidelity wireframes, part two",
-  "field074": "assets/images/motimuse/wireframes 3.png",
-  "field075": "MotiMuse low-fidelity wireframes, part three",
-  "field076": "assets/images/motimuse/dashboard.png",
-  "field077": "MotiMuse practice dashboard",
-  "field078": "assets/images/motimuse/streaks screen.png",
-  "field079": "MotiMuse practice streak screen",
-  "field080": "assets/images/motimuse/select egg screen.png",
-  "field081": "Select an avatar egg",
-  "field082": "assets/images/motimuse/hatch egg screen.png",
-  "field083": "Hatch and name an avatar egg",
-  "field084": "assets/images/motimuse/shop screen.png",
-  "field085": "MotiMuse avatar shop",
-  "field086": "assets/images/motimuse/warning screen.png",
-  "field087": "MotiMuse practice warning",
-  "field088": "assets/images/motimuse/listening screen.png",
-  "field089": "MotiMuse AI listening screen",
-  "field090": "assets/images/motimuse/time limit screen transparent.gif",
-  "field091": "Student time-limit experience",
-  "field092": "assets/images/motimuse/parent - time limit screen transparent.gif",
-  "field093": "Parent time-limit controls",
-  "field094": "assets/images/motimuse/parent - dashboard transparent.gif",
-  "field095": "Parent progress dashboard",
-  "field096": "assets/images/motimuse/teacher view transparent.gif",
-  "field097": "Teacher progress dashboard",
-  "field098": "assets/images/motimuse/login screen.png",
-  "field099": "MotiMuse prototype login screen"
+  "section01": [
+    {
+      "field001": "MotiMuse: Music Practice App",
+      "field060": "assets/images/motimuse/motimuse cover slide.png",
+      "field061": "MotiMuse cover slide",
+      "field002": "Role:",
+      "field003": "Product Manager & UX Designer",
+      "field004": "Team Size:",
+      "field005": "5",
+      "field006": "Time Frame:",
+      "field007": "October 2025 - November 2025"
+    }
+  ],
+  "section02": [
+    {
+      "field008": "About",
+      "field009": "<p>MotiMuse is a motivational music practice tool designed by a cross-functional team of five over the course of six weeks for the U-M Ross Business+Tech Innovation Jam. Our design won 1st place in the EdTech track and 2nd overall out of 72 teams, receiving a total of $4,500 in seed funding.</p>"
+    }
+  ],
+  "section03": [
+    {
+      "field010": "<p>The problem</p>",
+      "field011": "How can we motivate students to practice their instruments?",
+      "field012": "<p>50% of children and students aged 10–17 quit their musical activities, with most leaving between ages 15 and 17 (Ruth &amp; Müllensiefen, 2021). This loss matters beyond music: studies consistently show that students who play an instrument outperform their peers in subjects like science, English, and math. Musical participation is also linked to lower anxiety levels, higher conscientiousness, and improved memory. In addition, music has long been central to human connection and community-building. Addressing declining motivation in young musicians is therefore critical, not only for individual development, but for sustaining stronger, more connected communities.</p>"
+    }
+  ],
+  "section04": [
+    {
+      "field013": "<p>Solution</p>",
+      "field014": "Gamifying music practice",
+      "field015": "<p>To address this issue, we designed a music motivation app that makes practice fun and rewards consistency and progress.</p>",
+      "field062": "assets/images/motimuse/login screen.png",
+      "field063": "MotiMuse login screen"
+    }
+  ],
+  "section05": [
+    {
+      "field016": "<p>Discovery</p>",
+      "field017": "What are the pain points?",
+      "field018": "<p>To better understand what factors prevent students from continuing to play an instrument beyond adolescence, we interviewed 5 students aged 7-17 who play an instrument.</p>",
+      "field019": "<p>After conducting these user interviews, we conducted a thematic analysis using affinity mapping to uncover the patterns and themes to help drive our design decisions</p>",
+      "field020": "<p>Our user research revealed three main insights that directly informed our design decisions:</p>",
+      "field064": "assets/images/motimuse/thematic analysis.jpg",
+      "field065": "MotiMuse thematic analysis affinity map"
+    }
+  ],
+  "section06": [
+    {
+      "field021": "Inconsistent Practice",
+      "field022": "<p>\"I'll practice it [the flute] whenever I have free time. I don't really have, like, a schedule.\" - P2</p>"
+    }
+  ],
+  "section07": [
+    {
+      "field023": "Motivation Barriers",
+      "field024": "<p>\"Oh, it's [practicing the violin] kind of a task, I'm not really motivated to do it.\" - P1</p>"
+    }
+  ],
+  "section08": [
+    {
+      "field025": "Accountability Challenges",
+      "field026": "<p>\"Most of the time, my parents have to remind me to practice\" - P3</p>"
+    }
+  ],
+  "section09": [
+    {
+      "field027": "Competitive analysis",
+      "field028": "<p>We also conducted a competitive analysis to evaluate competitors' products to identify strengths, weaknesses, and market gaps MotiMuse could fill. While many apps feature gamified characters, streaks, and practice verification, none offer in-game currency or classroom and parental management tools, giving MotiMuse a clear opportunity to provide these unique features.</p>",
+      "field066": "assets/images/motimuse/competitive analysis.png",
+      "field067": "MotiMuse competitive analysis"
+    }
+  ],
+  "section10": [
+    {
+      "field029": "<p>Wireframing</p>",
+      "field030": "Early sketches",
+      "field031": "<p>After the discovery stage, it was time to begin the wireframing process by sketching out a very rough task flow to show possible user interactions in the app.</p>",
+      "field068": "assets/images/motimuse/user flow.png",
+      "field069": "MotiMuse user flow"
+    }
+  ],
+  "section11": [
+    {
+      "field032": "Low-fidelity wireframes",
+      "field033": "<p>Building on the sketches, I created low-fidelity wireframes showing the key screens and features of the app.</p>",
+      "field070": "assets/images/motimuse/wireframes 1.png",
+      "field071": "MotiMuse low-fidelity wireframes, part one",
+      "field072": "assets/images/motimuse/wireframes 2.png",
+      "field073": "MotiMuse low-fidelity wireframes, part two",
+      "field074": "assets/images/motimuse/wireframes 3.png",
+      "field075": "MotiMuse low-fidelity wireframes, part three"
+    }
+  ],
+  "section12": [
+    {
+      "field034": "<p>Final designs</p>",
+      "field035": "Main features",
+      "field036": "<p>After multiple iterations and incorporating feedback from my team and the competition judges, I finalized my design with high-fidelity wireframes and created a clickable prototype.</p>"
+    }
+  ],
+  "section13": [
+    {
+      "field037": "Building Consistency",
+      "field038": "<p>The <strong>practice tracker</strong> helps users visualize their daily practice time. Each day that they practice, they build their streak, reminding them that they’re building momentum and making progress.</p>",
+      "field076": "assets/images/motimuse/dashboard.png",
+      "field077": "MotiMuse practice dashboard",
+      "field078": "assets/images/motimuse/streaks screen.png",
+      "field079": "MotiMuse practice streak screen"
+    }
+  ],
+  "section14": [
+    {
+      "field039": "Making Practice Fun",
+      "field040": "<p>Users choose a customizable avatar that levels up with their progress, turning music practice into a gamified experience</p>",
+      "field080": "assets/images/motimuse/select egg screen.png",
+      "field081": "Select an avatar egg",
+      "field082": "assets/images/motimuse/hatch egg screen.png",
+      "field083": "Hatch and name an avatar egg"
+    }
+  ],
+  "section15": [
+    {
+      "field041": "Fostering Motivation",
+      "field042": "<p>As users practice, they earn in-game currency that can be spent in the shop to buy new outfits and accessories for their avatar.</p>",
+      "field084": "assets/images/motimuse/shop screen.png",
+      "field085": "MotiMuse avatar shop"
+    }
+  ],
+  "section16": [
+    {
+      "field043": "Ensuring Accountability",
+      "field044": "<p>The AI listening feature ensures the user is actually practicing and not using a recording or playing random notes.</p>",
+      "field086": "assets/images/motimuse/warning screen.png",
+      "field087": "MotiMuse practice warning",
+      "field088": "assets/images/motimuse/listening screen.png",
+      "field089": "MotiMuse AI listening screen"
+    }
+  ],
+  "section17": [
+    {
+      "field045": "Additional features",
+      "field046": "<p>We also designed additional features provide more flexibility and support for different users.</p>"
+    }
+  ],
+  "section18": [
+    {
+      "field047": "Regulating tech use",
+      "field048": "<p>The optional time limit feature allows parents to limit the amount of time their kids spend on the MotiMuse, as the app isn’t meant to be an addiction; it’s meant to serve as a foundation for healthy practice habits..</p>",
+      "field090": "assets/images/motimuse/time limit screen transparent.gif",
+      "field091": "Student time-limit experience",
+      "field092": "assets/images/motimuse/parent - time limit screen transparent.gif",
+      "field093": "Parent time-limit controls"
+    }
+  ],
+  "section19": [
+    {
+      "field049": "Tracking Student Progress",
+      "field050": "<p>MotiMuse provides role-based dashboards for parents and teachers to monitor student practice and progress.</p>",
+      "field094": "assets/images/motimuse/parent - dashboard transparent.gif",
+      "field095": "Parent progress dashboard",
+      "field096": "assets/images/motimuse/teacher view transparent.gif",
+      "field097": "Teacher progress dashboard"
+    }
+  ],
+  "section20": [
+    {
+      "field051": "<p>Prototype</p>",
+      "field052": "The final product!",
+      "field098": "assets/images/motimuse/login screen.png",
+      "field099": "MotiMuse prototype login screen"
+    }
+  ],
+  "section21": [
+    {
+      "field053": "Next steps",
+      "field054": "<p>Two of our team members are working to develop MotiMuse into a fully functioning app for their computer science capstone course. Our steps to build on our current designs and prototype are outlined below:</p>",
+      "field055": "<p><span>1</span>Integrate the prototype with backend functionality</p>",
+      "field056": "<p><span>2</span>Conduct usability testing to uncover opportunities for improvement</p>",
+      "field057": "<p><span>3</span>Refine the app experience and ensure reliability</p>"
+    }
+  ],
+  "section22": [
+    {
+      "field058": "Wrapping it up",
+      "field059": "<p>MotiMuse was my first time being both a UX designer and a product manager. I had to learn how to efficiently delegate tasks to every member of my team based on their strengths and weaknesses, ensuring everyone was comfortable and confident in their role. It was a highly rewarding experience to be able to collaborate with such talented individuals on a project we're all passionate about. All the late nights working on this app were worth it!</p>"
+    }
+  ]
 }

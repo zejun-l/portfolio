@@ -1,0 +1,636 @@
+{
+  "name": "um-gpt",
+  "label": "U-M GPT",
+  "type": "file",
+  "path": "cms/case-studies/um-gpt.json",
+  "fields": [
+    {
+      "name": "section01",
+      "label": "Project overview",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field001",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field034",
+          "label": "Image — U-M GPT redesign cover slide",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field035",
+          "label": "Image description — U-M GPT redesign cover slide",
+          "type": "string"
+        },
+        {
+          "name": "field002",
+          "label": "U-M GPT Redesign · dt 1",
+          "type": "string"
+        },
+        {
+          "name": "field003",
+          "label": "U-M GPT Redesign · dd 2",
+          "type": "string"
+        },
+        {
+          "name": "field004",
+          "label": "U-M GPT Redesign · dt 3",
+          "type": "string"
+        },
+        {
+          "name": "field005",
+          "label": "U-M GPT Redesign · dd 4",
+          "type": "string"
+        },
+        {
+          "name": "field006",
+          "label": "U-M GPT Redesign · dt 5",
+          "type": "string"
+        },
+        {
+          "name": "field007",
+          "label": "U-M GPT Redesign · dd 6",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section02",
+      "label": "About",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field008",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field009",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section03",
+      "label": "The problem — How can we increase student use?",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field010",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field011",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field012",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field013",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field036",
+          "label": "Image — Original U-M GPT interface",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field037",
+          "label": "Image description — Original U-M GPT interface",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section04",
+      "label": "Wireframing — Early sketches",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field014",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field015",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field016",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field038",
+          "label": "Image — Eight sketches of possible U-M GPT features",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field039",
+          "label": "Image description — Eight sketches of possible U-M GPT features",
+          "type": "string"
+        },
+        {
+          "name": "field017",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field040",
+          "label": "Image — Split-screen feature task flow",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field041",
+          "label": "Image description — Split-screen feature task flow",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section05",
+      "label": "Low-fidelity wireframes",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field018",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field019",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field020",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field021",
+          "label": "Paragraph 3",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field022",
+          "label": "Paragraph 4",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field023",
+          "label": "Paragraph 5",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field042",
+          "label": "Image — Low-fidelity wireframes for three feature ideas",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field043",
+          "label": "Image description — Low-fidelity wireframes for three feature ideas",
+          "type": "string"
+        },
+        {
+          "name": "field044",
+          "label": "Image — Desktop bookmark dropdown wireframe",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field045",
+          "label": "Image description — Desktop bookmark dropdown wireframe",
+          "type": "string"
+        },
+        {
+          "name": "field046",
+          "label": "Image — Desktop save to folder wireframe",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field047",
+          "label": "Image description — Desktop save to folder wireframe",
+          "type": "string"
+        },
+        {
+          "name": "field048",
+          "label": "Image — Desktop successful bookmark confirmation wireframe",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field049",
+          "label": "Image description — Desktop successful bookmark confirmation wireframe",
+          "type": "string"
+        },
+        {
+          "name": "field050",
+          "label": "Image — Desktop view bookmarks wireframe",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field051",
+          "label": "Image description — Desktop view bookmarks wireframe",
+          "type": "string"
+        },
+        {
+          "name": "field052",
+          "label": "Image — Desktop folder contents wireframe",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field053",
+          "label": "Image description — Desktop folder contents wireframe",
+          "type": "string"
+        },
+        {
+          "name": "field054",
+          "label": "Image — Mobile bookmark dropdown wireframe",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field055",
+          "label": "Image description — Mobile bookmark dropdown wireframe",
+          "type": "string"
+        },
+        {
+          "name": "field056",
+          "label": "Image — Mobile save to folder wireframe",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field057",
+          "label": "Image description — Mobile save to folder wireframe",
+          "type": "string"
+        },
+        {
+          "name": "field058",
+          "label": "Image — Mobile sidebar navigation wireframe",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field059",
+          "label": "Image description — Mobile sidebar navigation wireframe",
+          "type": "string"
+        },
+        {
+          "name": "field060",
+          "label": "Image — Mobile view bookmarks wireframe",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field061",
+          "label": "Image description — Mobile view bookmarks wireframe",
+          "type": "string"
+        },
+        {
+          "name": "field062",
+          "label": "Image — Mobile folder contents wireframe",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field063",
+          "label": "Image description — Mobile folder contents wireframe",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section06",
+      "label": "Usability testing",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field024",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field025",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section07",
+      "label": "Final designs — High-fidelity wireframes",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field026",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field027",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field028",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field029",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field064",
+          "label": "Image — High-fidelity U-M GPT desktop screens",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field065",
+          "label": "Image description — High-fidelity U-M GPT desktop screens",
+          "type": "string"
+        },
+        {
+          "name": "field066",
+          "label": "Image — High-fidelity U-M GPT mobile screens",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field067",
+          "label": "Image description — High-fidelity U-M GPT mobile screens",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section08",
+      "label": "Prototype — The final product!",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field030",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field031",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field068",
+          "label": "Image — U-M GPT desktop prototype mockup",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field069",
+          "label": "Image description — U-M GPT desktop prototype mockup",
+          "type": "string"
+        },
+        {
+          "name": "field070",
+          "label": "Image — U-M GPT mobile prototype mockup",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field071",
+          "label": "Image description — U-M GPT mobile prototype mockup",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section09",
+      "label": "Wrapping it up",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field032",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field033",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    }
+  ]
+}

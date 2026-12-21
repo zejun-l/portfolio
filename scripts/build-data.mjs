@@ -31,7 +31,15 @@ for (const project of data.projects) {
     const template = new URL('../cms/templates/' + slug + '.html.txt', import.meta.url);
     const fieldSpec = new URL('../cms/templates/' + slug + '.fields.json', import.meta.url);
     const contentFile = new URL('../cms/case-studies/' + slug + '.json', import.meta.url);
-    const values = JSON.parse(await readFile(contentFile, 'utf8'));
+    const sections = JSON.parse(await readFile(contentFile, 'utf8'));
+    const values = {};
+    for (const [section, items] of Object.entries(sections)) {
+        if (!Array.isArray(items) || items.length !== 1 || !items[0] || typeof items[0] !== 'object') throw new Error('Invalid case study section: ' + slug + '/' + section);
+        for (const [key, value] of Object.entries(items[0])) {
+            if (Object.hasOwn(values, key)) throw new Error('Duplicate field: ' + slug + '/' + key);
+            values[key] = value;
+        }
+    }
     const specs = JSON.parse(await readFile(fieldSpec, 'utf8'));
     const html = (await readFile(template, 'utf8')).replace(/%%CMS_(field\d+)%%/g, (_, id) => renderField(values[id], specs[id], id));
     outputs.set(new URL('../' + project.url + 'index.html', import.meta.url), html.replace(/\r\n/g, '\n'));

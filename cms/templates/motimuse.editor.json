@@ -1,0 +1,1039 @@
+{
+  "name": "motimuse",
+  "label": "MotiMuse",
+  "type": "file",
+  "path": "cms/case-studies/motimuse.json",
+  "fields": [
+    {
+      "name": "section01",
+      "label": "Project overview",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field001",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field060",
+          "label": "Image — MotiMuse cover slide",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field061",
+          "label": "Image description — MotiMuse cover slide",
+          "type": "string"
+        },
+        {
+          "name": "field002",
+          "label": "MotiMuse: Music Practice App · dt 1",
+          "type": "string"
+        },
+        {
+          "name": "field003",
+          "label": "MotiMuse: Music Practice App · dd 2",
+          "type": "string"
+        },
+        {
+          "name": "field004",
+          "label": "MotiMuse: Music Practice App · dt 3",
+          "type": "string"
+        },
+        {
+          "name": "field005",
+          "label": "MotiMuse: Music Practice App · dd 4",
+          "type": "string"
+        },
+        {
+          "name": "field006",
+          "label": "MotiMuse: Music Practice App · dt 5",
+          "type": "string"
+        },
+        {
+          "name": "field007",
+          "label": "MotiMuse: Music Practice App · dd 6",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section02",
+      "label": "About",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field008",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field009",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section03",
+      "label": "The problem — How can we motivate students to practice their instruments?",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field010",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field011",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field012",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section04",
+      "label": "Solution — Gamifying music practice",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field013",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field014",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field015",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field062",
+          "label": "Image — MotiMuse login screen",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field063",
+          "label": "Image description — MotiMuse login screen",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section05",
+      "label": "Discovery — What are the pain points?",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field016",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field017",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field018",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field019",
+          "label": "Paragraph 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field020",
+          "label": "Paragraph 3",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field064",
+          "label": "Image — MotiMuse thematic analysis affinity map",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field065",
+          "label": "Image description — MotiMuse thematic analysis affinity map",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section06",
+      "label": "Inconsistent Practice",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field021",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field022",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section07",
+      "label": "Motivation Barriers",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field023",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field024",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section08",
+      "label": "Accountability Challenges",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field025",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field026",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section09",
+      "label": "Competitive analysis",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field027",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field028",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field066",
+          "label": "Image — MotiMuse competitive analysis",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field067",
+          "label": "Image description — MotiMuse competitive analysis",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section10",
+      "label": "Wireframing — Early sketches",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field029",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field030",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field031",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field068",
+          "label": "Image — MotiMuse user flow",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field069",
+          "label": "Image description — MotiMuse user flow",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section11",
+      "label": "Low-fidelity wireframes",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field032",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field033",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field070",
+          "label": "Image — MotiMuse low-fidelity wireframes, part one",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field071",
+          "label": "Image description — MotiMuse low-fidelity wireframes, part one",
+          "type": "string"
+        },
+        {
+          "name": "field072",
+          "label": "Image — MotiMuse low-fidelity wireframes, part two",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field073",
+          "label": "Image description — MotiMuse low-fidelity wireframes, part two",
+          "type": "string"
+        },
+        {
+          "name": "field074",
+          "label": "Image — MotiMuse low-fidelity wireframes, part three",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field075",
+          "label": "Image description — MotiMuse low-fidelity wireframes, part three",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section12",
+      "label": "Final designs — Main features",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field034",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field035",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field036",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section13",
+      "label": "Building Consistency",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field037",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field038",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field076",
+          "label": "Image — MotiMuse practice dashboard",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field077",
+          "label": "Image description — MotiMuse practice dashboard",
+          "type": "string"
+        },
+        {
+          "name": "field078",
+          "label": "Image — MotiMuse practice streak screen",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field079",
+          "label": "Image description — MotiMuse practice streak screen",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section14",
+      "label": "Making Practice Fun",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field039",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field040",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field080",
+          "label": "Image — Select an avatar egg",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field081",
+          "label": "Image description — Select an avatar egg",
+          "type": "string"
+        },
+        {
+          "name": "field082",
+          "label": "Image — Hatch and name an avatar egg",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field083",
+          "label": "Image description — Hatch and name an avatar egg",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section15",
+      "label": "Fostering Motivation",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field041",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field042",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field084",
+          "label": "Image — MotiMuse avatar shop",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field085",
+          "label": "Image description — MotiMuse avatar shop",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section16",
+      "label": "Ensuring Accountability",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field043",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field044",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field086",
+          "label": "Image — MotiMuse practice warning",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field087",
+          "label": "Image description — MotiMuse practice warning",
+          "type": "string"
+        },
+        {
+          "name": "field088",
+          "label": "Image — MotiMuse AI listening screen",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field089",
+          "label": "Image description — MotiMuse AI listening screen",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section17",
+      "label": "Additional features",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field045",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field046",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section18",
+      "label": "Regulating tech use",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field047",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field048",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field090",
+          "label": "Image — Student time-limit experience",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field091",
+          "label": "Image description — Student time-limit experience",
+          "type": "string"
+        },
+        {
+          "name": "field092",
+          "label": "Image — Parent time-limit controls",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field093",
+          "label": "Image description — Parent time-limit controls",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section19",
+      "label": "Tracking Student Progress",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field049",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field050",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field094",
+          "label": "Image — Parent progress dashboard",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field095",
+          "label": "Image description — Parent progress dashboard",
+          "type": "string"
+        },
+        {
+          "name": "field096",
+          "label": "Image — Teacher progress dashboard",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field097",
+          "label": "Image description — Teacher progress dashboard",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section20",
+      "label": "Prototype — The final product!",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field051",
+          "label": "Section label",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field052",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field098",
+          "label": "Image — MotiMuse prototype login screen",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "field099",
+          "label": "Image description — MotiMuse prototype login screen",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "section21",
+      "label": "Next steps",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field053",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field054",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field055",
+          "label": "Next steps · List item 2",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field056",
+          "label": "Next steps · List item 3",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        },
+        {
+          "name": "field057",
+          "label": "Next steps · List item 4",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "section22",
+      "label": "Wrapping it up",
+      "type": "object",
+      "required": true,
+      "list": {
+        "min": 1,
+        "max": 1,
+        "collapsible": {
+          "collapsed": true,
+          "summary": "Edit section"
+        }
+      },
+      "fields": [
+        {
+          "name": "field058",
+          "label": "Heading",
+          "type": "string"
+        },
+        {
+          "name": "field059",
+          "label": "Paragraph 1",
+          "type": "rich-text",
+          "options": {
+            "format": "html",
+            "media": false
+          }
+        }
+      ]
+    }
+  ]
+}

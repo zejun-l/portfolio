@@ -1,0 +1,318 @@
+{
+  "settings": {
+    "content": {
+      "merge": true
+    }
+  },
+  "media": [
+    {
+      "name": "images",
+      "label": "Portfolio images",
+      "input": "assets/images",
+      "output": "assets/images"
+    },
+    {
+      "name": "documents",
+      "label": "Documents",
+      "input": "assets",
+      "output": "assets"
+    }
+  ],
+  "content": [
+    {
+      "name": "portfolio",
+      "label": "Profile and project cards",
+      "type": "file",
+      "path": "data.json",
+      "fields": [
+        {
+          "name": "profile",
+          "label": "Profile / home / about / resume",
+          "type": "object",
+          "fields": [
+            {
+              "name": "name",
+              "label": "Name",
+              "type": "string"
+            },
+            {
+              "name": "siteTitle",
+              "label": "Site Title",
+              "type": "string"
+            },
+            {
+              "name": "homeSubtitle",
+              "label": "Home Subtitle",
+              "type": "string"
+            },
+            {
+              "name": "aboutTitle",
+              "label": "About Title",
+              "type": "string"
+            },
+            {
+              "name": "aboutText",
+              "label": "About Text",
+              "type": "text"
+            },
+            {
+              "name": "skillsTitle",
+              "label": "Skills Title",
+              "type": "string"
+            },
+            {
+              "name": "resumeTitle",
+              "label": "Resume Title",
+              "type": "string"
+            },
+            {
+              "name": "profilePhotoUrl",
+              "label": "Profile Photo Url",
+              "type": "image",
+              "options": {
+                "media": "images"
+              }
+            },
+            {
+              "name": "resumeUrl",
+              "label": "Resume Url",
+              "type": "file",
+              "options": {
+                "media": "documents"
+              }
+            },
+            {
+              "name": "email",
+              "label": "Email",
+              "type": "string"
+            },
+            {
+              "name": "linkedinUrl",
+              "label": "Linkedin Url",
+              "type": "string"
+            },
+            {
+              "name": "githubUrl",
+              "label": "Github Url",
+              "type": "string"
+            },
+            {
+              "name": "footerNote",
+              "label": "Footer Note",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "name": "projects",
+          "label": "Project cards and metadata",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "id",
+              "label": "Id",
+              "type": "number",
+              "readonly": true
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "Url",
+              "type": "string",
+              "readonly": true
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "string"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "type": "string"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "type": "string"
+            },
+            {
+              "name": "tags",
+              "label": "Tags",
+              "type": "string",
+              "list": true
+            },
+            {
+              "name": "role",
+              "label": "Role",
+              "type": "string"
+            },
+            {
+              "name": "teamSize",
+              "label": "Team Size",
+              "type": "string"
+            },
+            {
+              "name": "timeline",
+              "label": "Timeline",
+              "type": "string"
+            },
+            {
+              "name": "image",
+              "label": "Image",
+              "type": "image",
+              "options": {
+                "media": "images"
+              }
+            },
+            {
+              "name": "fullDescription",
+              "label": "Full Description",
+              "type": "text"
+            },
+            {
+              "name": "searchKeywords",
+              "label": "Search Keywords",
+              "type": "string"
+            },
+            {
+              "name": "suggestionOrder",
+              "label": "Suggestion Order",
+              "type": "number"
+            },
+            {
+              "name": "suggestionDescription",
+              "label": "Suggestion Description",
+              "type": "string"
+            },
+            {
+              "name": "featured",
+              "label": "Featured",
+              "type": "boolean"
+            },
+            {
+              "name": "metaFields",
+              "label": "Meta Fields",
+              "type": "object",
+              "list": true,
+              "fields": [
+                {
+                  "name": "label",
+                  "type": "string"
+                },
+                {
+                  "name": "value",
+                  "type": "string"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "skills",
+          "label": "Skills",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "id",
+              "label": "Id",
+              "type": "number"
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "name": "navigationItems",
+          "label": "Navigation",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "icon",
+              "label": "Icon",
+              "type": "string"
+            },
+            {
+              "name": "label",
+              "label": "Label",
+              "type": "string"
+            },
+            {
+              "name": "id",
+              "label": "Id",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "name": "searchPages",
+          "label": "Search metadata",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "type",
+              "label": "Type",
+              "type": "string"
+            },
+            {
+              "name": "icon",
+              "label": "Icon",
+              "type": "string"
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "string"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "type": "string"
+            },
+            {
+              "name": "pageId",
+              "label": "Page Id",
+              "type": "string"
+            },
+            {
+              "name": "keywords",
+              "label": "Keywords",
+              "type": "string"
+            },
+            {
+              "name": "caseStudySuggestion",
+              "label": "Case Study Suggestion",
+              "type": "object",
+              "fields": [
+                {
+                  "name": "description",
+                  "type": "string"
+                },
+                {
+                  "name": "keywords",
+                  "type": "string"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
