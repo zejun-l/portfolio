@@ -12,6 +12,7 @@
   "teamSize": "4",
   "timeline": "September – December 2026",
   "cover": "assets/images/crewlink/buck.png",
+  "coverAlt": "CrewLink dashboard concept with a Jeep Wrangler instrument cluster and center display.",
   "sections": [
     {
       "name": "Creating a connected group travel experience for the Jeep Wrangler ",
@@ -61,9 +62,9 @@
           "blocks": [
             {
               "image": "assets/images/crewlink/competitive analysis.png",
+              "alt": "Competitive analysis table comparing the 2026 Jeep Wrangler, 2021 Ford Bronco, 2020 Land Rover Defender and 2026 Li Auto L9 infotainment interfaces, including their home screens and navigation layouts.",
               "caption": "Snippet of the competitive analysis we did",
-              "_block": "image",
-              "alt": "Competitive analysis table comparing the 2026 Jeep Wrangler, 2021 Ford Bronco, 2020 Land Rover Defender and 2026 Li Auto L9 infotainment interfaces, including their home screens and navigation layouts."
+              "_block": "image"
             },
             {
               "body": "<p>Our key takeaways were to 1) keep navigation open and accessible, 2) prioritize contextual information, and 3) consider frequency of interaction.</p><p></p>",
@@ -95,12 +96,12 @@
         {
           "images": [
             {
-              "image": "assets/images/CrewLink - Suggest a Stop 1.png",
+              "image": "assets/images/crewlink/CrewLink - Suggest a Stop 1.png",
               "alt": "Initial design of the suggest a stop feature",
               "caption": "Initial design of the suggest a stop feature"
             },
             {
-              "image": "assets/images/CrewLink - View Suggested Stop.png",
+              "image": "assets/images/crewlink/CrewLink - View Suggested Stop.png",
               "alt": "Initial design of the stop suggested feature",
               "caption": "Initial design of the stop suggested feature"
             }
@@ -120,9 +121,24 @@
       "name": "Making the map the heart of CrewLink",
       "sectionLabel": "Design iteration",
       "body": "<p>We realized that CrewLink was fundamentally a navigation experience, rather than simply a collection of tools for managing a group.</p><p>Instead of giving each feature its own space within a widget-based dashboard, we shifted toward a map-first interface, integrating group information and interactions directly into the context of the journey.</p><p>The map became the primary workspace, with supporting information surfaced through contextual overlays and expandable components.</p>",
-      "blocks": [],
+      "blocks": [
+        {
+          "title": "Before and after",
+          "left": {
+            "label": "Early iteration",
+            "image": "assets/images/crewlink/CrewLink - View Suggested Stop.png",
+            "alt": "Initial design of the stop suggested feature",
+            "title": ""
+          },
+          "right": {
+            "label": "Final direction",
+            "image": "assets/images/crewlink/CrewLink - Stop Suggested 7.png",
+            "alt": "Final design of stop suggested feature"
+          },
+          "_block": "comparison"
+        }
+      ],
       "_block": "section"
     }
-  ],
-  "coverAlt": "CrewLink dashboard concept with a Jeep Wrangler instrument cluster and center display."
+  ]
 }
