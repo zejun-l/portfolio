@@ -7,6 +7,8 @@ const rich = value => String(value ?? '').replace(/<img\b[^>]*>/gi, tag => {
     const updated = tag.replace(/(\bsrc=["'])(\/?assets\/images\/[^"']+)(["'])/i, (_, before, path, after) => before + '../' + imagePath(path) + after);
     return /\bclass=/.test(updated) ? updated : updated.replace(/^<img/i,'<img class="cms-inline-image"');
 });
+// Ignore empty editor paragraphs, which otherwise create phantom spacing.
+const flowRich = value => rich(value).replace(/<p>\s*(?:(?:<br\s*\/?>|&nbsp;)\s*)*<\/p>/gi, '');
 function imagePath(value) {
     const path=String(value??'').replace(/^\/+/, '');
     if(!path.startsWith('assets/images/') || /(?:^|\/)\.\.(?:\/|$)/.test(path)) throw new Error('Choose a valid portfolio image: '+path);
@@ -75,7 +77,11 @@ export function renderBlocks(blocks,variants={}) {
             case 'label':return '<p class="case-study-kicker">'+escapeText(b.text)+'</p>';
             case 'heading':return '<h2>'+escapeText(b.text)+'</h2>';
             case 'subheading':return '<h3>'+escapeText(b.text)+'</h3>';
-            case 'paragraph':return rich(b.body);
+            case 'paragraph':return flowRich(b.body);
+            case 'subsection':return '<section class="cms-subsection">'+
+                (b.sectionLabel?'<p class="case-study-kicker">'+escapeText(b.sectionLabel)+'</p>':'')+
+                (b.name?'<h3>'+escapeText(b.name)+'</h3>':'')+
+                flowRich(b.body)+renderBlocks(b.blocks,variants)+'</section>';
             case 'quote':return '<blockquote class="cms-quote">'+rich(b.body)+'</blockquote>';
             case 'callout':return '<aside class="cms-callout">'+(b.title?'<h3>'+escapeText(b.title)+'</h3>':'')+rich(b.body)+'</aside>';
             case 'card_grid':return cardGridHTML(b);
@@ -95,7 +101,7 @@ export function renderSections(sections,metadata={layouts:{},variants:{}},specs=
         if(section._block==='section')return '<section class="case-study-section cms-extra-section">'+
             (section.sectionLabel?'<p class="case-study-kicker">'+escapeText(section.sectionLabel)+'</p>':'')+
             (section.name?'<h2>'+escapeText(section.name)+'</h2>':'')+
-            rich(section.body)+renderBlocks(section.blocks,metadata.variants)+'</section>';
+            flowRich(section.body)+renderBlocks(section.blocks,metadata.variants)+'</section>';
         const layout=metadata.layouts[section._block];
         if(!layout)throw new Error('Unknown case study section: '+section._block);
         const direct=metadata.direct?.[section._block]||{};

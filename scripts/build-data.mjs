@@ -35,8 +35,11 @@ const version = createHash('sha256').update(output).digest('hex').slice(0, 16);
 const versionDataScript = html => html.replace(/(src="(?:\.\.\/)*js\/data\.js)(?:\?[^"]*)?"/g, `$1?v=${version}"`);
 // Shared case-study CSS is fingerprinted so newly published block styles cannot
 // be hidden behind an older cached stylesheet.
-const cssVersion = createHash('sha256').update(await readFile(new URL('../css/case-study.css', import.meta.url))).digest('hex').slice(0, 16);
-const versionCaseStudy = html => versionDataScript(html).replace(/(href="(?:\.\.\/)*css\/case-study\.css)(?:\?[^"]*)?"/g, `$1?v=${cssVersion}"`);
+const cssVersions = new Map(await Promise.all(['case-study.css', 'community-radio.css'].map(async name => [
+    name, createHash('sha256').update(await readFile(new URL('../css/' + name, import.meta.url))).digest('hex').slice(0, 16)
+])));
+const versionCaseStudy = html => versionDataScript(html).replace(/(href="(?:\.\.\/)*css\/(case-study\.css|community-radio\.css))(?:\?[^"]*)?"/g,
+    (_, prefix, name) => prefix + '?v=' + cssVersions.get(name) + '"');
 const indexFile = new URL('../index.html', import.meta.url);
 const index = versionDataScript((await readFile(indexFile, 'utf8')).replace(/\r\n/g, '\n'));
 const outputs = new Map([[target, output], [indexFile, index]]);

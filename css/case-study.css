@@ -856,14 +856,6 @@ body.dark-mode.cs2-case-study .case-study-section > p.case-study-kicker {
 .snap-case-study .snap-rastrack-screen {
     margin-bottom: var(--case-study-text-media-gap);
 }
-.snap-case-study .case-study-media figcaption {
-    margin-top: 12px;
-    color: #5f6368;
-    font-size: 14px;
-    line-height: 1.5;
-    text-align: center;
-}
-body.dark-mode .snap-case-study .case-study-media figcaption { color: #b0b0b0; }
 @media (max-width: 700px) {
     .snap-case-study .snap-screen-pair { grid-template-columns: 1fr; max-width: 320px; }
     .snap-case-study .snap-screen-pair img { height: auto; }
@@ -1551,3 +1543,40 @@ body.dark-mode .case-study-content :is(.cms-quote, .cr-question) {
 body.dark-mode .case-study-section .cms-card-grid--numbered .cms-feature-card { background: #1e1e1e; border-color: #444; }
 body.dark-mode .case-study-section .cms-feature-card-number { color: var(--drive-blue-dark); }
 body.dark-mode .case-study-section .cms-card-grid--numbered .cms-feature-card-body p { color: #b0b0b0; }
+
+/* Shared reading rhythm: sections, nested headings, text and media. */
+.case-study-body { --case-study-subsection-gap: 40px; }
+.case-study-media figcaption {
+    margin: 12px auto 0;
+    max-width: 760px;
+    color: #5f6368;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+}
+body.dark-mode .case-study-media figcaption { color: #bdc1c6; }
+/* Give standard blocks the same rhythm inside authored sections, without
+   overriding deliberately styled project-specific grids or figures. */
+:where(.case-study-section) > :is(.cms-gallery,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-subsection,.case-study-media):not(:first-child),
+:where(.case-study-section) > :is(.cms-gallery,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-subsection,.case-study-media) + p {
+    margin-block-start: var(--case-study-text-media-gap);
+}
+.cms-extra-section, .cms-subsection { display: flow-root; min-width: 0; }
+.case-study-content :is(.cms-extra-section,.cms-subsection) > * { margin-block: 0; }
+.case-study-content :is(.cms-extra-section,.cms-subsection) > * + * { margin-block-start: 16px; }
+.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(.case-study-media,.cms-gallery,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-divider,p:has(> img:only-child)):not(:first-child),
+.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(.case-study-media,.cms-gallery,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-divider,p:has(> img:only-child)) + * {
+    margin-block-start: var(--case-study-text-media-gap);
+}
+.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(h2,h3,.cms-subsection):not(:first-child) {
+    margin-block-start: var(--case-study-subsection-gap);
+}
+.case-study-content :is(.cms-extra-section,.cms-subsection) > .case-study-kicker + :is(h2,h3) { margin-block-start: 0; }
+.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(h2,h3) + :is(p,ul,ol) { margin-block-start: 14px; }
+.case-study-content .cms-subsection > h3 { font-size: 24px; line-height: 1.35; }
+.case-study-content :is(.cms-extra-section,.cms-subsection) > p:has(> img:only-child) > img { margin-block: 0; }
+.case-study-content :is(.cms-extra-section,.cms-subsection) > .cms-caption { margin-block-start: 12px; text-align: center; }
+@media (max-width: 700px) {
+    .case-study-body { --case-study-subsection-gap: 32px; }
+    .case-study-content .cms-subsection > h3 { font-size: 22px; }
+}

@@ -2,7 +2,6 @@
 .cr-case-study .case-study-deck { max-width: 680px; margin: 14px 0 20px; }
 .cr-case-study .cr-group { display: grid; gap: 28px; min-width: 0; }
 .cr-case-study .case-study-section { min-width: 0; }
-.cr-case-study .case-study-media figcaption { margin: 14px 0 0; color: #5f6368; font-size: 14px; line-height: 1.6; max-width: 760px; }
 .cr-case-study .case-study-section .cr-scope { font-size: 14px; line-height: 1.65; color: #5f6368; }
 .cr-case-study .cr-system-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; align-items: start; }
 .cr-case-study .cr-mobile-detail .cr-system-full { max-width: none; }
@@ -18,7 +17,6 @@ body.dark-mode.cr-case-study .case-study-steps.cr-next-steps span { background: 
 .cr-case-study .cr-mobile-detail summary { cursor: pointer; font-size: 16px; font-weight: 500; line-height: 1.5; padding: 8px 0; }
 .cr-case-study .cr-mobile-detail figure { max-width: 393px; margin: 24px auto; }
 body.dark-mode.cr-case-study .cr-mobile-detail { border-color: #444; }
-body.dark-mode.cr-case-study .case-study-media figcaption,
 body.dark-mode.cr-case-study .case-study-section .cr-scope { color: #bdc1c6; }
 body.dark-mode.cr-case-study .cr-responsive-pair { background: #1e1e1e; }
 @media (max-width:700px) {
