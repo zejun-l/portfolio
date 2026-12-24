@@ -65,30 +65,8 @@
               "_block": "image"
             },
             {
-              "body": "<p>Our key takeaways were: </p><p></p>",
+              "body": "<p>Our key takeaways were:</p><ol><li><p>Keep navigation open and accessible</p></li><li><p>Prioritize contextual information</p></li><li><p>Consider frequency of interaction</p></li></ol><p></p>",
               "_block": "paragraph"
-            },
-            {
-              "columns": "3",
-              "numbered": true,
-              "cards": [
-                {
-                  "title": "Keep navigation open and accessible",
-                  "body": "<p>Persistent navigation and controls positioned along the display edges help preserve access to core functions.</p>",
-                  "icon": "none"
-                },
-                {
-                  "title": "Prioritize contextual information",
-                  "body": "<p>Surface relevant information without replacing the primary navigation experience.</p>",
-                  "icon": "none"
-                },
-                {
-                  "title": "Consider frequency of interaction",
-                  "body": "<p>Frequently used controls benefit from predictable positioning, direct access, and tactile interaction where appropriate.</p>",
-                  "icon": "none"
-                }
-              ],
-              "_block": "card_grid"
             }
           ],
           "_block": "subsection"
@@ -104,6 +82,27 @@
         {
           "body": "<p>How might we make group travel feel more connected without adding unnecessary complexity to the driving experience?</p>",
           "_block": "quote"
+        }
+      ],
+      "_block": "section"
+    },
+    {
+      "name": "Exploring a modular, widget-based experience",
+      "sectionLabel": "Initial exploration",
+      "body": "<p>Our initial approach centered around a modular interface that allowed drivers to access different aspects of their group trip through dedicated widgets. Drawing inspiration from the card-based layouts observed during our competitive analysis, we explored ways to make group status, navigation, communication, and trip management accessible within a single interface.</p><p>The intention was to give drivers access to relevant group information while maintaining flexibility in how that information was displayed.</p>",
+      "blocks": [
+        {
+          "images": [
+            {
+              "image": "assets/images/CrewLink - Suggest a Stop 1.png",
+              "alt": "Initial design of the suggest a stop feature"
+            },
+            {
+              "image": "assets/images/CrewLink - View Suggested Stop.png",
+              "alt": "Initial design of the stop suggested feature"
+            }
+          ],
+          "_block": "gallery"
         }
       ],
       "_block": "section"
