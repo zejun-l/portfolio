@@ -139,8 +139,18 @@
         {
           "body": "<p>Design decisions:</p><ul><li><p><strong>Expanded map area:</strong> Maintains spatial awareness and establishes navigation as the primary activity</p></li><li><p><strong>Contextual widgets:</strong> Presents relevant group information within the context of the journey</p></li><li><p><strong>Progressive disclosure:</strong> Keeps secondary information accessible without continuously displaying every detail</p></li></ul><p></p>",
           "_block": "paragraph"
+        },
+        {
+          "body": "<p>While restructuring the interaction experience addressed its usability concerns, another challenge remained: how could we make this digital experience feel distinctly like a Jeep Wrangler?</p>",
+          "_block": "paragraph"
         }
       ],
+      "_block": "section"
+    },
+    {
+      "name": "Modernizing the Wrangler without losing its identity",
+      "sectionLabel": "Visual design exploration",
+      "blocks": [],
       "_block": "section"
     }
   ]
