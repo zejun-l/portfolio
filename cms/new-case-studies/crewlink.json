@@ -58,45 +58,45 @@
             }
           ],
           "_block": "card_grid"
-        }
-      ],
-      "_block": "section"
-    },
-    {
-      "name": "Competitive analysis",
-      "sectionLabel": "",
-      "body": "<p>To better understand the conventions and limitations of existing automotive interfaces, our team conducted a competitive analysis of the Jeep Wrangler, Ford Bronco, Land Rover Defender, and Li Auto L9. We examined how each vehicle approaches navigation, information hierarchy, and the accessibility of physical and digital controls.</p><p>I focused on the 2021 Ford Bronco, examining how its infotainment system organizes information and supports common interactions while driving.</p>",
-      "blocks": [
-        {
-          "image": "assets/images/crewlink/competitive analysis.png",
-          "caption": "Snippet of the competitive analysis we did",
-          "_block": "image"
         },
         {
-          "body": "<p>Our key takeaways were: </p><p></p>",
-          "_block": "paragraph"
-        },
-        {
-          "columns": "3",
-          "numbered": true,
-          "cards": [
+          "name": "Competitive analysis",
+          "sectionLabel": "",
+          "body": "<p>To better understand the conventions and limitations of existing automotive interfaces, our team conducted a competitive analysis of the Jeep Wrangler, Ford Bronco, Land Rover Defender, and Li Auto L9. We examined how each vehicle approaches navigation, information hierarchy, and the accessibility of physical and digital controls.</p><p>I focused on the 2021 Ford Bronco, examining how its infotainment system organizes information and supports common interactions while driving.</p>",
+          "blocks": [
             {
-              "title": "Keep navigation open and accessible",
-              "body": "<p>Persistent navigation and controls positioned along the display edges help preserve access to core functions.</p>",
-              "icon": "none"
+              "image": "assets/images/crewlink/competitive analysis.png",
+              "caption": "Snippet of the competitive analysis we did",
+              "_block": "image"
             },
             {
-              "title": "Prioritize contextual information",
-              "body": "<p>Surface relevant information without replacing the primary navigation experience.</p>",
-              "icon": "none"
+              "body": "<p>Our key takeaways were: </p><p></p>",
+              "_block": "paragraph"
             },
             {
-              "title": "Consider frequency of interaction",
-              "body": "<p>Frequently used controls benefit from predictable positioning, direct access, and tactile interaction where appropriate.</p>",
-              "icon": "none"
+              "columns": "3",
+              "numbered": true,
+              "cards": [
+                {
+                  "title": "Keep navigation open and accessible",
+                  "body": "<p>Persistent navigation and controls positioned along the display edges help preserve access to core functions.</p>",
+                  "icon": "none"
+                },
+                {
+                  "title": "Prioritize contextual information",
+                  "body": "<p>Surface relevant information without replacing the primary navigation experience.</p>",
+                  "icon": "none"
+                },
+                {
+                  "title": "Consider frequency of interaction",
+                  "body": "<p>Frequently used controls benefit from predictable positioning, direct access, and tactile interaction where appropriate.</p>",
+                  "icon": "none"
+                }
+              ],
+              "_block": "card_grid"
             }
           ],
-          "_block": "card_grid"
+          "_block": "subsection"
         }
       ],
       "_block": "section"
