@@ -19,6 +19,13 @@
       "body": "<p>In my Automotive UX course, Stellantis approached us with the challenge to design the future of mobility, to reimagine the relationship between people, their vehicles, and the world around them. My team chose to design for the Jeep Wrangler and explore its opportunity areas related to connected group travel and adventure planning. </p><p>Over the course of 3.5 months, we created CrewLink, a future-facing design concept that transforms group travel into a shared navigation experience, allowing multiple vehicles to follow  the same route, stay aware of one another, collectively make decisions, and reconnect when separated.</p>",
       "blocks": [],
       "_block": "section"
+    },
+    {
+      "name": "Groups struggle to coordinate routes, activites, and shared experiences while driving",
+      "sectionLabel": "The challenge",
+      "body": "<p>Although traveling together is inherently social, the tools people use to navigate are largely designed around individuals. Each driver follows their own navigation, and coordinating changes often requires switching between maps, messages, and phone calls. </p><p>Even seemingly simple things like deciding where to stop, checking whether everyone is on track, or regrouping after a missed turn introduce additional coordination for the group. </p>",
+      "blocks": [],
+      "_block": "section"
     }
   ]
 }
