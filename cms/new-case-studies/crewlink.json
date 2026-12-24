@@ -155,14 +155,11 @@
         {
           "name": "Visual inspiration",
           "body": "<p>We turned to Pinterest to create a mood board to help us with our visual identity. </p>",
-          "blocks": [
-            {
-              "image": "assets/images/crewlink/jeep mood board.jpg",
-              "alt": "Jeep mood board",
-              "_block": "image"
-            }
-          ],
-          "_block": "subsection"
+          "image": "assets/images/crewlink/jeep mood board.jpg",
+          "alt": "Jeep Wrangler mood board featuring rugged vehicles, angular grille details and off-road landscapes.",
+          "position": "right",
+          "size": "balanced",
+          "_block": "text_image"
         }
       ],
       "_block": "section"

@@ -25,6 +25,20 @@ function imageHTML(block) {
     if (!block?.image?.trim()) return '';
     return '<figure class="case-study-media"><img src="../'+imagePath(block.image)+'" alt="'+escapeAttr(block.alt)+'" loading="lazy" decoding="async">'+(block.caption?'<figcaption>'+escapeText(block.caption)+'</figcaption>':'')+'</figure>';
 }
+// A single movable block keeps an optional heading, formatted text and image together.
+function textImageHTML(block, depth) {
+    const heading = String(block.name ?? '').trim();
+    const body = flowRich(block.body).trim();
+    const media = imageHTML(block);
+    if (!heading && !body) return media;
+    const tag = depth > 0 ? 'h4' : 'h3';
+    const title = heading ? '<'+tag+'>'+escapeText(heading)+'</'+tag+'>' : '';
+    if (!media) return title+body;
+    const position = block.position === 'left' ? 'left' : 'right';
+    const size = ['compact','balanced','wide'].includes(block.size) ? block.size : 'balanced';
+    return '<div class="cms-text-image cms-text-image--'+position+' cms-text-image--'+size+'">'+
+        '<div class="cms-text-image-copy">'+title+body+'</div>'+media+'</div>';
+}
 // Gallery-sized paired images with optional labels and captions.
 function comparisonHTML(block) {
     const panels = [block.left, block.right].map(panel => ({
@@ -85,7 +99,7 @@ export function renderField(value,kind,key) {
     if(kind==='rich')return inner(value);
     return (kind==='attribute'?escapeAttr:escapeText)(value);
 }
-export function renderBlocks(blocks,variants={}) {
+export function renderBlocks(blocks,variants={},depth=0) {
     if(blocks==null)return '';
     if(!Array.isArray(blocks))throw new Error('Content blocks must be a list.');
     return blocks.map(b=>{
@@ -114,11 +128,12 @@ export function renderBlocks(blocks,variants={}) {
             case 'subsection':return '<section class="cms-subsection">'+
                 (b.sectionLabel?'<p class="case-study-kicker">'+escapeText(b.sectionLabel)+'</p>':'')+
                 (b.name?'<h3>'+escapeText(b.name)+'</h3>':'')+
-                flowRich(b.body)+renderBlocks(b.blocks,variants)+'</section>';
+                flowRich(b.body)+renderBlocks(b.blocks,variants,depth+1)+'</section>';
             case 'quote':return '<blockquote class="cms-quote">'+rich(b.body)+'</blockquote>';
             case 'callout':return '<aside class="cms-callout">'+(b.title?'<h3>'+escapeText(b.title)+'</h3>':'')+rich(b.body)+'</aside>';
             case 'card_grid':return cardGridHTML(b);
             case 'image':return imageHTML(b);
+            case 'text_image':return textImageHTML(b,depth);
             case 'comparison':return comparisonHTML(b);
             case 'gallery': {
                 const images=(b.images||[]).map(imageHTML).join('');

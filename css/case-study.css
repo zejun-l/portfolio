@@ -1557,15 +1557,15 @@ body.dark-mode .case-study-section .cms-card-grid--numbered .cms-feature-card-bo
 body.dark-mode .case-study-media figcaption { color: #bdc1c6; }
 /* Give standard blocks the same rhythm inside authored sections, without
    overriding deliberately styled project-specific grids or figures. */
-:where(.case-study-section) > :is(.cms-gallery,.cms-comparison,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-subsection,.case-study-media):not(:first-child),
-:where(.case-study-section) > :is(.cms-gallery,.cms-comparison,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-subsection,.case-study-media) + p {
+:where(.case-study-section) > :is(.cms-gallery,.cms-comparison,.cms-text-image,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-subsection,.case-study-media):not(:first-child),
+:where(.case-study-section) > :is(.cms-gallery,.cms-comparison,.cms-text-image,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-subsection,.case-study-media) + p {
     margin-block-start: var(--case-study-text-media-gap);
 }
 .cms-extra-section, .cms-subsection { display: flow-root; min-width: 0; }
 .case-study-content :is(.cms-extra-section,.cms-subsection) > * { margin-block: 0; }
 .case-study-content :is(.cms-extra-section,.cms-subsection) > * + * { margin-block-start: 16px; }
-.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(.case-study-media,.cms-gallery,.cms-comparison,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-divider,p:has(> img:only-child)):not(:first-child),
-.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(.case-study-media,.cms-gallery,.cms-comparison,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-divider,p:has(> img:only-child)) + * {
+.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(.case-study-media,.cms-gallery,.cms-comparison,.cms-text-image,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-divider,p:has(> img:only-child)):not(:first-child),
+.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(.case-study-media,.cms-gallery,.cms-comparison,.cms-text-image,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-divider,p:has(> img:only-child)) + * {
     margin-block-start: var(--case-study-text-media-gap);
 }
 /* A section label and its heading form one unit. Exclude paired headings
@@ -1652,4 +1652,39 @@ body.dark-mode .case-study-content .cms-comparison-title { color: #f1f3f4; }
     .cms-comparison-grid { grid-template-columns: minmax(0, 1fr); gap: var(--case-study-grid-gap, 16px); }
     .cms-comparison-panel { grid-row: auto; grid-template-rows: none; }
     .cms-comparison-empty { display: none; }
+}
+
+/* Text and image: like MotiMuse's feature rows, aligned centrally without a card or crop. */
+.cms-text-image {
+    --cms-image-width: 1fr;
+    --cms-copy-width: 1fr;
+    display: grid;
+    grid-template-columns: minmax(0, var(--cms-copy-width)) minmax(0, var(--cms-image-width));
+    grid-template-areas: "copy media";
+    align-items: center;
+    gap: var(--case-study-text-media-gap, 32px);
+    min-width: 0;
+}
+.cms-text-image--compact { --cms-image-width: .35fr; --cms-copy-width: .65fr; }
+.cms-text-image--wide { --cms-image-width: .6fr; --cms-copy-width: .4fr; }
+.cms-text-image--left {
+    grid-template-columns: minmax(0, var(--cms-image-width)) minmax(0, var(--cms-copy-width));
+    grid-template-areas: "media copy";
+}
+.cms-text-image-copy { grid-area: copy; min-width: 0; overflow-wrap: anywhere; }
+.cms-text-image > .case-study-media { grid-area: media; width: 100%; min-width: 0; margin: 0; }
+.cms-text-image > .case-study-media img { width: 100%; height: auto; object-fit: contain; }
+.cms-text-image--compact > .case-study-media { max-width: 320px; justify-self: center; }
+.case-study-content .cms-text-image-copy > :is(h3,h4) { font-size: 24px; line-height: 1.35; margin: 0 0 14px; }
+.case-study-content .cms-text-image-copy > :first-child { margin-top: 0; }
+.case-study-content .cms-text-image-copy > :last-child { margin-bottom: 0; }
+.case-study-content .cms-text-image-copy :is(ul,ol) { padding-inline-start: 1.25em; list-style-position: outside; font-size: 17px; line-height: 1.8; }
+body.dark-mode .case-study-content .cms-text-image-copy > :is(h3,h4) { color: #f1f3f4; }
+@media (max-width: 700px) {
+    .cms-text-image, .cms-text-image--left {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas: "copy" "media";
+        gap: var(--case-study-text-media-gap, 24px);
+    }
+    .case-study-content .cms-text-image-copy > :is(h3,h4) { font-size: 22px; }
 }
