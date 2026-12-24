@@ -3259,7 +3259,7 @@ content:
                     component: "cms_content"
             description: "Drag sections to reorder; add a new section with its own content blocks. Existing layouts retain their custom styling."
       - name: "new-case-studies"
-        label: "Create case studies"
+        label: "Manage case studies"
         type: "collection"
         path: "cms/new-case-studies"
         filename: "{primary}.json"

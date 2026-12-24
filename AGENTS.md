@@ -20,7 +20,7 @@ outcomes. Choose the order and emphasis that best explain this project.
 ## One editable source
 
 - Create cms/new-case-studies/<slug>.json with a unique, stable lowercase
-  hyphenated filename. Use the shared Create case studies collection. The build
+  hyphenated filename. Use the shared Manage case studies collection. The build
   generates the project card, search data and projects/<slug>/ page. Do not
   duplicate the entry in data.json, hand-edit generated files, register a custom
   layout or add per-project CMS configuration.
