@@ -30,3 +30,5 @@ for (const relative of [data.profile.resumeUrl, data.profile.profilePhotoUrl, ..
     checked++;
 }
 console.log(`PASS: ${checked} local file references`);
+
+await import('./check-project-list.mjs');
