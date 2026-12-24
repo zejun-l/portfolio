@@ -150,6 +150,7 @@
     {
       "name": "Modernizing the Wrangler without losing its identity",
       "sectionLabel": "Visual design exploration",
+      "body": "<p>Our initial visual direction emphasized simplicity, minimalism, and a clean, modern aesthetic. While this established a consistent visual hierarchy, we felt like the resulting interface wasn't something someone would look at and automatically think, \"That's a Jeep Wrangler.\" </p><p>As our designs evolved, we explored how we could translate the Wrangler's rugged, utilitarian, and adventure-oriented identity into a digital experience without sacrificing clarity or legibility.</p>",
       "blocks": [],
       "_block": "section"
     }
