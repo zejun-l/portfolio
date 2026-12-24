@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { renderBlocks, renderSections } from './render-cms.mjs';
+const { components } = JSON.parse(await readFile(new URL('../cms/config-base.json', import.meta.url), 'utf8'));
+for (const name of ['cms_content','cms_subsection_content']) {
+    assert(components[name].blocks.some(b => b.name === 'comparison' && b.component === 'cms_comparison'));
+}
+assert.deepEqual(components.cms_comparison.fields.map(f=>f.name),['title','left','right','caption']);
+assert.deepEqual(components.cms_comparison_panel.fields.map(f=>f.name),['label','image','alt','title','body']);
+const comparison = {_block:'comparison',title:'Before & after',left:{label:'Early',image:'assets/images/early.png',alt:'Early "design"',title:'Early direction',body:'<p>Text <strong>one</strong></p>'},right:{label:'Final',image:'assets/images/final.png',alt:'Final design',title:'Final direction',body:'<p>Text two</p>'},caption:'Shared <caption>'};
+const markup=renderBlocks([comparison]);
+assert.match(markup,/Before &amp; after/);
+assert.equal((markup.match(/class="cms-comparison-panel"/g)||[]).length,2);
+assert.match(markup,/Early<\/p><figure class="case-study-media"><img src="..\/assets\/images\/early.png" alt="Early &quot;design&quot;"/);
+assert.match(markup,/Early direction<\/h4><div class="cms-comparison-text"><p>Text <strong>one<\/strong><\/p>/);
+assert.match(markup,/Final direction<\/h4>/);
+assert.match(markup,/Shared &lt;caption&gt;/);
+assert.ok(!markup.includes('cms-comparison-empty'));
+assert.equal(renderBlocks([{_block:'comparison',left:{body:'<p><br></p>'}}]),'');
+assert.match(renderBlocks([{_block:'comparison',left:{body:'<p>Text only</p>'}}]),/cms-comparison-grid--single/);
+assert.match(renderBlocks([{_block:'comparison',left:{title:'Only text'},right:{image:'assets/images/b.png'}}]),/cms-comparison-empty/);
+assert.throws(()=>renderBlocks([{_block:'comparison',left:{image:'https://example.com/img.png'}}]), /Choose a valid portfolio image/);
+const section={_block:'section',name:'Design',blocks:[comparison,{_block:'subsection',name:'Iteration',blocks:[comparison]}]};
+assert.equal((renderSections([section]).match(/class="cms-comparison"/g)||[]).length,2);
+const css=await readFile(new URL('../css/case-study.css',import.meta.url),'utf8');
+assert.match(css,/\.cms-comparison-grid\s*\{[^}]*grid-template-columns: repeat\(2, minmax\(0, 1fr\)\)/);
+assert.match(css,/@media \(max-width: 700px\)\s*\{\s*\.cms-comparison-grid \{ grid-template-columns: minmax\(0, 1fr\)/);
+assert.match(css,/body\.dark-mode \.cms-comparison-frame/);
+assert.match(css,/\.cms-comparison \.case-study-media img\s*\{[^}]*height: auto/);
+console.log('PASS: reusable comparison schema, image and rich-text formatting, nesting, responsive layout and dark mode');
