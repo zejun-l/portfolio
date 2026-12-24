@@ -127,8 +127,7 @@
           "left": {
             "label": "Early iteration",
             "image": "assets/images/crewlink/CrewLink - View Suggested Stop.png",
-            "alt": "Initial design of the stop suggested feature",
-            "title": ""
+            "alt": "Initial design of the stop suggested feature"
           },
           "right": {
             "label": "Final direction",
@@ -136,6 +135,10 @@
             "alt": "Final design of stop suggested feature"
           },
           "_block": "comparison"
+        },
+        {
+          "body": "<p>Design decisions:</p><ul><li><p><strong>Expanded map area:</strong> Maintains spatial awareness and establishes navigation as the primary activity</p></li><li><p><strong>Contextual widgets:</strong> Presents relevant group information within the context of the journey</p></li><li><p><strong>Progressive disclosure:</strong> Keeps secondary information accessible without continuously displaying every detail</p></li></ul><p></p>",
+          "_block": "paragraph"
         }
       ],
       "_block": "section"
