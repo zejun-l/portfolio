@@ -71,6 +71,32 @@
           "image": "assets/images/crewlink/competitive analysis.png",
           "caption": "Snippet of the competitive analysis we did",
           "_block": "image"
+        },
+        {
+          "body": "<p>Our key takeaways were: </p><p></p>",
+          "_block": "paragraph"
+        },
+        {
+          "columns": "3",
+          "numbered": true,
+          "cards": [
+            {
+              "title": "Keep navigation open and accessible",
+              "body": "<p>Persistent navigation and controls positioned along the display edges help preserve access to core functions.</p>",
+              "icon": "none"
+            },
+            {
+              "title": "Prioritize contextual information",
+              "body": "<p>Surface relevant information without replacing the primary navigation experience.</p>",
+              "icon": "none"
+            },
+            {
+              "title": "Consider frequency of interaction",
+              "body": "<p>Frequently used controls benefit from predictable positioning, direct access, and tactile interaction where appropriate.</p>",
+              "icon": "none"
+            }
+          ],
+          "_block": "card_grid"
         }
       ],
       "_block": "section"
