@@ -150,8 +150,21 @@
     {
       "name": "Modernizing the Wrangler without losing its identity",
       "sectionLabel": "Visual design exploration",
-      "body": "<p>Our initial visual direction emphasized simplicity, minimalism, and a clean, modern aesthetic. While this established a consistent visual hierarchy, we felt like the resulting interface wasn't something someone would look at and automatically think, \"That's a Jeep Wrangler.\" </p><p>As our designs evolved, we explored how we could translate the Wrangler's rugged, utilitarian, and adventure-oriented identity into a digital experience without sacrificing clarity or legibility.</p>",
-      "blocks": [],
+      "body": "<p>Our visual identity was the part we struggled the most with. While our information hierarchy was good, our designs were too \"clean.\" They were too modern and minimalistic and weren't something someone would look at and automatically think, \"That's a Jeep Wrangler.\" </p><p>We spent a lot of time experimenting with different ways we could better evoke the Jeep brand. We took a lot of inspiration from the Wrangler itself, particularly its angular geometry, utilitarian nature, and association with the outdoors. We wanted our interface to feel rugged and adventure-ready while retaining the clarity and functionality of our initial designs.</p>",
+      "blocks": [
+        {
+          "name": "Visual inspiration",
+          "body": "<p>We took to Pinterest to create a mood board to help us with our visual identity. </p>",
+          "blocks": [
+            {
+              "image": "assets/images/crewlink/jeep moodboard.jpg",
+              "alt": "Jeep moodboard",
+              "_block": "image"
+            }
+          ],
+          "_block": "subsection"
+        }
+      ],
       "_block": "section"
     }
   ]
