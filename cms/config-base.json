@@ -735,6 +735,10 @@
           "component": "cms_callout"
         },
         {
+          "name": "card_grid",
+          "component": "cms_card_grid"
+        },
+        {
           "name": "button",
           "component": "cms_button"
         },
@@ -775,6 +779,232 @@
         ]
       },
       "description": "Type / for formatting and images. Press Enter for another paragraph."
+    },
+    "cms_card_grid": {
+      "label": "Card grid",
+      "type": "object",
+      "fields": [
+        {
+          "name": "columns",
+          "label": "Columns on desktop",
+          "type": "select",
+          "default": "3",
+          "options": {
+            "values": [
+              {
+                "value": "2",
+                "label": "2 columns"
+              },
+              {
+                "value": "3",
+                "label": "3 columns"
+              },
+              {
+                "value": "4",
+                "label": "4 columns"
+              }
+            ]
+          },
+          "description": "Cards automatically wrap into fewer columns on smaller screens."
+        },
+        {
+          "name": "cards",
+          "label": "Cards",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{title}"
+            }
+          },
+          "fields": [
+            {
+              "name": "title",
+              "label": "Heading (optional)",
+              "type": "string",
+              "description": "Also used as the card’s collapsed summary."
+            },
+            {
+              "name": "body",
+              "label": "Text",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            },
+            {
+              "name": "icon",
+              "label": "Icon (optional)",
+              "type": "select",
+              "default": "none",
+              "options": {
+                "values": [
+                  {
+                    "value": "none",
+                    "label": "None"
+                  },
+                  {
+                    "value": "directions_car",
+                    "label": "Car"
+                  },
+                  {
+                    "value": "route",
+                    "label": "Route"
+                  },
+                  {
+                    "value": "map",
+                    "label": "Map"
+                  },
+                  {
+                    "value": "groups",
+                    "label": "People / team"
+                  },
+                  {
+                    "value": "person",
+                    "label": "Person"
+                  },
+                  {
+                    "value": "shield",
+                    "label": "Safety / shield"
+                  },
+                  {
+                    "value": "visibility",
+                    "label": "Visibility"
+                  },
+                  {
+                    "value": "schedule",
+                    "label": "Time / clock"
+                  },
+                  {
+                    "value": "smartphone",
+                    "label": "Phone"
+                  },
+                  {
+                    "value": "tablet_mac",
+                    "label": "Tablet"
+                  },
+                  {
+                    "value": "monitor",
+                    "label": "Display"
+                  },
+                  {
+                    "value": "wifi",
+                    "label": "Connectivity"
+                  },
+                  {
+                    "value": "sensors",
+                    "label": "Sensors"
+                  },
+                  {
+                    "value": "location_on",
+                    "label": "Location"
+                  },
+                  {
+                    "value": "lightbulb",
+                    "label": "Idea"
+                  },
+                  {
+                    "value": "search",
+                    "label": "Research / search"
+                  },
+                  {
+                    "value": "psychology",
+                    "label": "Insights"
+                  },
+                  {
+                    "value": "check_circle",
+                    "label": "Success / check"
+                  },
+                  {
+                    "value": "flag",
+                    "label": "Goal"
+                  },
+                  {
+                    "value": "edit",
+                    "label": "Design / edit"
+                  },
+                  {
+                    "value": "palette",
+                    "label": "Visual design"
+                  },
+                  {
+                    "value": "handshake",
+                    "label": "Collaboration"
+                  },
+                  {
+                    "value": "accessibility_new",
+                    "label": "Accessibility"
+                  },
+                  {
+                    "value": "bar_chart",
+                    "label": "Metrics"
+                  },
+                  {
+                    "value": "speed",
+                    "label": "Performance"
+                  },
+                  {
+                    "value": "warning",
+                    "label": "Warning"
+                  },
+                  {
+                    "value": "build",
+                    "label": "Tools"
+                  },
+                  {
+                    "value": "school",
+                    "label": "Learning"
+                  },
+                  {
+                    "value": "favorite",
+                    "label": "Heart"
+                  },
+                  {
+                    "value": "public",
+                    "label": "Globe"
+                  },
+                  {
+                    "value": "eco",
+                    "label": "Sustainability"
+                  },
+                  {
+                    "value": "star",
+                    "label": "Star"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "image",
+              "label": "Image (optional)",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "description": "Choose an image to use instead of the icon."
+            },
+            {
+              "name": "alt",
+              "label": "Image alt text",
+              "type": "string",
+              "description": "Describe the image, or leave blank if decorative."
+            },
+            {
+              "name": "linkText",
+              "label": "Link label (optional)",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "Link URL (optional)",
+              "type": "string",
+              "description": "Use a complete https:// URL, a site-relative path starting with /, or an anchor beginning with #."
+            }
+          ]
+        }
+      ]
     }
   }
 }

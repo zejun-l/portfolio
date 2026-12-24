@@ -21,6 +21,26 @@ function link(value) {
 function imageHTML(block) {
     return '<figure class="case-study-media"><img src="../'+imagePath(block.image)+'" alt="'+escapeAttr(block.alt)+'" loading="lazy" decoding="async">'+(block.caption?'<figcaption>'+escapeText(block.caption)+'</figcaption>':'')+'</figure>';
 }
+// A grid is independent of the surrounding section layout. Omit empty cards and
+// use the same image/link validation as the other reusable blocks.
+function cardGridHTML(block) {
+    if (block.cards == null) return '';
+    if (!Array.isArray(block.cards)) throw new Error('Card grid cards must be a list.');
+    const columns = ['2','3','4'].includes(String(block.columns)) ? String(block.columns) : '3';
+    const cards = block.cards.map(card => {
+        const icon = String(card.icon ?? '');
+        const media = card.image
+            ? '<img class="cms-feature-card-image" src="../'+imagePath(card.image)+'" alt="'+escapeAttr(card.alt)+'" loading="lazy" decoding="async">'
+            : icon !== 'none' && /^[a-z][a-z0-9_]*$/.test(icon)
+                ? '<span class="material-symbols-outlined cms-feature-card-icon" aria-hidden="true">'+escapeText(icon)+'</span>' : '';
+        const title = card.title ? '<h3>'+escapeText(card.title)+'</h3>' : '';
+        const body = card.body ? '<div class="cms-feature-card-body">'+rich(card.body)+'</div>' : '';
+        const label = String(card.linkText ?? '').trim() || (card.title ? 'Learn more about '+card.title : 'Learn more');
+        const anchor = card.url?.trim() ? '<a class="cms-feature-card-link" href="'+link(card.url)+'">'+escapeText(label)+' <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>' : '';
+        return media || title || body || anchor ? '<div class="cms-feature-card" role="listitem">'+media+title+body+anchor+'</div>' : '';
+    }).filter(Boolean);
+    return cards.length ? '<div class="cms-card-grid-wrap"><div class="cms-card-grid cms-card-grid--'+columns+'" role="list">'+cards.join('')+'</div></div>' : '';
+}
 export function renderField(value,kind,key) {
     if(kind==='image')return imagePath(value);
     if(kind==='rich')return inner(value);
@@ -54,6 +74,7 @@ export function renderBlocks(blocks,variants={}) {
             case 'paragraph':return rich(b.body);
             case 'quote':return '<blockquote>'+rich(b.body)+'</blockquote>';
             case 'callout':return '<aside class="cms-callout">'+(b.title?'<h3>'+escapeText(b.title)+'</h3>':'')+rich(b.body)+'</aside>';
+            case 'card_grid':return cardGridHTML(b);
             case 'image':return imageHTML(b);
             case 'gallery':return '<div class="cms-gallery">'+(b.images||[]).map(imageHTML).join('')+'</div>';
             case 'button':return '<p><a class="case-study-cta" href="'+link(b.url)+'" target="_blank" rel="noopener">'+escapeText(b.text)+'</a></p>';
