@@ -720,6 +720,10 @@
           "component": "cms_image"
         },
         {
+          "name": "text_image",
+          "component": "cms_text_image"
+        },
+        {
           "name": "gallery",
           "component": "cms_gallery"
         },
@@ -1050,6 +1054,10 @@
           "component": "cms_image"
         },
         {
+          "name": "text_image",
+          "component": "cms_text_image"
+        },
+        {
           "name": "gallery",
           "component": "cms_gallery"
         },
@@ -1167,6 +1175,84 @@
           "name": "caption",
           "label": "Shared caption (optional)",
           "type": "string"
+        }
+      ]
+    },
+    "cms_text_image": {
+      "label": "Text + image",
+      "type": "object",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Heading (optional)",
+          "type": "string"
+        },
+        {
+          "name": "body",
+          "label": "Text",
+          "component": "cms_writer"
+        },
+        {
+          "name": "image",
+          "label": "Image (optional)",
+          "type": "image",
+          "options": {
+            "media": "images"
+          }
+        },
+        {
+          "name": "alt",
+          "label": "Image alt text",
+          "type": "string",
+          "description": "Describe what the image shows for accessibility."
+        },
+        {
+          "name": "caption",
+          "label": "Caption (optional)",
+          "type": "string",
+          "description": "Displayed beneath the image."
+        },
+        {
+          "name": "position",
+          "label": "Image position",
+          "type": "select",
+          "default": "right",
+          "options": {
+            "values": [
+              {
+                "value": "right",
+                "label": "Right of text"
+              },
+              {
+                "value": "left",
+                "label": "Left of text"
+              }
+            ]
+          },
+          "description": "On smaller screens, text appears first, then the image."
+        },
+        {
+          "name": "size",
+          "label": "Image column width",
+          "type": "select",
+          "default": "balanced",
+          "options": {
+            "values": [
+              {
+                "value": "compact",
+                "label": "Compact (35%)"
+              },
+              {
+                "value": "balanced",
+                "label": "Balanced (50%)"
+              },
+              {
+                "value": "wide",
+                "label": "Wide (60%)"
+              }
+            ]
+          },
+          "description": "Choose compact for a phone mockup, balanced for general images, or wide for detailed visuals. Images are never cropped."
         }
       ]
     }
