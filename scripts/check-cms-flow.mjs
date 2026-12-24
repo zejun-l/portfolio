@@ -23,3 +23,6 @@ const css = await readFile(new URL('../css/case-study.css', import.meta.url), 'u
 assert.ok(css.includes(':is(h2,h3,.cms-subsection):not(:first-child):not(:where(:is(.case-study-kicker,.cms-section-label) + :is(h2,h3)))'));
 assert.ok(css.includes(':is(.case-study-section,.cms-subsection) > :is(.case-study-kicker,.cms-section-label) + :is(h2,h3) { margin-block-start: 0; }'));
 console.log('PASS: shared label and heading spacing rules');
+
+assert.match(css, /padding-inline-start: 1\.25em;\s*list-style-position: outside;/);
+console.log("PASS: shared rich-text lists reserve marker space inside the reading column");

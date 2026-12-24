@@ -10,14 +10,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
     <link rel="stylesheet" href="../css/case-study.css?v=20261127-1">
-    <link rel="stylesheet" href="../css/community-radio.css?v=20261128-1">
 </head>
-<body class="case-study-body cr-case-study">
+<body class="case-study-body">
     <header class="top-bar"><a class="top-bar-branding" href="../">Zejun Li</a></header>
     <div class="case-study-shell"><main class="case-study-main">
         <a class="case-study-back" href="../projects/"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>Go Back</a>
         <article>
-            <header class="case-study-hero"><h1>%%CMS_field001%%</h1><p class="case-study-deck">%%CMS_field002%%</p></header>
+            <header class="case-study-hero"><h1>%%CMS_field001%%</h1></header>
             <figure class="case-study-cover case-study-cover-image"><img src="../%%CMS_field090%%" width="1600" height="900" alt="%%CMS_field091%%" loading="eager" decoding="async" fetchpriority="high"></figure>
             <dl class="case-study-meta"><div><dt>%%CMS_field003%%</dt><dd>%%CMS_field004%%</dd></div><div><dt>%%CMS_field005%%</dt><dd>%%CMS_field006%%</dd></div><div><dt>%%CMS_field007%%</dt><dd>%%CMS_field008%%</dd></div></dl>
             <div class="case-study-content">%%CMS_SECTIONS%%
