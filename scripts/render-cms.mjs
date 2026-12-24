@@ -37,9 +37,13 @@ function cardGridHTML(block) {
         const body = card.body ? '<div class="cms-feature-card-body">'+rich(card.body)+'</div>' : '';
         const label = String(card.linkText ?? '').trim() || (card.title ? 'Learn more about '+card.title : 'Learn more');
         const anchor = card.url?.trim() ? '<a class="cms-feature-card-link" href="'+link(card.url)+'">'+escapeText(label)+' <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>' : '';
-        return media || title || body || anchor ? '<div class="cms-feature-card" role="listitem">'+media+title+body+anchor+'</div>' : '';
+        return media || title || body || anchor ? media+title+body+anchor : '';
     }).filter(Boolean);
-    return cards.length ? '<div class="cms-card-grid-wrap"><div class="cms-card-grid cms-card-grid--'+columns+'" role="list">'+cards.join('')+'</div></div>' : '';
+    const numbered = block.numbered === true;
+    const items = cards.map((card, index) => '<div class="cms-feature-card" role="listitem">'+
+        (numbered ? '<span class="cms-feature-card-number">'+(index+1)+'</span>' : '')+card+'</div>');
+    return items.length ? '<div class="cms-card-grid-wrap"><div class="cms-card-grid cms-card-grid--'+columns+
+        (numbered ? ' cms-card-grid--numbered' : '')+'" role="list">'+items.join('')+'</div></div>' : '';
 }
 export function renderField(value,kind,key) {
     if(kind==='image')return imagePath(value);

@@ -40,3 +40,19 @@ const css = await readFile(new URL('../css/case-study.css', import.meta.url), 'u
 assert.match(css, /body\.dark-mode[^\n]*\.cms-feature-card/);
 assert.match(css, /@container \(max-width: 480px\)/);
 console.log('PASS: Card grid schema, editable ordering, safe rendering, images, icons, links, and responsive styles');
+
+assert.equal(fields.find(f => f.name === 'numbered').default, false);
+assert.ok(!html.includes('cms-feature-card-number'), 'Existing grids remain unnumbered');
+const sequential = {...grid, numbered:true, cards:[grid.cards[0], {}, grid.cards[1], grid.cards[2]]};
+const numbered = renderBlocks([sequential]);
+assert.match(numbered, /cms-card-grid--numbered/);
+const numbers = text => [...text.matchAll(/class="cms-feature-card-number">(\d+)<\/span>/g)].map(m=>m[1]);
+assert.deepEqual(numbers(numbered), ['1', '2', '3']);
+assert.match(numbered, /1<\/span>[\s\S]*?Research &amp; safety/);
+const reordered = renderBlocks([{...sequential,cards:[grid.cards[1],grid.cards[0]]}]);
+assert.deepEqual(numbers(reordered), ['1','2']);
+assert.match(reordered, /1<\/span>[\s\S]*?Visual design/);
+assert.equal(renderBlocks([{...sequential,cards:[{}]}]), '');
+assert.ok(!renderBlocks([{...grid, numbered:false}]).includes('cms-feature-card-number'));
+assert.match(css, /\.cms-feature-card-number\s*\{[\s\S]*?font-size: 28px;/);
+console.log('PASS: optional MotiMuse-style card numbering, automatic order and empty card handling');
