@@ -158,7 +158,7 @@
           "image": "assets/images/crewlink/jeep mood board.jpg",
           "alt": "Jeep Wrangler mood board featuring rugged vehicles, angular grille details and off-road landscapes.",
           "position": "right",
-          "size": "balanced",
+          "size": "compact",
           "_block": "text_image"
         }
       ],
