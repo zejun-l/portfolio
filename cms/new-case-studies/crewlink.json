@@ -39,6 +39,7 @@
       "blocks": [
         {
           "columns": "3",
+          "numbered": true,
           "cards": [
             {
               "title": "Different needs and preferences make coordinating stops difficult",
