@@ -28,7 +28,7 @@ for (const file of files.filter(name => name.endsWith('.json'))) {
     const route = 'projects/' + file.slice(0, -5) + '/';
     const card = projects.find(project => project.url === route);
     assert.equal(card?.title, entry.title, 'CMS entry must appear as a project: ' + file);
-    assert.equal(card.description, entry.description, 'Card description must stay editable: ' + file);
+    assert.equal(card.description, entry.description??'', 'Card description must stay editable: ' + file);
     const html = await read(route + 'index.html');
     const hero = html.match(/<header class="case-study-hero">([\s\S]*?)<\/header>/)?.[1];
     assert.ok(hero, 'Case study header missing: ' + file);

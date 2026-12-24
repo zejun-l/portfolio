@@ -20,8 +20,7 @@
           "type": "image",
           "options": {
             "media": "images"
-          },
-          "required": true
+          }
         },
         {
           "name": "field140",
@@ -205,8 +204,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field142",
@@ -226,8 +224,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field144",
@@ -615,8 +612,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field146",
@@ -691,8 +687,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field148",
@@ -885,8 +880,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field150",

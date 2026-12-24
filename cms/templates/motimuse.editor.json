@@ -20,8 +20,7 @@
           "type": "image",
           "options": {
             "media": "images"
-          },
-          "required": true
+          }
         },
         {
           "name": "field061",
@@ -159,8 +158,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field063",
@@ -203,8 +201,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field065",
@@ -286,8 +283,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field067",
@@ -330,8 +326,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field069",
@@ -368,8 +363,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field071",
@@ -384,8 +378,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field073",
@@ -400,8 +393,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field075",
@@ -459,8 +451,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field077",
@@ -475,8 +466,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field079",
@@ -506,8 +496,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field081",
@@ -522,8 +511,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field083",
@@ -553,8 +541,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field085",
@@ -584,8 +571,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field087",
@@ -600,8 +586,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field089",
@@ -653,8 +638,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field091",
@@ -669,8 +653,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field093",
@@ -700,8 +683,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field095",
@@ -716,8 +698,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field097",
@@ -755,8 +736,7 @@
               "options": {
                 "media": "images"
               },
-              "description": "Choose or upload a portfolio image.",
-              "required": true
+              "description": "Choose or upload a portfolio image."
             },
             {
               "name": "field099",

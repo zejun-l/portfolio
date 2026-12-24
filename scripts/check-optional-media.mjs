@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import { readFile,readdir } from 'node:fs/promises';
+import { renderBlocks,renderTemplateFields,renderSections } from './render-cms.mjs';
+const read = name=>readFile(new URL('../'+name,import.meta.url),'utf8');
+const config = JSON.parse(await read('cms/config-base.json'));
+function required(value) {
+    if (!value || typeof value!=='object') return [];
+    return [...(value.required===true?[value.name]:[]),...Object.values(value).flatMap(required)];
+}
+assert.deepEqual(required(config),['title']);
+for (const file of (await readdir(new URL('../cms/templates/',import.meta.url))).filter(f=>f.endsWith('.editor.json'))) {
+    assert.deepEqual(required(JSON.parse(await read('cms/templates/'+file))),[],file);
+}
+assert.equal(renderBlocks([{_block:'image',caption:'Old caption'}]),'');
+assert.equal(renderBlocks([{_block:'gallery',images:[{caption:'Old caption'}]}]),'');
+assert.equal(renderBlocks([{_block:'button',text:'Open link'}]),'');
+assert.match(renderBlocks([{_block:'gallery',images:[{}, {image:'assets/images/example.png',alt:'Example',caption:'Visible caption'}]}]),/<figcaption>Visible caption<\/figcaption>/);
+const original = '<details class="cr-mobile-detail"><summary>More images</summary><figure class="case-study-media"><img src="../%%CMS_field001%%" alt="%%CMS_field002%%"><figcaption>%%CMS_field003%%</figcaption></figure></details>';
+const specs = {field001:'image',field002:'attribute',field003:'text'};
+assert.equal(renderTemplateFields(original,{field003:'Old caption'},specs),'');
+assert.match(renderTemplateFields(original,{field001:'assets/images/a.png',field002:'Description',field003:'Caption'},specs),/alt="Description"><figcaption>Caption/);
+const deferred = '<figure class="case-study-media"><img src="data:image/gif;base64,placeholder" data-src="../%%CMS_field001%%" alt="%%CMS_field002%%"></figure>';
+assert.equal(renderTemplateFields(deferred,{},specs),'');
+assert.equal(renderTemplateFields('<div class="cr-system-pair">'+deferred+'</div>',{},specs),'');
+const community=await read('projects/community-radio/index.html');
+assert(!community.includes('type-scale-headings.webp'));
+assert(!community.includes('See the remaining typography variables'));
+assert(community.includes('See the complete desktop type scale'));
+assert(community.includes('type-variables-source.png'));
+console.log('PASS: optional image, gallery, link, cover and legacy fields; removed Community Radio media');
