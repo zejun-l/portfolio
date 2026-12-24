@@ -17,7 +17,7 @@
     {
       "name": "Creating a connected group travel experience for the Jeep Wrangler ",
       "sectionLabel": "Overview",
-      "body": "<p>In my Automotive UX course, Stellantis approached us with the challenge to design the future of mobility, to reimagine the relationship between people, their vehicles, and the world around them. My team chose to design for the Jeep Wrangler and explore its opportunity areas related to connected group travel and adventure planning. </p><p>Over the course of 3.5 months, we created CrewLink, a future-facing design concept that transforms group travel into a shared navigation experience, allowing multiple vehicles to follow  the same route, stay aware of one another, collectively make decisions, and reconnect when separated.</p>",
+      "body": "<p>In my Automotive UX course, Stellantis approached us with the challenge to design the future of mobility, to reimagine the relationship between people, their vehicles, and the world around them. My team chose to design for the Jeep Wrangler and explore its opportunity areas related to connected group travel and adventure planning.</p><p>Over the course of 3.5 months, we created CrewLink, a future-facing design concept that transforms group travel into a shared navigation experience, allowing multiple vehicles to follow the same route, stay aware of one another, collectively make decisions, and reconnect when separated.</p><p>I took charge as the lead UX designer, driving the project from concept development through final prototyping. Beyond defining the core experience and designing the majority of the interfaces, I established our visual direction, coordinated team responsibilities, incorporated stakeholder feedback, and ensured consistency across our final deliverables.</p>",
       "blocks": [],
       "_block": "section"
     },
@@ -91,7 +91,7 @@
     {
       "name": "Exploring a modular, widget-based experience",
       "sectionLabel": "Initial exploration",
-      "body": "<p>Our initial approach centered around a modular interface that allowed drivers to access different aspects of their group trip through dedicated widgets. Drawing inspiration from the card-based layouts observed during our competitive analysis, we explored ways to make group status, navigation, communication, and trip management accessible within a single interface.</p><p>The intention was to give drivers access to relevant group information while maintaining flexibility in how that information was displayed.</p>",
+      "body": "<p>My initial approach centered around a modular interface that allowed drivers to access different aspects of their group trip through dedicated widgets. Drawing inspiration from the card-based layouts observed during our competitive analysis, I explored ways to make group status, navigation, communication, and trip management accessible within a single interface.</p><p>The intention was to give drivers access to relevant group information while maintaining flexibility in how that information was displayed.</p>",
       "blocks": [
         {
           "images": [
@@ -120,7 +120,7 @@
     {
       "name": "Making the map the heart of CrewLink",
       "sectionLabel": "Design iteration",
-      "body": "<p>We realized that CrewLink was fundamentally a navigation experience, rather than simply a collection of tools for managing a group.</p><p>Instead of giving each feature its own space within a widget-based dashboard, we shifted toward a map-first interface, integrating group information and interactions directly into the context of the journey.</p><p>The map became the primary workspace, with supporting information surfaced through contextual overlays and expandable components.</p>",
+      "body": "<p>We realized that CrewLink was fundamentally a navigation experience, rather than simply a collection of tools for managing a group.</p><p>Instead of giving each feature its own space within a widget-based dashboard, I shifted toward a map-first interface, integrating group information and interactions directly into the context of the journey.</p><p>The map became the primary workspace, with supporting information surfaced through contextual overlays and expandable components.</p>",
       "blocks": [
         {
           "title": "Before and after",
@@ -158,7 +158,7 @@
           "image": "assets/images/crewlink/jeep mood board.jpg",
           "alt": "Jeep Wrangler mood board featuring rugged vehicles, angular grille details and off-road landscapes.",
           "position": "right",
-          "size": "compact",
+          "size": "balanced",
           "_block": "text_image"
         }
       ],
