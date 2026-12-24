@@ -33,6 +33,10 @@ const output = '// Generated from data.json by scripts/build-data.mjs. Do not ed
 // Each changed data payload gets a new URL, including on direct case study routes.
 const version = createHash('sha256').update(output).digest('hex').slice(0, 16);
 const versionDataScript = html => html.replace(/(src="(?:\.\.\/)*js\/data\.js)(?:\?[^"]*)?"/g, `$1?v=${version}"`);
+// Shared case-study CSS is fingerprinted so newly published block styles cannot
+// be hidden behind an older cached stylesheet.
+const cssVersion = createHash('sha256').update(await readFile(new URL('../css/case-study.css', import.meta.url))).digest('hex').slice(0, 16);
+const versionCaseStudy = html => versionDataScript(html).replace(/(href="(?:\.\.\/)*css\/case-study\.css)(?:\?[^"]*)?"/g, `$1?v=${cssVersion}"`);
 const indexFile = new URL('../index.html', import.meta.url);
 const index = versionDataScript((await readFile(indexFile, 'utf8')).replace(/\r\n/g, '\n'));
 const outputs = new Map([[target, output], [indexFile, index]]);
@@ -51,7 +55,7 @@ for (const project of originalProjects) {
     const metadata = JSON.parse(await readFile(layoutFile, 'utf8'));
     const html = page.replace(/%%CMS_SECTIONS%%/g, () => renderSections(sections.sections, metadata, specs))
         .replace(/%%CMS_(field\d+)%%/g, (_, id) => renderField(sections.overview?.[id], specs[id], id));
-    outputs.set(new URL('../' + project.url + 'index.html', import.meta.url), versionDataScript(html.replace(/\r\n/g, '\n')));
+    outputs.set(new URL('../' + project.url + 'index.html', import.meta.url), versionCaseStudy(html.replace(/\r\n/g, '\n')));
 }
 for (const {slug,study,project} of newCases) {
     const template = await readFile(new URL('../cms/templates/new-case-study.html.txt', import.meta.url),'utf8');
@@ -62,7 +66,7 @@ for (const {slug,study,project} of newCases) {
         SECTIONS: renderSections(study.sections)
     };
     const html=template.replace(/%%(TITLE|COVER|ALT|META|SECTIONS)%%/g,(_,key)=>replacements[key]);
-    outputs.set(new URL('../projects/'+slug+'/index.html',import.meta.url),versionDataScript(html.replace(/\r\n/g,'\n')));
+    outputs.set(new URL('../projects/'+slug+'/index.html',import.meta.url),versionCaseStudy(html.replace(/\r\n/g,'\n')));
 }
 for (const [file, content] of outputs) {
     if (process.argv.includes('--check')) {
