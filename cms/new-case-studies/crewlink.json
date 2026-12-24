@@ -11,5 +11,14 @@
   "role": "UX Designer",
   "teamSize": "4",
   "timeline": "August – December 2026",
-  "cover": "assets/images/crewlink/buck.png"
+  "cover": "assets/images/crewlink/buck.png",
+  "sections": [
+    {
+      "name": "Creating a connected group travel experience for the Jeep Wrangler ",
+      "sectionLabel": "Overview",
+      "body": "<p>In my Automotive UX course, Stellantis approached us with the challenge of designing the future of mobility for their brands. My team chose to explore the opportunity areas related to connected group travel and adventure planning. </p>",
+      "blocks": [],
+      "_block": "section"
+    }
+  ]
 }
