@@ -1,4 +1,6 @@
 import { readFile, writeFile, readdir } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { newestProjectsFirst } from './project-order.mjs';
 
 import { escapeText, escapeAttr, renderField, renderSections } from './render-cms.mjs';
 
@@ -25,9 +27,15 @@ for (const file of entries.filter(name => name.endsWith('.json')).sort()) {
     const project={id,title:study.title,url:'projects/'+slug+'/',description:study.description,date:study.date||'',status:study.status||'Completed',tags:study.tags||[],role:study.role||'',teamSize:study.teamSize||'',timeline:study.timeline||'',image:cover,fullDescription:study.description,searchKeywords:[study.title,study.description,...(study.tags||[])].join(' '),suggestionOrder:Math.max(0,...data.projects.map(p=>p.suggestionOrder||0))+1};
     data.projects.push(project);newCases.push({slug,study,project});
 }
+// Prefer newly created entries over existing entries when their dates tie.
+data.projects = newestProjectsFirst([...newCases.map(({project}) => project), ...originalProjects]);
 const output = '// Generated from data.json by scripts/build-data.mjs. Do not edit directly.\nwindow.PORTFOLIO_DATA = ' + JSON.stringify(data) + ';\n';
-const index = (await readFile(new URL('../index.html', import.meta.url), 'utf8')).replace(/\r\n/g, '\n');
-const outputs = new Map([[target, output]]);
+// Each changed data payload gets a new URL, including on direct case study routes.
+const version = createHash('sha256').update(output).digest('hex').slice(0, 16);
+const versionDataScript = html => html.replace(/(src="(?:\.\.\/)*js\/data\.js)(?:\?[^"]*)?"/g, `$1?v=${version}"`);
+const indexFile = new URL('../index.html', import.meta.url);
+const index = versionDataScript((await readFile(indexFile, 'utf8')).replace(/\r\n/g, '\n'));
+const outputs = new Map([[target, output], [indexFile, index]]);
 for (const route of ['projects', 'about', 'resume']) {
     outputs.set(new URL(`../${route}/index.html`, import.meta.url), index.replace('<head>', '<head>\n    <base href="../">'));
 }
@@ -43,18 +51,18 @@ for (const project of originalProjects) {
     const metadata = JSON.parse(await readFile(layoutFile, 'utf8'));
     const html = page.replace(/%%CMS_SECTIONS%%/g, () => renderSections(sections.sections, metadata, specs))
         .replace(/%%CMS_(field\d+)%%/g, (_, id) => renderField(sections.overview?.[id], specs[id], id));
-    outputs.set(new URL('../' + project.url + 'index.html', import.meta.url), html.replace(/\r\n/g, '\n'));
+    outputs.set(new URL('../' + project.url + 'index.html', import.meta.url), versionDataScript(html.replace(/\r\n/g, '\n')));
 }
 for (const {slug,study,project} of newCases) {
     const template = await readFile(new URL('../cms/templates/new-case-study.html.txt', import.meta.url),'utf8');
     const meta = [['Role',study.role],['Team Size',study.teamSize],['Timeline',study.timeline]].filter(([,v])=>v);
     const replacements = {
-        TITLE: escapeText(study.title), DESCRIPTION: escapeAttr(study.description), COVER: renderField(project.image,'image','cover'), ALT: escapeAttr(study.coverAlt||study.title),
+        TITLE: escapeText(study.title), COVER: renderField(project.image,'image','cover'), ALT: escapeAttr(study.coverAlt||study.title),
         META: meta.length?'<dl class="case-study-meta">'+meta.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+escapeText(value)+'</dd></div>').join('')+'</dl>':'',
         SECTIONS: renderSections(study.sections)
     };
-    const html=template.replace(/%%(TITLE|DESCRIPTION|COVER|ALT|META|SECTIONS)%%/g,(_,key)=>replacements[key]);
-    outputs.set(new URL('../projects/'+slug+'/index.html',import.meta.url),html.replace(/\r\n/g,'\n'));
+    const html=template.replace(/%%(TITLE|COVER|ALT|META|SECTIONS)%%/g,(_,key)=>replacements[key]);
+    outputs.set(new URL('../projects/'+slug+'/index.html',import.meta.url),versionDataScript(html.replace(/\r\n/g,'\n')));
 }
 for (const [file, content] of outputs) {
     if (process.argv.includes('--check')) {

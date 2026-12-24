@@ -80,7 +80,8 @@ content:
             type: "string"
             readonly: true
           - name: "description"
-            label: "Description"
+            label: "Project card description"
+            description: "Shown on project cards and in search, not on the case study page."
             type: "string"
           - name: "date"
             label: "Date"
@@ -3282,8 +3283,8 @@ content:
             required: true
           - name: "description"
             type: "text"
-            label: "Short project description"
-            description: "Shown on the homepage and project listing."
+            label: "Project card description"
+            description: "Shown on project cards on Home and Projects, and in search. Not displayed on the case study page."
             required: true
           - name: "date"
             label: "Date"
