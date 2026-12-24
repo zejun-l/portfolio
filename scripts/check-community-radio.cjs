@@ -27,35 +27,28 @@ const server = http.createServer((req,res) => {
    await page.goto('http://127.0.0.1:'+server.address().port+'/projects/community-radio/');
    await page.locator('.case-study-tags').waitFor();
    assert.equal(await page.locator('.cr-facts').count(),0,'Removed metrics strip must stay absent');
-   assert.equal(await page.locator('#system img').count(),13,'Design-system visual evidence is incomplete');
-   assert.equal(await page.locator('.cr-next-steps li').count(),3);
-   assert.ok(await page.locator('img[src$="type-variables-source.png"]').evaluate(image=>Number(image.getAttribute('width'))>2000));
-   await page.locator('details').evaluateAll(elements=>elements.forEach(element=>element.open=true));
+   assert.equal(await page.locator('.cms-extra-section').count(),7);
+   assert.equal(await page.locator('.cms-subsection').count(),4);
+   assert.equal(await page.locator('article img').count(),11);
+   assert.equal(await page.locator('article img:not([alt]), article img[alt=""]').count(),0);
+   assert.equal(await page.locator('a[href*="figma.com/"]').count(),2);
    for(const image of await page.locator('article img').all()) {
     await image.scrollIntoViewIfNeeded();
     await image.evaluate(image=>image.decode());
     assert.ok(await image.evaluate(image=>image.naturalWidth>0));
    }
-   await page.locator('details').evaluateAll(elements=>elements.forEach(element=>element.open=false));
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Horizontal overflow at '+width);
    assert.deepEqual(errors,[]);
    if(output) {
     fs.mkdirSync(output,{recursive:true});
     await page.evaluate(()=>scrollTo(0,0));
     await page.screenshot({path:path.join(output,width+'-'+theme+'-top.png')});
-    for(const section of ['system','shopping','responsive','checkout']) {
-     await page.locator('#'+section).scrollIntoViewIfNeeded();
-     await page.screenshot({path:path.join(output,width+'-'+theme+'-'+section+'.png')});
+    for(const [i,section] of (await page.locator('.cms-extra-section').all()).entries()) {
+     await section.scrollIntoViewIfNeeded();
+     await page.screenshot({path:path.join(output,width+'-'+theme+'-section-'+i+'.png')});
     }
-    for(const name of ['type-variables','buttons-detail','product-cards']) {
-     const file = name === 'type-variables' ? 'type-variables-source.png' : name+'.webp';
-     await page.locator('img[src$="/'+file+'"]').scrollIntoViewIfNeeded();
-     await page.screenshot({path:path.join(output,width+'-'+theme+'-'+name+'.png')});
-    }
-    await page.locator('.cr-next-steps').scrollIntoViewIfNeeded();
-    await page.screenshot({path:path.join(output,width+'-'+theme+'-next-steps.png')});
    }
-   await page.locator('#shopping img').first().click();
+   await page.locator('.cms-subsection img').first().click();
    await page.locator('.image-lightbox').waitFor({state:'visible'});
    await page.keyboard.press('Escape');
    await page.locator('.image-lightbox').waitFor({state:'hidden'});

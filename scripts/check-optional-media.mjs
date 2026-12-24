@@ -25,6 +25,10 @@ assert.equal(renderTemplateFields('<div class="cr-system-pair">'+deferred+'</div
 const community=await read('projects/community-radio/index.html');
 assert(!community.includes('type-scale-headings.webp'));
 assert(!community.includes('See the remaining typography variables'));
-assert(community.includes('See the complete desktop type scale'));
-assert(community.includes('type-variables-source.png'));
+assert(!community.includes('See the complete desktop type scale'));
+assert(!community.includes('type-variables-source.png'));
+const study=JSON.parse(await read('cms/case-studies/community-radio.json'));
+assert(study.sections.every(section=>section._block==='section'));
+assert.equal(study.sections.length,7);
+for (const heading of ['Typography: balancing personality and readability','Color: making the brand part of the interaction','A homepage that invites exploration','Letting listeners preview music before buying']) assert(community.includes(heading));
 console.log('PASS: optional image, gallery, link, cover and legacy fields; removed Community Radio media');
