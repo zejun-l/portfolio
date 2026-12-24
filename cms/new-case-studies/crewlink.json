@@ -31,6 +31,35 @@
         }
       ],
       "_block": "section"
+    },
+    {
+      "name": "Understanding where group travel breaks down",
+      "sectionLabel": "Discovery",
+      "body": "<p>I wanted to get a better idea of how people experience group travel beyond our initial problem framing, so I turned to discussions on Reddit and Jeep Wrangler forums. I was particularly interested in how people coordinate across multiple vehicles, what tools they rely on, and what pain points they experience. </p><p>Three recurring areas of friction stood out: keeping track of other vehicles, maintaining a shared route, and communicating changes to the group.</p>",
+      "blocks": [
+        {
+          "columns": "3",
+          "cards": [
+            {
+              "title": "Different needs and preferences make coordinating stops difficult",
+              "body": "<p>“At a certain point sometimes people need to stop and some people want to keep going so it becomes we’ll just meet at the next place.”</p><p>Road trip traveler (Reddit)</p>",
+              "icon": "none"
+            },
+            {
+              "title": "Reconnecting with the group becomes difficult when vehicles get separated",
+              "body": "<p>“We give out a general description of where we turned off and where we thought we were.”</p><p>Jeep Wrangler owner (Jeep Wrangler Forums)</p><p></p>",
+              "icon": "none"
+            },
+            {
+              "title": "Keeping track of other vehicles becomes difficult when the group separates",
+              "body": "<p>“We did a southwest US trip last year and spent half the time trying to figure out where the other car was after random stops.”</p><p>Road trip traveler (Reddit)</p>",
+              "icon": "none"
+            }
+          ],
+          "_block": "card_grid"
+        }
+      ],
+      "_block": "section"
     }
   ]
 }
