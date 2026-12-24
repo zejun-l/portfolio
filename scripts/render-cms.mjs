@@ -72,7 +72,7 @@ export function renderBlocks(blocks,variants={}) {
             case 'heading':return '<h2>'+escapeText(b.text)+'</h2>';
             case 'subheading':return '<h3>'+escapeText(b.text)+'</h3>';
             case 'paragraph':return rich(b.body);
-            case 'quote':return '<blockquote>'+rich(b.body)+'</blockquote>';
+            case 'quote':return '<blockquote class="cms-quote">'+rich(b.body)+'</blockquote>';
             case 'callout':return '<aside class="cms-callout">'+(b.title?'<h3>'+escapeText(b.title)+'</h3>':'')+rich(b.body)+'</aside>';
             case 'card_grid':return cardGridHTML(b);
             case 'image':return imageHTML(b);
