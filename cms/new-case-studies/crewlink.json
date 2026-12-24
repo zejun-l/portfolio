@@ -24,12 +24,7 @@
       "name": "Groups struggle to coordinate routes, activites, and shared experiences while driving",
       "sectionLabel": "The challenge",
       "body": "<p>Although traveling together is inherently social, the tools people use to navigate are largely designed around individuals. Each driver follows their own navigation, and coordinating changes often requires switching between maps, messages, and phone calls. </p><p>Even seemingly simple things like deciding where to stop, checking whether everyone is on track, or regrouping after a missed turn introduce additional coordination for the group. </p>",
-      "blocks": [
-        {
-          "body": "<p>How might we make group travel feel more connected without adding unnecessary complexity to the driving experience?</p>",
-          "_block": "quote"
-        }
-      ],
+      "blocks": [],
       "_block": "section"
     },
     {
@@ -97,6 +92,18 @@
             }
           ],
           "_block": "subsection"
+        }
+      ],
+      "_block": "section"
+    },
+    {
+      "name": "What if navigation was designed around the group, rather than the individual?",
+      "sectionLabel": "Design opportunity",
+      "body": "<p>Existing navigation experiences primarily focus on helping individual drivers reach their destinations. However, group travel adds another layer of complexity in terms of coordinating with each other and communicating changes. </p><p>Rather than treating each vehicle as an independent participant, we saw an opportunity to design around the entire crew.</p>",
+      "blocks": [
+        {
+          "body": "<p>How might we make group travel feel more connected without adding unnecessary complexity to the driving experience?</p>",
+          "_block": "quote"
         }
       ],
       "_block": "section"
