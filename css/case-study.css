@@ -1527,3 +1527,27 @@ body.dark-mode .case-study-content :is(.cms-quote, .cr-question) {
 @media (max-width: 700px) {
     .case-study-content :is(.cms-quote, .cr-question) { font-size: 20px; padding: 20px; }
 }
+
+/* Optional numbered variant: match the original MotiMuse research insights. */
+.case-study-section .cms-card-grid--numbered .cms-feature-card {
+    padding: 24px;
+    gap: 0;
+    border-color: #dadce0;
+    background: transparent;
+}
+.case-study-section .cms-feature-card-number {
+    display: block;
+    color: var(--drive-blue);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+.case-study-section .cms-card-grid--numbered .cms-feature-card h3 { margin: 10px 0 14px; font-size: 18px; }
+.case-study-section .cms-card-grid--numbered .cms-feature-card-body p { font-size: 15px; line-height: 1.7; color: #5f6368; }
+.case-study-section .cms-card-grid--numbered .cms-feature-card-number + .cms-feature-card-body,
+.case-study-section .cms-card-grid--numbered .cms-feature-card-number + .cms-feature-card-icon,
+.case-study-section .cms-card-grid--numbered .cms-feature-card-number + .cms-feature-card-image { margin-top: 10px; }
+.case-study-section .cms-card-grid--numbered .cms-feature-card-link { padding-top: 14px; }
+body.dark-mode .case-study-section .cms-card-grid--numbered .cms-feature-card { background: #1e1e1e; border-color: #444; }
+body.dark-mode .case-study-section .cms-feature-card-number { color: var(--drive-blue-dark); }
+body.dark-mode .case-study-section .cms-card-grid--numbered .cms-feature-card-body p { color: #b0b0b0; }

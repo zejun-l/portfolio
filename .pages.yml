@@ -3572,6 +3572,11 @@ components:
             - value: "4"
               label: "4 columns"
         description: "Cards automatically wrap into fewer columns on smaller screens."
+      - name: "numbered"
+        label: "Number cards automatically"
+        type: "boolean"
+        default: false
+        description: "Add blue sequential numbers (1, 2, 3...) above each card and use the outlined MotiMuse card style. Numbers follow card order automatically."
       - name: "cards"
         label: "Cards"
         type: "object"
