@@ -17,3 +17,9 @@ assert.match(html, /<figcaption>Caption<\/figcaption><\/figure><p>Takeaways<\/p>
 assert.match(html, /cms-feature-card-number">1<\/span>/);
 assert(!html.includes('<p></p>'));
 console.log('PASS: nested subsection and content block flow');
+
+// The larger subsection gap must explicitly skip headings paired with a label.
+const css = await readFile(new URL('../css/case-study.css', import.meta.url), 'utf8');
+assert.ok(css.includes(':is(h2,h3,.cms-subsection):not(:first-child):not(:where(:is(.case-study-kicker,.cms-section-label) + :is(h2,h3)))'));
+assert.ok(css.includes(':is(.case-study-section,.cms-subsection) > :is(.case-study-kicker,.cms-section-label) + :is(h2,h3) { margin-block-start: 0; }'));
+console.log('PASS: shared label and heading spacing rules');

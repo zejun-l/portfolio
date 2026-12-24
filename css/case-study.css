@@ -1568,10 +1568,12 @@ body.dark-mode .case-study-media figcaption { color: #bdc1c6; }
 .case-study-content :is(.cms-extra-section,.cms-subsection) > :is(.case-study-media,.cms-gallery,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-divider,p:has(> img:only-child)) + * {
     margin-block-start: var(--case-study-text-media-gap);
 }
-.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(h2,h3,.cms-subsection):not(:first-child) {
+/* A section label and its heading form one unit. Exclude paired headings
+   from the larger subsection gap instead of competing with its specificity. */
+.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(h2,h3,.cms-subsection):not(:first-child):not(:where(:is(.case-study-kicker,.cms-section-label) + :is(h2,h3))) {
     margin-block-start: var(--case-study-subsection-gap);
 }
-.case-study-content :is(.cms-extra-section,.cms-subsection) > .case-study-kicker + :is(h2,h3) { margin-block-start: 0; }
+.case-study-content :is(.case-study-section,.cms-subsection) > :is(.case-study-kicker,.cms-section-label) + :is(h2,h3) { margin-block-start: 0; }
 .case-study-content :is(.cms-extra-section,.cms-subsection) > :is(h2,h3) + :is(p,ul,ol) { margin-block-start: 14px; }
 .case-study-content .cms-subsection > h3 { font-size: 24px; line-height: 1.35; }
 .case-study-content :is(.cms-extra-section,.cms-subsection) > p:has(> img:only-child) > img { margin-block: 0; }
