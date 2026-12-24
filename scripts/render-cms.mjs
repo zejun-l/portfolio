@@ -10,7 +10,8 @@ const rich = value => String(value ?? '').replace(/<img\b[^>]*>/gi, tag => {
 // Ignore empty editor paragraphs, which otherwise create phantom spacing.
 const flowRich = value => rich(value).replace(/<p>\s*(?:(?:<br\s*\/?>|&nbsp;)\s*)*<\/p>/gi, '');
 function imagePath(value) {
-    const path=String(value??'').replace(/^\/+/, '');
+    const path=String(value??'').trim().replace(/^\/+/, '');
+    if(!path)return '';
     if(!path.startsWith('assets/images/') || /(?:^|\/)\.\.(?:\/|$)/.test(path)) throw new Error('Choose a valid portfolio image: '+path);
     return escapeAttr(path);
 }
@@ -21,6 +22,7 @@ function link(value) {
     return escapeAttr(raw);
 }
 function imageHTML(block) {
+    if (!block?.image?.trim()) return '';
     return '<figure class="case-study-media"><img src="../'+imagePath(block.image)+'" alt="'+escapeAttr(block.alt)+'" loading="lazy" decoding="async">'+(block.caption?'<figcaption>'+escapeText(block.caption)+'</figcaption>':'')+'</figure>';
 }
 // Paired content, rather than a gallery or thumbnail-sized feature card.
@@ -117,13 +119,28 @@ export function renderBlocks(blocks,variants={}) {
             case 'card_grid':return cardGridHTML(b);
             case 'image':return imageHTML(b);
             case 'comparison':return comparisonHTML(b);
-            case 'gallery':return '<div class="cms-gallery">'+(b.images||[]).map(imageHTML).join('')+'</div>';
-            case 'button':return '<p><a class="case-study-cta" href="'+link(b.url)+'" target="_blank" rel="noopener">'+escapeText(b.text)+'</a></p>';
+            case 'gallery': {
+                const images=(b.images||[]).map(imageHTML).join('');
+                return images?'<div class="cms-gallery">'+images+'</div>':'';
+            }
+            case 'button':return !b.url?.trim() || !b.text?.trim() ? '' : '<p><a class="case-study-cta" href="'+link(b.url)+'" target="_blank" rel="noopener">'+escapeText(b.text)+'</a></p>';
             case 'caption':return '<p class="cms-caption">'+escapeText(b.text)+'</p>';
             case 'divider':return '<hr class="cms-divider">';
             default:throw new Error('Unknown content block: '+b._block);
         }
     }).join('');
+}
+// Legacy layouts have authored figure slots with field tokens. Remove the
+// entire figure (including its caption) if its image was cleared in the CMS.
+export function renderTemplateFields(html, fields, specs) {
+    let result = html.replace(/<figure\b[^>]*>[\s\S]*?<\/figure>/gi, figure => {
+        const image = figure.match(/<img\b[^>]*\b(?:data-)?src="(?:\.\.\/)?%%CMS_(field\d+)%%"/i);
+        return image && specs[image[1]] === 'image' && !String(fields?.[image[1]] ?? '').trim() ? '' : figure;
+    });
+    result = result.replace(/<details\b[^>]*>\s*<summary>[\s\S]*?<\/summary>\s*<\/details>/gi, '');
+    // Empty image-only grids must not leave a full section's worth of whitespace.
+    result = result.replace(/<div class="(?:case-study-desktop-grid|case-study-screen-grid|case-study-final-views|case-study-mockup-grid|stardew-timing-row|stardew-context-images|stardew-research-docs|cr-system-pair|cr-responsive-pair|motimuse-phone-pair|motimuse-wireframes|motimuse-phone-single|snap-screen-pair)"[^>]*>\s*<\/div>/gi, '');
+    return result.replace(/%%CMS_(field\d+)%%/g, (_, key) => renderField(fields?.[key], specs[key], key));
 }
 export function renderSections(sections,metadata={layouts:{},variants:{}},specs={}) {
     if(sections==null)return '';
@@ -136,12 +153,12 @@ export function renderSections(sections,metadata={layouts:{},variants:{}},specs=
         const layout=metadata.layouts[section._block];
         if(!layout)throw new Error('Unknown case study section: '+section._block);
         const direct=metadata.direct?.[section._block]||{};
-        return layout.html.replace(/%%CMS_DIRECT_([a-zA-Z0-9]+)%%/g,(_,key)=>{
+        const layoutHtml=layout.html.replace(/%%CMS_DIRECT_([a-zA-Z0-9]+)%%/g,(_,key)=>{
             const field=direct[key];
             if(!field)throw new Error('Missing direct field mapping: '+key);
             if(field.kind==='rich')return rich(section[key]);
             return section[key]?field.prefix+field.html.replace('%%VALUE%%',()=>escapeText(section[key])):'';
-        }).replace(/%%CMS_LIST_(content\d+)%%/g,(_,key)=>renderBlocks(section[key],metadata.variants))
-            .replace(/%%CMS_(field\d+)%%/g,(_,key)=>renderField(section[key],specs[key],key));
+        }).replace(/%%CMS_LIST_(content\d+)%%/g,(_,key)=>renderBlocks(section[key],metadata.variants));
+        return renderTemplateFields(layoutHtml,section,specs);
     }).join('');
 }

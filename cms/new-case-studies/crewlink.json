@@ -62,7 +62,8 @@
             {
               "image": "assets/images/crewlink/competitive analysis.png",
               "caption": "Snippet of the competitive analysis we did",
-              "_block": "image"
+              "_block": "image",
+              "alt": "Competitive analysis table comparing the 2026 Jeep Wrangler, 2021 Ford Bronco, 2020 Land Rover Defender and 2026 Li Auto L9 infotainment interfaces, including their home screens and navigation layouts."
             },
             {
               "body": "<p>Our key takeaways were to 1) keep navigation open and accessible, 2) prioritize contextual information, and 3) consider frequency of interaction.</p><p></p>",
@@ -95,11 +96,13 @@
           "images": [
             {
               "image": "assets/images/CrewLink - Suggest a Stop 1.png",
-              "alt": "Initial design of the suggest a stop feature"
+              "alt": "Initial design of the suggest a stop feature",
+              "caption": "Initial design of the suggest a stop feature"
             },
             {
               "image": "assets/images/CrewLink - View Suggested Stop.png",
-              "alt": "Initial design of the stop suggested feature"
+              "alt": "Initial design of the stop suggested feature",
+              "caption": "Initial design of the stop suggested feature"
             }
           ],
           "_block": "gallery"
@@ -120,5 +123,6 @@
       "blocks": [],
       "_block": "section"
     }
-  ]
+  ],
+  "coverAlt": "CrewLink dashboard concept with a Jeep Wrangler instrument cluster and center display."
 }

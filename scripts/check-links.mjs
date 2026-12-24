@@ -25,7 +25,7 @@ for (const file of (await walk(root)).filter(file => file.endsWith('.html'))) {
     }
 }
 const data = JSON.parse(await readFile(new URL('../data.json', import.meta.url), 'utf8'));
-for (const relative of [data.profile.resumeUrl, data.profile.profilePhotoUrl, ...data.projects.flatMap(project => [project.image, project.url + 'index.html'])]) {
+for (const relative of [data.profile.resumeUrl, data.profile.profilePhotoUrl, ...data.projects.flatMap(project => [project.image, project.url + 'index.html']).filter(Boolean)]) {
     if (!(await stat(path.join(root, relative)).catch(() => null))?.isFile()) throw new Error(`data.json: missing ${relative}`);
     checked++;
 }
@@ -40,3 +40,5 @@ await import("./check-quotes.mjs");
 await import("./check-cms-flow.mjs");
 
 await import("./check-comparison.mjs");
+
+await import("./check-optional-media.mjs");

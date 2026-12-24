@@ -20,7 +20,7 @@
         <a class="case-study-back" href="../projects/"><span class="material-symbols-outlined">arrow_back</span>Go Back</a>
         <article>
   <header class="case-study-hero"><h1>%%TITLE%%</h1></header>
-  <figure class="case-study-cover case-study-cover-image"><img src="../%%COVER%%" alt="%%ALT%%" loading="eager" decoding="async" fetchpriority="high"></figure>
+  %%COVER_FIGURE%%
   %%META%%
   <div class="case-study-content">%%SECTIONS%%</div>
 </article><footer class="case-study-footer">© 2026 Zejun Li</footer>

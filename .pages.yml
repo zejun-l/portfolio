@@ -218,7 +218,6 @@ content:
                 type: "image"
                 options:
                   media: "images"
-                required: true
               - name: "field091"
                 label: "Image description — Community Radio identity and final desktop and mobile storefront mocku"
                 type: "string"
@@ -302,7 +301,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field093"
                     label: "Image description — Original inspiration analysis comparing Rough Trade’s editorial storef"
                     type: "string"
@@ -348,7 +346,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field095"
                     label: "Image description — Authored type specimens for Righteous display lettering and Fira Sans "
                     type: "string"
@@ -356,27 +353,12 @@ content:
                   - name: "field029"
                     label: "Caption — The two typefaces and their intended roles, documented in Figma."
                     type: "string"
-                  - name: "field096"
-                    label: "Image — Desktop heading scale showing six levels with font-size, line-height, "
-                    type: "image"
-                    options:
-                      media: "images"
-                    description: "Choose or upload a portfolio image."
-                    required: true
-                  - name: "field097"
-                    label: "Image description — Desktop heading scale showing six levels with font-size, line-height, "
-                    type: "string"
-                    description: "Describe what the image shows for accessibility."
-                  - name: "field030"
-                    label: "Caption — The heading scale makes hierarchy explicit instead of setting each tit"
-                    type: "string"
                   - name: "field098"
                     label: "Image — Full desktop typography documentation covering headings, paragraphs, l"
                     type: "image"
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field099"
                     label: "Image description — Full desktop typography documentation covering headings, paragraphs, l"
                     type: "string"
@@ -396,7 +378,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field101"
                     label: "Image description — Actual Figma variables-panel screenshot with the Typography collection"
                     type: "string"
@@ -404,17 +385,6 @@ content:
                   - name: "field034"
                     label: "Caption — The variables panel saved in my design file. Each breakpoint is a mode"
                     type: "string"
-                  - name: "field102"
-                    label: "Image — Second original variables-panel screenshot showing additional typograp"
-                    type: "image"
-                    options:
-                      media: "images"
-                    description: "Choose or upload a portfolio image."
-                    required: true
-                  - name: "field103"
-                    label: "Image description — Second original variables-panel screenshot showing additional typograp"
-                    type: "string"
-                    description: "Describe what the image shows for accessibility."
                   - name: "content04Heading"
                     type: "string"
                     label: "Subheading"
@@ -430,7 +400,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field105"
                     label: "Image description — Primary semantic palette documenting orange surface, border, and text/"
                     type: "string"
@@ -444,7 +413,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field107"
                     label: "Image description — Secondary semantic palette documenting green surface, border, and text"
                     type: "string"
@@ -458,7 +426,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field109"
                     label: "Image description — Neutral palette with surface, border, and text/icon shades ranging fro"
                     type: "string"
@@ -481,7 +448,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field111"
                     label: "Image description — Close-up of primary button components showing three sizes, five intera"
                     type: "string"
@@ -495,7 +461,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field113"
                     label: "Image description — Complete original button sheet with primary, secondary, and tertiary f"
                     type: "string"
@@ -518,7 +483,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field115"
                     label: "Image description — Product-card component set showing five desktop states and three horiz"
                     type: "string"
@@ -532,7 +496,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field117"
                     label: "Image description — Cart-item component set showing desktop and mobile layouts in default "
                     type: "string"
@@ -555,7 +518,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field119"
                     label: "Image description — Input component library arranged by three sizes and four states, with "
                     type: "string"
@@ -580,7 +542,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field121"
                     label: "Image description — Homepage hero featuring a weekly highlight followed by the Local Legen"
                     type: "string"
@@ -611,7 +572,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field123"
                     label: "Image description — Desktop catalogue with format navigation, genre filters, sorting, prod"
                     type: "string"
@@ -631,7 +591,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field125"
                     label: "Image description — Buffalo Plains product page with vinyl, CD, and cassette options, quan"
                     type: "string"
@@ -656,7 +615,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field127"
                     label: "Image description — 1512px desktop homepage with a side-by-side headline and weekly-highli"
                     type: "string"
@@ -670,7 +628,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field129"
                     label: "Image description — 393px mobile homepage with compact navigation and the headline stacked"
                     type: "string"
@@ -701,7 +658,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field131"
                     label: "Image description — Shopping cart showing two releases, quantity and removal controls, est"
                     type: "string"
@@ -721,7 +677,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field133"
                     label: "Image description — Desktop checkout with contact, delivery, payment, billing address, and"
                     type: "string"
@@ -735,7 +690,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field135"
                     label: "Image description — Full mobile checkout showing the long form followed by the order summa"
                     type: "string"
@@ -760,7 +714,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field137"
                     label: "Image description — Community Radio’s 404 screen uses an orange record as the zero and off"
                     type: "string"
@@ -836,7 +789,6 @@ content:
                 type: "image"
                 options:
                   media: "images"
-                required: true
               - name: "field140"
                 label: "Image description — Snap Finance logo"
                 type: "string"
@@ -950,7 +902,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field142"
                     label: "Image description — Snap Finance Spending Power estimate with lease-to-own and installment"
                     type: "string"
@@ -964,7 +915,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field144"
                     label: "Image description — Spending Power education screen explaining the estimate and financing "
                     type: "string"
@@ -1204,7 +1154,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field146"
                     label: "Image description — Red overdue-payment header alert at the top of the Snap Finance app"
                     type: "string"
@@ -1251,7 +1200,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field148"
                     label: "Image description — Scheduled-payment banner below Spending Power in the Snap Finance app"
                     type: "string"
@@ -1369,7 +1317,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field150"
                     label: "Image description — rastrack dashboard showing Recommendation Adoption Score, study metric"
                     type: "string"
@@ -1417,7 +1364,6 @@ content:
                 type: "image"
                 options:
                   media: "images"
-                required: true
               - name: "field035"
                 label: "Image description — U-M GPT redesign cover slide"
                 type: "string"
@@ -1493,7 +1439,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field037"
                     label: "Image description — Original U-M GPT interface"
                     type: "string"
@@ -1521,7 +1466,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field039"
                     label: "Image description — Eight sketches of possible U-M GPT features"
                     type: "string"
@@ -1538,7 +1482,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field041"
                     label: "Image description — Split-screen feature task flow"
                     type: "string"
@@ -1569,7 +1512,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field043"
                     label: "Image description — Low-fidelity wireframes for three feature ideas"
                     type: "string"
@@ -1587,7 +1529,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field045"
                     label: "Image description — Desktop bookmark dropdown wireframe"
                     type: "string"
@@ -1598,7 +1539,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field047"
                     label: "Image description — Desktop save to folder wireframe"
                     type: "string"
@@ -1609,7 +1549,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field049"
                     label: "Image description — Desktop successful bookmark confirmation wireframe"
                     type: "string"
@@ -1620,7 +1559,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field051"
                     label: "Image description — Desktop view bookmarks wireframe"
                     type: "string"
@@ -1631,7 +1569,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field053"
                     label: "Image description — Desktop folder contents wireframe"
                     type: "string"
@@ -1649,7 +1586,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field055"
                     label: "Image description — Mobile bookmark dropdown wireframe"
                     type: "string"
@@ -1660,7 +1596,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field057"
                     label: "Image description — Mobile save to folder wireframe"
                     type: "string"
@@ -1671,7 +1606,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field059"
                     label: "Image description — Mobile sidebar navigation wireframe"
                     type: "string"
@@ -1682,7 +1616,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field061"
                     label: "Image description — Mobile view bookmarks wireframe"
                     type: "string"
@@ -1693,7 +1626,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field063"
                     label: "Image description — Mobile folder contents wireframe"
                     type: "string"
@@ -1741,7 +1673,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field065"
                     label: "Image description — High-fidelity U-M GPT desktop screens"
                     type: "string"
@@ -1752,7 +1683,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field067"
                     label: "Image description — High-fidelity U-M GPT mobile screens"
                     type: "string"
@@ -1777,7 +1707,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field069"
                     label: "Image description — U-M GPT desktop prototype mockup"
                     type: "string"
@@ -1788,7 +1717,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field071"
                     label: "Image description — U-M GPT mobile prototype mockup"
                     type: "string"
@@ -1824,7 +1752,6 @@ content:
                 type: "image"
                 options:
                   media: "images"
-                required: true
               - name: "field061"
                 label: "Image description — MotiMuse cover slide"
                 type: "string"
@@ -1910,7 +1837,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field063"
                     label: "Image description — MotiMuse login screen"
                     type: "string"
@@ -1938,7 +1864,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field065"
                     label: "Image description — MotiMuse thematic analysis affinity map"
                     type: "string"
@@ -1989,7 +1914,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field067"
                     label: "Image description — MotiMuse competitive analysis"
                     type: "string"
@@ -2017,7 +1941,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field069"
                     label: "Image description — MotiMuse user flow"
                     type: "string"
@@ -2041,7 +1964,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field071"
                     label: "Image description — MotiMuse low-fidelity wireframes, part one"
                     type: "string"
@@ -2052,7 +1974,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field073"
                     label: "Image description — MotiMuse low-fidelity wireframes, part two"
                     type: "string"
@@ -2063,7 +1984,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field075"
                     label: "Image description — MotiMuse low-fidelity wireframes, part three"
                     type: "string"
@@ -2100,7 +2020,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field077"
                     label: "Image description — MotiMuse practice dashboard"
                     type: "string"
@@ -2111,7 +2030,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field079"
                     label: "Image description — MotiMuse practice streak screen"
                     type: "string"
@@ -2131,7 +2049,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field081"
                     label: "Image description — Select an avatar egg"
                     type: "string"
@@ -2142,7 +2059,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field083"
                     label: "Image description — Hatch and name an avatar egg"
                     type: "string"
@@ -2162,7 +2078,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field085"
                     label: "Image description — MotiMuse avatar shop"
                     type: "string"
@@ -2182,7 +2097,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field087"
                     label: "Image description — MotiMuse practice warning"
                     type: "string"
@@ -2193,7 +2107,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field089"
                     label: "Image description — MotiMuse AI listening screen"
                     type: "string"
@@ -2226,7 +2139,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field091"
                     label: "Image description — Student time-limit experience"
                     type: "string"
@@ -2237,7 +2149,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field093"
                     label: "Image description — Parent time-limit controls"
                     type: "string"
@@ -2257,7 +2168,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field095"
                     label: "Image description — Parent progress dashboard"
                     type: "string"
@@ -2268,7 +2178,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field097"
                     label: "Image description — Teacher progress dashboard"
                     type: "string"
@@ -2293,7 +2202,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field099"
                     label: "Image description — MotiMuse prototype login screen"
                     type: "string"
@@ -2363,7 +2271,6 @@ content:
                 type: "image"
                 options:
                   media: "images"
-                required: true
               - name: "field055"
                 label: "Image description — Stardew Valley game remake cover"
                 type: "string"
@@ -2432,7 +2339,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field057"
                     label: "Image description — Stardew Valley forum research"
                     type: "string"
@@ -2443,7 +2349,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field059"
                     label: "Image description — Stardew Valley Reddit research"
                     type: "string"
@@ -2467,7 +2372,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field061"
                     label: "Image description — Stardew Valley research plan"
                     type: "string"
@@ -2478,7 +2382,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field063"
                     label: "Image description — Stardew Valley research methodology"
                     type: "string"
@@ -2495,7 +2398,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field065"
                     label: "Image description — Stardew Valley participant survey results"
                     type: "string"
@@ -2523,7 +2425,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field067"
                     label: "Image description — Highlighted Stardew Valley interview transcript"
                     type: "string"
@@ -2540,7 +2441,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field069"
                     label: "Image description — Stardew Valley thematic analysis affinity diagram"
                     type: "string"
@@ -2567,7 +2467,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field071"
                     label: "Image description — Finding about sharing items efficiently"
                     type: "string"
@@ -2581,7 +2480,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field073"
                     label: "Image description — Finding about co-op game timing"
                     type: "string"
@@ -2621,7 +2519,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field075"
                     label: "Image description — Nearby player item-sharing feature"
                     type: "string"
@@ -2650,7 +2547,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field077"
                     label: "Image description — Homing pigeon remote item-transfer feature"
                     type: "string"
@@ -2686,7 +2582,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field079"
                     label: "Image description — Adjustable day-length setting"
                     type: "string"
@@ -2715,7 +2610,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field081"
                     label: "Image description — Universal pause voting feature"
                     type: "string"
@@ -2797,7 +2691,6 @@ content:
                 type: "image"
                 options:
                   media: "images"
-                required: true
               - name: "field067"
                 label: "Image description — Counter-Strike 2 gameplay"
                 type: "string"
@@ -2877,7 +2770,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field069"
                     label: "Image description — Counter-Strike 2 core gameplay loop"
                     type: "string"
@@ -2931,7 +2823,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field071"
                     label: "Image description — Counter-Strike 2 in-game store"
                     type: "string"
@@ -2985,7 +2876,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field073"
                     label: "Image description — Counter-Strike 2 heads-up display showing player status"
                     type: "string"
@@ -3026,7 +2916,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field075"
                     label: "Image description — Counter-Strike 2 weapon inventory"
                     type: "string"
@@ -3067,7 +2956,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field077"
                     label: "Image description — Counter-Strike 2 buy menu with visible controls"
                     type: "string"
@@ -3131,7 +3019,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field079"
                     label: "Image description — Comparison of controls in similar first-person shooters"
                     type: "string"
@@ -3169,7 +3056,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field081"
                     label: "Image description — Counter-Strike 2 game mode options"
                     type: "string"
@@ -3197,7 +3083,6 @@ content:
                     options:
                       media: "images"
                     description: "Choose or upload a portfolio image."
-                    required: true
                   - name: "field083"
                     label: "Image description — Counter-Strike 2 customizable practice mode"
                     type: "string"
@@ -3285,7 +3170,6 @@ content:
             type: "text"
             label: "Project card description"
             description: "Shown on project cards on Home and Projects, and in search. Not displayed on the case study page."
-            required: true
           - name: "date"
             label: "Date"
             type: "string"
@@ -3314,7 +3198,6 @@ content:
           - name: "cover"
             type: "image"
             label: "Cover image"
-            required: true
             options:
               media: "images"
           - name: "coverAlt"
@@ -3396,7 +3279,6 @@ components:
       - name: "image"
         label: "Image"
         type: "image"
-        required: true
         options:
           media: "images"
       - name: "alt"
@@ -3406,6 +3288,7 @@ components:
       - name: "caption"
         label: "Caption"
         type: "string"
+        description: "Visible text displayed underneath the image. Alt text is separate."
   cms_gallery:
     label: "Image gallery"
     type: "object"
@@ -3421,7 +3304,6 @@ components:
           - name: "image"
             label: "Image"
             type: "image"
-            required: true
             options:
               media: "images"
           - name: "alt"
@@ -3431,6 +3313,7 @@ components:
           - name: "caption"
             label: "Caption"
             type: "string"
+            description: "Visible text displayed underneath the image. Alt text is separate."
   cms_quote:
     label: "Quote"
     type: "object"
@@ -3470,7 +3353,6 @@ components:
         label: "Link URL"
         type: "string"
         description: "Use the complete URL beginning with https://."
-        required: true
   cms_caption:
     label: "Caption"
     type: "object"
