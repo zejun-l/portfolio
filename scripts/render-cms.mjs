@@ -25,17 +25,18 @@ function imageHTML(block) {
     if (!block?.image?.trim()) return '';
     return '<figure class="case-study-media"><img src="../'+imagePath(block.image)+'" alt="'+escapeAttr(block.alt)+'" loading="lazy" decoding="async">'+(block.caption?'<figcaption>'+escapeText(block.caption)+'</figcaption>':'')+'</figure>';
 }
-// Paired content, rather than a gallery or thumbnail-sized feature card.
+// Gallery-sized paired images with optional labels and captions.
 function comparisonHTML(block) {
     const panels = [block.left, block.right].map(panel => ({
         label: String(panel?.label ?? '').trim(),
-        image: panel?.image,
+        image: String(panel?.image ?? '').trim(),
         alt: panel?.alt,
+        caption: String(panel?.caption ?? '').trim(),
         title: String(panel?.title ?? '').trim(),
         body: flowRich(panel?.body).trim()
     }));
     const populated = panel => panel.label || panel.image || panel.title || panel.body;
-    // An unfinished empty panel should not create a blank bordered figure.
+    // An unfinished empty panel should not create a blank grid column.
     const visible = panels.filter(populated);
     if (!visible.length) return '';
     // Shared rows align both panels' labels, images and text even when one
@@ -51,9 +52,9 @@ function comparisonHTML(block) {
     };
     return '<div class="cms-comparison">'+
         (block.title ? '<h3 class="cms-comparison-title">'+escapeText(block.title)+'</h3>' : '')+
-        '<div class="cms-comparison-frame"><div class="cms-comparison-grid'+(visible.length === 1 ? ' cms-comparison-grid--single' : '')+'" style="--cms-comparison-rows:'+rows.length+'">'+
+        '<div class="cms-comparison-grid'+(visible.length === 1 ? ' cms-comparison-grid--single' : '')+'" style="--cms-comparison-rows:'+rows.length+'">'+
         visible.map(panel => '<div class="cms-comparison-panel">'+rows.map(key => renderRow(panel,key)).join('')+'</div>').join('')+
-        '</div>'+(block.caption ? '<p class="cms-comparison-caption">'+escapeText(block.caption)+'</p>' : '')+'</div></div>';
+        '</div>'+(block.caption ? '<p class="cms-comparison-caption">'+escapeText(block.caption)+'</p>' : '')+'</div>';
 }
 // A grid is independent of the surrounding section layout. Omit empty cards and
 // use the same image/link validation as the other reusable blocks.

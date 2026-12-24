@@ -3624,7 +3624,7 @@ components:
         label: "Additional blocks"
         component: "cms_subsection_content"
   cms_comparison_panel:
-    label: "Comparison panel"
+    label: "Comparison image"
     type: "object"
     fields:
       - name: "label"
@@ -3640,16 +3640,10 @@ components:
         label: "Image alt text"
         type: "string"
         description: "Describe the image for accessibility."
-      - name: "title"
-        label: "Heading (optional)"
+      - name: "caption"
+        label: "Image caption (optional)"
         type: "string"
-      - name: "body"
-        label: "Text (optional)"
-        type: "rich-text"
-        options:
-          format: "html"
-          media: false
-          switcher: false
+        description: "Displayed below the image, just like a gallery caption."
   cms_comparison:
     label: "Side-by-side comparison"
     type: "object"
@@ -3658,11 +3652,11 @@ components:
         label: "Comparison heading (optional)"
         type: "string"
       - name: "left"
-        label: "Left panel"
+        label: "Left image"
         component: "cms_comparison_panel"
         collapsible: true
       - name: "right"
-        label: "Right panel"
+        label: "Right image"
         component: "cms_comparison_panel"
         collapsible: true
       - name: "caption"

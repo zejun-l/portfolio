@@ -1586,16 +1586,10 @@ body.dark-mode .case-study-media figcaption { color: #bdc1c6; }
 /* Side-by-side comparisons use full-width media and the shared reading rhythm. */
 .cms-comparison { min-width: 0; }
 .case-study-content .cms-comparison-title { font-size: 22px; line-height: 1.35; margin: 0 0 16px; }
-.cms-comparison-frame {
-    border: 1px solid #dadce0;
-    border-radius: 16px;
-    padding: clamp(16px, 2.5vw, 24px);
-    min-width: 0;
-}
 .cms-comparison-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 20px;
+    column-gap: var(--case-study-grid-gap, 16px);
     row-gap: 12px;
     align-items: start;
 }
@@ -1631,23 +1625,19 @@ body.dark-mode .case-study-media figcaption { color: #bdc1c6; }
 .case-study-content .cms-comparison .case-study-media img {
     width: 100%;
     height: auto;
-    border-radius: 10px;
 }
 .case-study-content .cms-comparison-panel-title { font-size: 18px; font-weight: 600; line-height: 1.4; margin: 0; }
 .case-study-content .cms-comparison-text p { margin: 0; }
 .case-study-content .cms-comparison-text p + p { margin-top: 12px; }
 .case-study-content .cms-comparison-text > :first-child { margin-top: 0; }
 .case-study-content .cms-comparison-text > :last-child { margin-bottom: 0; }
-.case-study-content .cms-comparison-caption { font-size: 14px; line-height: 1.6; color: #5f6368; margin: 16px 0 0; }
-body.dark-mode .cms-comparison-frame { border-color: #444; }
+.case-study-content .cms-comparison-caption { font-size: 14px; line-height: 1.6; color: #5f6368; margin: 12px 0 0; text-align: center; }
 body.dark-mode .case-study-content .cms-comparison-label,
 body.dark-mode .case-study-content .cms-comparison-caption { color: #bdc1c6; }
 body.dark-mode .case-study-content .cms-comparison-panel-title,
 body.dark-mode .case-study-content .cms-comparison-title { color: #f1f3f4; }
-@media (max-width: 700px) {
-    .cms-comparison-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+@media (max-width: 600px) {
+    .cms-comparison-grid { grid-template-columns: minmax(0, 1fr); gap: var(--case-study-grid-gap, 16px); }
     .cms-comparison-panel { grid-row: auto; grid-template-rows: none; }
-    .cms-comparison-panel + .cms-comparison-panel { border-top: 1px solid #dadce0; padding-top: 20px; }
-    body.dark-mode .cms-comparison-panel + .cms-comparison-panel { border-color: #444; }
     .cms-comparison-empty { display: none; }
 }
