@@ -3524,6 +3524,8 @@ components:
         component: "cms_image"
       - name: "gallery"
         component: "cms_gallery"
+      - name: "comparison"
+        component: "cms_comparison"
       - name: "quote"
         component: "cms_quote"
       - name: "callout"
@@ -3708,6 +3710,8 @@ components:
         component: "cms_image"
       - name: "gallery"
         component: "cms_gallery"
+      - name: "comparison"
+        component: "cms_comparison"
       - name: "quote"
         component: "cms_quote"
       - name: "callout"
@@ -3737,3 +3741,48 @@ components:
       - name: "blocks"
         label: "Additional blocks"
         component: "cms_subsection_content"
+  cms_comparison_panel:
+    label: "Comparison panel"
+    type: "object"
+    fields:
+      - name: "label"
+        label: "Label (optional)"
+        type: "string"
+        description: "For example, Early iteration or Final direction."
+      - name: "image"
+        label: "Image (optional)"
+        type: "image"
+        options:
+          media: "images"
+      - name: "alt"
+        label: "Image alt text"
+        type: "string"
+        description: "Describe the image for accessibility."
+      - name: "title"
+        label: "Heading (optional)"
+        type: "string"
+      - name: "body"
+        label: "Text (optional)"
+        type: "rich-text"
+        options:
+          format: "html"
+          media: false
+          switcher: false
+  cms_comparison:
+    label: "Side-by-side comparison"
+    type: "object"
+    fields:
+      - name: "title"
+        label: "Comparison heading (optional)"
+        type: "string"
+      - name: "left"
+        label: "Left panel"
+        component: "cms_comparison_panel"
+        collapsible: true
+      - name: "right"
+        label: "Right panel"
+        component: "cms_comparison_panel"
+        collapsible: true
+      - name: "caption"
+        label: "Shared caption (optional)"
+        type: "string"

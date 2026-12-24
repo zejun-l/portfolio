@@ -38,3 +38,5 @@ await import("./check-card-grid.mjs");
 await import("./check-quotes.mjs");
 
 await import("./check-cms-flow.mjs");
+
+await import("./check-comparison.mjs");

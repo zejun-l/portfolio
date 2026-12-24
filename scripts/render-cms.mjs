@@ -23,6 +23,36 @@ function link(value) {
 function imageHTML(block) {
     return '<figure class="case-study-media"><img src="../'+imagePath(block.image)+'" alt="'+escapeAttr(block.alt)+'" loading="lazy" decoding="async">'+(block.caption?'<figcaption>'+escapeText(block.caption)+'</figcaption>':'')+'</figure>';
 }
+// Paired content, rather than a gallery or thumbnail-sized feature card.
+function comparisonHTML(block) {
+    const panels = [block.left, block.right].map(panel => ({
+        label: String(panel?.label ?? '').trim(),
+        image: panel?.image,
+        alt: panel?.alt,
+        title: String(panel?.title ?? '').trim(),
+        body: flowRich(panel?.body).trim()
+    }));
+    const populated = panel => panel.label || panel.image || panel.title || panel.body;
+    // An unfinished empty panel should not create a blank bordered figure.
+    const visible = panels.filter(populated);
+    if (!visible.length) return '';
+    // Shared rows align both panels' labels, images and text even when one
+    // screenshot is taller. Missing optional fields leave only their own slot.
+    const rows = ['label','image','title','body'].filter(key => visible.some(panel => panel[key]));
+    const titleTag = block.title ? 'h4' : 'h3';
+    const renderRow = (panel, key) => {
+        if (!panel[key]) return '<div class="cms-comparison-empty" aria-hidden="true"></div>';
+        if (key === 'label') return '<p class="cms-comparison-label">'+escapeText(panel.label)+'</p>';
+        if (key === 'image') return imageHTML(panel);
+        if (key === 'title') return '<'+titleTag+' class="cms-comparison-panel-title">'+escapeText(panel.title)+'</'+titleTag+'>';
+        return '<div class="cms-comparison-text">'+panel.body+'</div>';
+    };
+    return '<div class="cms-comparison">'+
+        (block.title ? '<h3 class="cms-comparison-title">'+escapeText(block.title)+'</h3>' : '')+
+        '<div class="cms-comparison-frame"><div class="cms-comparison-grid'+(visible.length === 1 ? ' cms-comparison-grid--single' : '')+'" style="--cms-comparison-rows:'+rows.length+'">'+
+        visible.map(panel => '<div class="cms-comparison-panel">'+rows.map(key => renderRow(panel,key)).join('')+'</div>').join('')+
+        '</div>'+(block.caption ? '<p class="cms-comparison-caption">'+escapeText(block.caption)+'</p>' : '')+'</div></div>';
+}
 // A grid is independent of the surrounding section layout. Omit empty cards and
 // use the same image/link validation as the other reusable blocks.
 function cardGridHTML(block) {
@@ -86,6 +116,7 @@ export function renderBlocks(blocks,variants={}) {
             case 'callout':return '<aside class="cms-callout">'+(b.title?'<h3>'+escapeText(b.title)+'</h3>':'')+rich(b.body)+'</aside>';
             case 'card_grid':return cardGridHTML(b);
             case 'image':return imageHTML(b);
+            case 'comparison':return comparisonHTML(b);
             case 'gallery':return '<div class="cms-gallery">'+(b.images||[]).map(imageHTML).join('')+'</div>';
             case 'button':return '<p><a class="case-study-cta" href="'+link(b.url)+'" target="_blank" rel="noopener">'+escapeText(b.text)+'</a></p>';
             case 'caption':return '<p class="cms-caption">'+escapeText(b.text)+'</p>';
