@@ -103,8 +103,21 @@
             }
           ],
           "_block": "gallery"
+        },
+        {
+          "name": "What wasn't working?",
+          "body": "<p>Our professor gave us feedback that the relationship between CrewLink's features and the primary navigation experience could be more intuitive. Although the widgets made individual features accessible, the interface treated group coordination and navigation as somewhat separate activities. This prompted us to reconsider the hierarchy of the experience.</p>",
+          "blocks": [],
+          "_block": "subsection"
         }
       ],
+      "_block": "section"
+    },
+    {
+      "name": "Making the map the heart of CrewLink",
+      "sectionLabel": "Design iteration",
+      "body": "<p>We realized that CrewLink was fundamentally a navigation experience, rather than simply a collection of tools for managing a group.</p><p>Instead of giving each feature its own space within a widget-based dashboard, we shifted toward a map-first interface, integrating group information and interactions directly into the context of the journey.</p><p>The map became the primary workspace, with supporting information surfaced through contextual overlays and expandable components.</p>",
+      "blocks": [],
       "_block": "section"
     }
   ]
