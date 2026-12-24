@@ -58,6 +58,14 @@
             }
           ],
           "_block": "card_grid"
+        },
+        {
+          "text": "Competitive analysis",
+          "_block": "heading"
+        },
+        {
+          "body": "<p>To better understand the conventions and limitations of existing automotive interfaces, our team conducted a competitive analysis of the Jeep Wrangler, Ford Bronco, Land Rover Defender, and Li Auto L9. We examined how each vehicle approaches navigation, information hierarchy, and the accessibility of physical and digital controls.</p><p>I focused on the 2021 Ford Bronco, examining how its infotainment system organizes information and supports common interactions while driving.</p>",
+          "_block": "paragraph"
         }
       ],
       "_block": "section"
