@@ -325,6 +325,19 @@
         }
       ],
       "_block": "section"
+    },
+    {
+      "name": "Presenting to Stellantis",
+      "sectionLabel": "Outcome",
+      "body": "<p>At the conclusion of the project, we presented CrewLink to members of the Stellantis team, demonstrating how a future Jeep Wrangler could support a more connected and collaborative group travel experience. Our concept (especially the collaborative decision-making aspect) was well received, and we got good feedback on how we could expand on this idea more (like integrating the mobile app into the experience more). </p>",
+      "blocks": [
+        {
+          "text": "View interactive prototype",
+          "url": "https://www.figma.com/proto/6vdA4A8LgyFXOjdBHjZlOr/SI-394---Team-Assignments?node-id=1238-16480&viewport=207%2C419%2C0.06&t=ZSJIDJ766gFeuEM9-1&scaling=contain&content-scaling=fixed&starting-point-node-id=1238%3A16480&show-proto-sidebar=1&page-id=993%3A6459",
+          "_block": "button"
+        }
+      ],
+      "_block": "section"
     }
   ]
 }
