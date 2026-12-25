@@ -182,7 +182,7 @@
           "_block": "subsection"
         },
         {
-          "title": "From cool neutrals to earth tones",
+          "title": "1. From cool neutrals to earth tones",
           "left": {
             "label": "Before",
             "image": "assets/images/crewlink/CrewLink - Active Nav View.png"
@@ -196,7 +196,36 @@
           "_block": "comparison"
         },
         {
-          "title": "Bringing analog character into a digital cluster",
+          "title": "3. Incorporating recognizable Jeep design cues",
+          "columns": "4",
+          "imageFit": "uniform",
+          "items": [
+            {
+              "image": "assets/images/crewlink/grille.png",
+              "title": "Seven-slot grille motif",
+              "body": "<p>Incorporates one of the Wrangler’s most recognizable exterior features into the displays, creating a subtle connection between its physical and digital design.</p>"
+            },
+            {
+              "image": "assets/images/tailight.png",
+              "title": "Taillight-inspired map",
+              "body": "<p>The instrument cluster’s map takes its shape from the Wrangler’s distinctive taillights, translating familiar exterior geometry into a functional interface element.</p>"
+            },
+            {
+              "image": "assets/images/straight edges.png",
+              "alt": "",
+              "title": "Angular geometry",
+              "body": "<p>Replacing rounded corners with straighter edges and sharper angles reflects the Wrangler’s rugged, utilitarian construction.</p>"
+            },
+            {
+              "image": "assets/images/crewlink/angular letterforms.png",
+              "title": "Geometric typography",
+              "body": "<p>Angular, structured letterforms reinforce the Wrangler’s bold character while maintaining legibility and a modern aesthetic.</p>"
+            }
+          ],
+          "_block": "image_text_grid"
+        },
+        {
+          "title": "2. Bringing analog character into a digital cluster",
           "left": {
             "label": "Before",
             "image": "assets/images/crewlink/Instrument Cluster 2.png"
