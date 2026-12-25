@@ -280,6 +280,8 @@
         },
         {
           "name": "Collaborative stop suggestions and voting",
+          "body": "<ul><li><p>Discover and suggest points of interest, food stops, or fuel stations along the shared route</p></li><li><p>Communicate the impact of a detour through added travel time and updated arrival estimates</p></li><li><p>Let the crew collectively decide on itinerary changes through CrewVote</p></li></ul><p></p>",
+          "image": "assets/images/crewlink/suggest a stop.gif",
           "position": "left",
           "size": "balanced",
           "_block": "text_image"
