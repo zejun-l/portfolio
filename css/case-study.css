@@ -1557,15 +1557,15 @@ body.dark-mode .case-study-section .cms-card-grid--numbered .cms-feature-card-bo
 body.dark-mode .case-study-media figcaption { color: #bdc1c6; }
 /* Give standard blocks the same rhythm inside authored sections, without
    overriding deliberately styled project-specific grids or figures. */
-:where(.case-study-section) > :is(.cms-gallery,.cms-comparison,.cms-text-image,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-subsection,.case-study-media):not(:first-child),
-:where(.case-study-section) > :is(.cms-gallery,.cms-comparison,.cms-text-image,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-subsection,.case-study-media) + p {
+:where(.case-study-section) > :is(.cms-gallery,.cms-image-text-grid-wrap,.cms-comparison,.cms-text-image,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-subsection,.case-study-media):not(:first-child),
+:where(.case-study-section) > :is(.cms-gallery,.cms-image-text-grid-wrap,.cms-comparison,.cms-text-image,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-subsection,.case-study-media) + p {
     margin-block-start: var(--case-study-text-media-gap);
 }
 .cms-extra-section, .cms-subsection { display: flow-root; min-width: 0; }
 .case-study-content :is(.cms-extra-section,.cms-subsection) > * { margin-block: 0; }
 .case-study-content :is(.cms-extra-section,.cms-subsection) > * + * { margin-block-start: 16px; }
-.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(.case-study-media,.cms-gallery,.cms-comparison,.cms-text-image,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-divider,p:has(> img:only-child)):not(:first-child),
-.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(.case-study-media,.cms-gallery,.cms-comparison,.cms-text-image,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-divider,p:has(> img:only-child)) + * {
+.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(.case-study-media,.cms-gallery,.cms-image-text-grid-wrap,.cms-comparison,.cms-text-image,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-divider,p:has(> img:only-child)):not(:first-child),
+.case-study-content :is(.cms-extra-section,.cms-subsection) > :is(.case-study-media,.cms-gallery,.cms-image-text-grid-wrap,.cms-comparison,.cms-text-image,.cms-card-grid-wrap,.cms-callout,.cms-quote,.cms-divider,p:has(> img:only-child)) + * {
     margin-block-start: var(--case-study-text-media-gap);
 }
 /* A section label and its heading form one unit. Exclude paired headings
@@ -1690,3 +1690,25 @@ body.dark-mode .case-study-content .cms-text-image-copy > :is(h3,h4) { color: #f
     }
     .case-study-content .cms-text-image-copy > :is(h3,h4) { font-size: 22px; }
 }
+
+/* Editorial image + text cards: full-width thumbnails, no enclosing frame. */
+.cms-image-text-grid-wrap { container-type: inline-size; min-width: 0; }
+.case-study-content .cms-image-text-grid-title { font-size: 24px; line-height: 1.35; margin: 0 0 20px; }
+.cms-image-text-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px var(--case-study-grid-gap, 16px); align-items: start; }
+.cms-image-text-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cms-image-text-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.cms-image-text-item { min-width: 0; display: flex; flex-direction: column; gap: 10px; overflow-wrap: anywhere; }
+.case-study-content .cms-image-text-item > .case-study-media { width: 100%; min-width: 0; margin: 0; padding: 0; }
+.case-study-content .cms-image-text-item > .case-study-media img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.case-study-content .cms-image-text-grid--uniform .cms-image-text-item > .case-study-media img { aspect-ratio: 4 / 3; object-fit: cover; }
+.case-study-content .cms-image-text-item-title { font-size: 19px; font-weight: 600; line-height: 1.4; margin: 0; }
+.case-study-content .cms-image-text-item-body p { font-size: 16px; line-height: 1.6; margin: 0; }
+.case-study-content .cms-image-text-item-body p + p { margin-top: 10px; }
+.case-study-content .cms-image-text-item-body > :first-child { margin-top: 0; }
+.case-study-content .cms-image-text-item-body > :last-child { margin-bottom: 0; }
+body.dark-mode .case-study-content :is(.cms-image-text-grid-title,.cms-image-text-item-title) { color: #f1f3f4; }
+body.dark-mode .case-study-content .cms-image-text-item-body p { color: #b0b0b0; }
+@container (max-width: 800px) { .cms-image-text-grid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container (max-width: 640px) { .cms-image-text-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container (max-width: 480px) { .cms-image-text-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) { .cms-image-text-grid { grid-template-columns: minmax(0, 1fr); } }

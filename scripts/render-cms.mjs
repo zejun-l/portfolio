@@ -70,6 +70,29 @@ function comparisonHTML(block) {
         visible.map(panel => '<div class="cms-comparison-panel">'+rows.map(key => renderRow(panel,key)).join('')+'</div>').join('')+
         '</div>'+(block.caption ? '<p class="cms-comparison-caption">'+escapeText(block.caption)+'</p>' : '')+'</div>';
 }
+// A flat editorial grid: full-width images above independent headings and copy.
+function imageTextGridHTML(block, depth) {
+    const items = block.items ?? [];
+    if (!Array.isArray(items)) throw new Error('Image + text grid items must be a list.');
+    const columns = ['2','3','4'].includes(String(block.columns)) ? String(block.columns) : '3';
+    const fit = block.imageFit === 'natural' ? 'natural' : 'uniform';
+    const heading = String(block.title ?? '').trim();
+    const gridTag = depth > 0 ? 'h4' : 'h3';
+    const itemTag = heading ? (depth > 0 ? 'h5' : 'h4') : gridTag;
+    const cards = items.map(item => ({
+        media: imageHTML(item),
+        title: String(item.title ?? '').trim(),
+        body: flowRich(item.body).trim()
+    })).filter(item => item.media || item.title || item.body);
+    if (!cards.length) return '';
+    const title = heading ? '<'+gridTag+' class="cms-image-text-grid-title">'+escapeText(heading)+'</'+gridTag+'>' : '';
+    return '<div class="cms-image-text-grid-wrap">'+title+
+        '<div class="cms-image-text-grid cms-image-text-grid--'+columns+' cms-image-text-grid--'+fit+'" role="list">'+
+        cards.map(item => '<div class="cms-image-text-item" role="listitem">'+item.media+
+            (item.title ? '<'+itemTag+' class="cms-image-text-item-title">'+escapeText(item.title)+'</'+itemTag+'>' : '')+
+            (item.body ? '<div class="cms-image-text-item-body">'+item.body+'</div>' : '')+'</div>').join('')+
+        '</div></div>';
+}
 // A grid is independent of the surrounding section layout. Omit empty cards and
 // use the same image/link validation as the other reusable blocks.
 function cardGridHTML(block) {
@@ -132,6 +155,7 @@ export function renderBlocks(blocks,variants={},depth=0) {
             case 'quote':return '<blockquote class="cms-quote">'+rich(b.body)+'</blockquote>';
             case 'callout':return '<aside class="cms-callout">'+(b.title?'<h3>'+escapeText(b.title)+'</h3>':'')+rich(b.body)+'</aside>';
             case 'card_grid':return cardGridHTML(b);
+            case 'image_text_grid':return imageTextGridHTML(b,depth);
             case 'image':return imageHTML(b);
             case 'text_image':return textImageHTML(b,depth);
             case 'comparison':return comparisonHTML(b);
