@@ -2623,3 +2623,11 @@ body.dark-mode .tackle-box-card h2 { color: #e8eaed; }
 body.dark-mode .tackle-box-link { color: var(--drive-blue-dark); }
 @media (max-width: 1050px) { .tackle-box-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 540px) { .tackle-box-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Optical sizing: the inventory glyph is squarer than the other sidebar symbols.
+   Scale only its drawing, retaining the shared icon slot and responsive spacing. */
+.nav-item[data-id="tackle-box"] .nav-icon .material-symbols-outlined,
+.case-study-sidebar .nav-item[href$="/tackle-box/"] .nav-icon .material-symbols-outlined {
+    transform: scale(0.9);
+    transform-origin: center;
+}
