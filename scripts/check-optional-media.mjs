@@ -39,3 +39,10 @@ assert.equal((gallery.match(/<figure class="case-study-media">/g)||[]).length,2)
 assert.match(gallery,/alt="One"[\s\S]*?<figcaption>First<\/figcaption>[\s\S]*?alt="Two"[\s\S]*?<figcaption>Second<\/figcaption>/);
 assert(!gallery.includes('class="0"') && !gallery.includes('class="1"'));
 console.log('PASS: gallery figures retain shared sizing, captions and lightbox eligibility');
+
+// CMS CTA buttons must use the same decorative arrow as existing prototype links.
+const cta = renderBlocks([{_block:'button',text:'View interactive prototype',url:'https://example.com/prototype'}]);
+assert.match(cta, /<a class="case-study-cta" href="https:\/\/example\.com\/prototype" target="_blank" rel="noopener">View interactive prototype<span class="material-symbols-outlined" aria-hidden="true">arrow_forward<\/span><\/a>/);
+assert.equal((cta.match(/arrow_forward/g)||[]).length,1);
+assert.equal(renderBlocks([{_block:'button',url:'https://example.com/prototype'}]),'');
+console.log('PASS: shared CMS buttons render one accessible decorative arrow');
