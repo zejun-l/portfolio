@@ -4,7 +4,7 @@
     "siteTitle": "Welcome to Zejun's Drive",
     "homeSubtitle": "Suggested projects",
     "aboutTitle": "About me",
-    "aboutText": "Hi, I'm Zejun (aka Ting Ting)! I'm a junior at the University of Michigan studying User Experience Design. I'm passionate about exploring the unique problems that arise from the convergence of different disciplines in UX and designing experiences that spark joy :)\n\nOutside of school and design, I play a lot of ultimate frisbee! I also enjoy fishing (trying to get into fly fishing this summer), birdwatching, reading looong fantasy and sci-fi books (check out The Priory of the Orange Tree), and watching food reviews on YouTube.",
+    "aboutText": "Hi, I'm Zejun (aka Ting Ting)! I'm a senior at the University of Michigan studying User Experience Design. I'm passionate about exploring the unique problems that arise from the convergence of different disciplines in UX and designing experiences that spark joy :)\n\nOutside of school and design, I play a lot of ultimate frisbee! I also enjoy fishing (trying to get into fly fishing this summer), birdwatching, reading looong fantasy and sci-fi books (check out The Priory of the Orange Tree), and watching food reviews on YouTube.",
     "skillsTitle": "Skills",
     "resumeTitle": "Resume",
     "profilePhotoUrl": "assets/images/profile-photo.jpg",
@@ -14,28 +14,6 @@
     "githubUrl": "https://github.com/zejun-l",
     "footerNote": "This portfolio is inspired by Google Drive’s interaction patterns and Material Design. It is not affiliated with Google."
   },
-  "navigationItems": [
-    {
-      "icon": "home",
-      "label": "Home",
-      "id": "home"
-    },
-    {
-      "icon": "folder",
-      "label": "Projects",
-      "id": "projects"
-    },
-    {
-      "icon": "inventory_2",
-      "label": "Tackle Box",
-      "id": "tackle-box"
-    },
-    {
-      "icon": "user",
-      "label": "About",
-      "id": "about"
-    }
-  ],
   "projects": [
     {
       "id": 6,
@@ -54,7 +32,9 @@
       "image": "assets/images/community-radio/community radio cover.png",
       "fullDescription": "A responsive e-commerce design for discovering, previewing, and purchasing independent local music. An individual SI 407 project spanning a reusable visual system and 18 final screens at desktop, tablet, and mobile widths.",
       "searchKeywords": "community radio music local independent ecommerce responsive design typography components",
-      "suggestionOrder": 6
+      "suggestionOrder": 6,
+      "featured": false,
+      "metaFields": []
     },
     {
       "id": 5,
@@ -63,15 +43,17 @@
       "description": "Informing product decisions through UX research",
       "date": "Aug 2026",
       "status": "In progress",
-      "timeline": "May 18, 2026 - August 13, 2026",
       "tags": [
         "UXR"
       ],
+      "timeline": "May 18, 2026 - August 13, 2026",
       "image": "assets/images/snap-finance/Snap_logo337X150.jpg",
       "fullDescription": "Case study details coming soon.",
       "searchKeywords": "snap finance internship ux research uxr",
       "suggestionOrder": 5,
-      "suggestionDescription": "Coming soon"
+      "suggestionDescription": "Coming soon",
+      "featured": false,
+      "metaFields": []
     },
     {
       "id": 1,
@@ -91,7 +73,8 @@
       "fullDescription": "This project centered on a redesign of the interface of U-M GPT, the University of Michigan's custom generative AI platform, including the implementation of a new feature to improve the user experience of students. Completed within a semester-long intro to UX course, this project progressed through the full UX design process, starting with the client brief and initial sketches to low- and high-fidelity wireframes, all underscored by an emphasis on strong storytelling and thoughtful design choices.",
       "searchKeywords": "um gpt ai chatbot uxd ui ux",
       "suggestionOrder": 1,
-      "featured": false
+      "featured": false,
+      "metaFields": []
     },
     {
       "id": 2,
@@ -111,7 +94,9 @@
       "image": "assets/images/motimuse/card-cover.webp",
       "fullDescription": "MotiMuse is a motivational music practice tool designed by a cross-functional team of five over the course of six weeks for the U-M Ross Business+Tech Innovation Jam. Our design won 1st place in the EdTech track and 2nd overall out of 72 teams, receiving a total of $4,500 in seed funding.",
       "searchKeywords": "motimuse music practice uxr uxd ui ux",
-      "suggestionOrder": 2
+      "suggestionOrder": 2,
+      "featured": false,
+      "metaFields": []
     },
     {
       "id": 3,
@@ -130,7 +115,9 @@
       "image": "assets/images/stardew-valley/card-cover.webp",
       "fullDescription": "This project was completed as an assignment for the class Games & UX, where we explored the industry practice of video games user research and design. Our team identified areas for improvement and proposed design changes for a hypothetical remake/update of the game Stardew Valley based on insights from market research and user interviews.",
       "searchKeywords": "stardew valley games ux research uxr uxd",
-      "suggestionOrder": 3
+      "suggestionOrder": 3,
+      "featured": false,
+      "metaFields": []
     },
     {
       "id": 4,
@@ -143,6 +130,10 @@
         "Article"
       ],
       "image": "assets/images/counter-strike-2/card-cover.webp",
+      "fullDescription": "This case study article was completed as an assignment for the class Games & UX, where we explored the industry practice of video games user research and design. I explored the effectiveness of Counter-Strike 2's UX and provided considerations for the developers if a game update were to be made.",
+      "searchKeywords": "counter strike cs2 article games ux heuristics",
+      "suggestionOrder": 4,
+      "featured": false,
       "metaFields": [
         {
           "label": "Author",
@@ -151,15 +142,8 @@
         {
           "label": "Date",
           "value": "March 16, 2025"
-        },
-        {
-          "label": "",
-          "value": ""
         }
-      ],
-      "fullDescription": "This case study article was completed as an assignment for the class Games & UX, where we explored the industry practice of video games user research and design. I explored the effectiveness of Counter-Strike 2's UX and provided considerations for the developers if a game update were to be made.",
-      "searchKeywords": "counter strike cs2 article games ux heuristics",
-      "suggestionOrder": 4
+      ]
     }
   ],
   "skills": [
@@ -384,6 +368,28 @@
       "category": "Tools"
     }
   ],
+  "navigationItems": [
+    {
+      "icon": "home",
+      "label": "Home",
+      "id": "home"
+    },
+    {
+      "icon": "folder",
+      "label": "Projects",
+      "id": "projects"
+    },
+    {
+      "icon": "inventory_2",
+      "label": "Tackle Box",
+      "id": "tackle-box"
+    },
+    {
+      "icon": "user",
+      "label": "About",
+      "id": "about"
+    }
+  ],
   "searchPages": [
     {
       "type": "page",
@@ -418,7 +424,8 @@
       "description": "Return to Zejun's Drive home page and suggested projects.",
       "date": "Page",
       "pageId": "home",
-      "keywords": "Home Welcome Zejun Drive suggested projects portfolio"
+      "keywords": "Home Welcome Zejun Drive suggested projects portfolio",
+      "caseStudySuggestion": {}
     },
     {
       "type": "page",
@@ -427,7 +434,8 @@
       "description": "Find email, LinkedIn, GitHub, and profile shortcuts in the top bar.",
       "date": "Top bar",
       "pageId": "about",
-      "keywords": "Email LinkedIn GitHub profile contact Zejun Li zejunli umich"
+      "keywords": "Email LinkedIn GitHub profile contact Zejun Li zejunli umich",
+      "caseStudySuggestion": {}
     },
     {
       "type": "page",
