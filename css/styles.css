@@ -1399,6 +1399,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
 
         .project-cover img[src*="Snap_logo"] {
             object-fit: contain;
+            background-color: #fff;
         }
 
         body.dark-mode .project-cover {
