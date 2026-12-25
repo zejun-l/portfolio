@@ -151,7 +151,7 @@ content:
             options:
               values:
                 - "Research"
-                - "Design + Strategy"
+                - "Design"
                 - "Tools"
       - name: "navigationItems"
         label: "Navigation"

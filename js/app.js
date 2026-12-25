@@ -376,7 +376,7 @@ let portfolioData = {};
 
         function renderSkills() {
             const grid = document.getElementById('skillsGroups');
-            const categories = ['Research', 'Design + Strategy', 'Tools'];
+            const categories = ['Research', 'Design', 'Tools'];
             const groups = new Map(categories.map(category => [category, []]));
             for (const skill of skills) {
                 const title = String(skill.title || '').trim();
