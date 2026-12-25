@@ -41,7 +41,7 @@ const cssVersions = new Map(await Promise.all(['case-study.css', 'community-radi
 ])));
 // Case-study pages resolve assets from one level below the portfolio root.
 const versionCaseStudy = html => versionDataScript(html)
-    .replace('</title>', '</title>\n    <link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png">')
+    .replace('</title>', '</title>\n    <link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=2">\n    <link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">')
     .replace(/(href="(?:\.\.\/)*css\/(case-study\.css|community-radio\.css))(?:\?[^"]*)?"/g,
     (_, prefix, name) => prefix + '?v=' + cssVersions.get(name) + '"');
 const indexFile = new URL('../index.html', import.meta.url);
