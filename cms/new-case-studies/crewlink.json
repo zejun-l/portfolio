@@ -255,7 +255,7 @@
           "_block": "image"
         },
         {
-          "name": "Bringing the crew together",
+          "name": "Shared trip planning and crew management",
           "body": "<ul><li><p>Create or join a shared trip, bringing multiple vehicles into a single crew</p></li><li><p>Access a shared itinerary so everyone starts the journey on the same page</p></li></ul><p></p>",
           "image": "assets/images/crewlink/CrewLink - Upcoming Trip.png",
           "position": "right",
@@ -263,10 +263,30 @@
           "_block": "text_image"
         },
         {
-          "name": "One route, multiple vehicles",
+          "name": "Synchronized group navigation",
           "body": "<ul><li><p>Synchronize routes, destinations, and itinerary changes across participating vehicles</p></li><li><p>Keep turn-by-turn navigation at the center of the experience, with crew information integrated into the map</p></li></ul><p></p>",
           "image": "assets/images/crewlink/CrewLink - Active Nav View (new).png",
           "position": "left",
+          "size": "balanced",
+          "_block": "text_image"
+        },
+        {
+          "name": "Live vehicle status",
+          "body": "<ul><li><p>See where each crew member is along the shared route through color-coded vehicle markers</p></li><li><p>Expand individual vehicle details to view distance, travel time, and remaining range on demand</p></li></ul><p></p>",
+          "image": "assets/images/crewlink/live crew status.gif",
+          "position": "right",
+          "size": "balanced",
+          "_block": "text_image"
+        },
+        {
+          "name": "Collaborative stop suggestions and voting",
+          "position": "left",
+          "size": "balanced",
+          "_block": "text_image"
+        },
+        {
+          "name": "Intelligent regrouping ",
+          "position": "right",
           "size": "balanced",
           "_block": "text_image"
         }
