@@ -192,7 +192,7 @@ body.dark-mode .case-study-cover-image.snap-finance-logo {
     border-color: #5f6368;
 }
 
-body:not(.dark-mode) :is(.case-study-cover-image, .case-study-media) > img {
+body:not(.dark-mode) :is(.case-study-cover-image, .case-study-media, .cms-image-text-media) > img {
     filter: drop-shadow(0 2px 5px rgba(60, 64, 67, .2)) drop-shadow(0 6px 14px rgba(60, 64, 67, .14));
 }
 body:not(.dark-mode) .case-study-final-views .case-study-media {
@@ -1698,9 +1698,9 @@ body.dark-mode .case-study-content .cms-text-image-copy > :is(h3,h4) { color: #f
 .cms-image-text-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .cms-image-text-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .cms-image-text-item { min-width: 0; display: flex; flex-direction: column; gap: 10px; overflow-wrap: anywhere; }
-.case-study-content .cms-image-text-item > .case-study-media { width: 100%; min-width: 0; margin: 0; padding: 0; }
-.case-study-content .cms-image-text-item > .case-study-media img { display: block; width: 100%; height: auto; border-radius: 16px; }
-.case-study-content .cms-image-text-grid--uniform .cms-image-text-item > .case-study-media img { aspect-ratio: 4 / 3; object-fit: cover; }
+.case-study-content .cms-image-text-item > .cms-image-text-media { width: 100%; min-width: 0; margin: 0; padding: 0; }
+.case-study-content .cms-image-text-item > .cms-image-text-media img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.case-study-content .cms-image-text-grid--uniform .cms-image-text-item > .cms-image-text-media img { aspect-ratio: 4 / 3; object-fit: cover; }
 .case-study-content .cms-image-text-item-title { font-size: 19px; font-weight: 600; line-height: 1.4; margin: 0; }
 .case-study-content .cms-image-text-item-body p { font-size: 16px; line-height: 1.6; margin: 0; }
 .case-study-content .cms-image-text-item-body p + p { margin-top: 10px; }
