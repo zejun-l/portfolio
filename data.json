@@ -34,11 +34,6 @@
       "icon": "user",
       "label": "About",
       "id": "about"
-    },
-    {
-      "icon": "description",
-      "label": "Resume",
-      "id": "resume"
     }
   ],
   "projects": [
@@ -231,8 +226,8 @@
       "type": "page",
       "icon": "description",
       "title": "Resume",
-      "description": "View Zejun's resume.",
-      "date": "Page",
+      "description": "Open Zejun's resume (PDF).",
+      "date": "PDF",
       "pageId": "resume",
       "keywords": "Resume CV experience education projects Zejun Li University of Michigan UX design",
       "caseStudySuggestion": {

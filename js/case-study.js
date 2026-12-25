@@ -48,6 +48,7 @@ function renderSharedTopBar() {
             </div>
             <a href="${escapeHTML(profile.linkedinUrl)}" target="_blank" rel="noopener" class="social-icon" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 2H3.5C2.67 2 2 2.67 2 3.5V20.5C2 21.33 2.67 22 3.5 22H20.5C21.33 22 22 21.33 22 20.5V3.5C22 2.67 21.33 2 20.5 2ZM8 19H5V9H8V19ZM6.5 7.5C5.5 7.5 4.7 6.7 4.7 5.8C4.7 4.9 5.5 4.1 6.5 4.1C7.5 4.1 8.3 4.9 8.3 5.8C8.3 6.7 7.5 7.5 6.5 7.5ZM19 19H16V13.5C16 12.5 15.5 11.7 14.5 11.7C13.7 11.7 13.2 12.2 13 12.7C12.9 12.9 12.9 13.2 12.9 13.5V19H9.9V9H12.9V10.2C13.3 9.5 14.3 8.5 16 8.5C18.5 8.5 19 10.2 19 12.5V19Z"/></svg></a>
             <a href="${escapeHTML(profile.githubUrl)}" target="_blank" rel="noopener" class="social-icon" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+            <a id="resumeHeaderLink" href="${escapeHTML(window.Portfolio.resolveUrl(profile.resumeUrl || 'assets/Li, Zejun Resume.pdf'))}" target="_blank" rel="noopener noreferrer" class="social-icon resume-header-link" title="Resume (PDF)" aria-label="Open resume PDF in a new tab"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm0 2.5L17.5 8H14V4.5ZM6 20V4h6v6h6v10H6Zm2-8h8v2H8v-2Zm0 4h8v2H8v-2Z"/></svg></a>
             <button id="themeToggle" class="theme-toggle" title="Toggle dark mode" type="button" aria-label="Toggle dark mode"><svg class="sun-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1V3M12 21V23M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M1 12H3M21 12H23M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22"/></svg><svg class="moon-icon" viewBox="0 0 24 24" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg></button>
             <a class="avatar" href="${portfolioRoot}about/" title="Profile" aria-label="Zejun Li profile"><img src="${escapeHTML(window.Portfolio.resolveUrl(profile.profilePhotoUrl))}" alt="Zejun Li profile photo" decoding="async"></a>
         </div>`;
@@ -302,7 +303,7 @@ const caseStudySearchItems = [
     })),
     ...caseStudyData.searchPages.filter(page => page.caseStudySuggestion).map(page => ({
         icon: page.icon, title: page.title, meta: page.caseStudySuggestion.description,
-        keywords: page.caseStudySuggestion.keywords, url: `${portfolioRoot}${page.pageId}/`
+        keywords: page.caseStudySuggestion.keywords, url: page.pageId === 'resume' ? window.Portfolio.resolveUrl(profile.resumeUrl || 'assets/Li, Zejun Resume.pdf') : `${portfolioRoot}${page.pageId}/`, newTab: page.pageId === 'resume'
     }))
 ];
 
@@ -334,7 +335,7 @@ function updateCaseStudySuggestions(query) {
         caseStudySuggestions.innerHTML = '<div class="search-suggestion-empty">No suggestions found</div>';
         return;
     }
-    caseStudySuggestions.innerHTML = matches.map(item => `<a class="search-suggestion" role="option" href="${escapeHTML(item.url)}"><span class="material-symbols-outlined" aria-hidden="true">${escapeHTML(item.icon)}</span><span class="search-suggestion-copy"><span class="search-suggestion-title">${escapeHTML(item.title)}</span><span class="search-suggestion-meta">${escapeHTML(item.meta)}</span></span></a>`).join('');
+    caseStudySuggestions.innerHTML = matches.map(item => `<a class="search-suggestion" role="option" href="${escapeHTML(item.url)}"${item.newTab ? ' target="_blank" rel="noopener noreferrer"' : ''}><span class="material-symbols-outlined" aria-hidden="true">${escapeHTML(item.icon)}</span><span class="search-suggestion-copy"><span class="search-suggestion-title">${escapeHTML(item.title)}</span><span class="search-suggestion-meta">${escapeHTML(item.meta)}</span></span></a>`).join('');
 }
 
 caseStudySearchInput?.setAttribute('role', 'combobox');

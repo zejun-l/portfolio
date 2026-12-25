@@ -65,9 +65,7 @@ let portfolioData = {};
             }
 
             const resumeUrl = resolvePortfolioUrl(profile.resumeUrl || 'assets/Li, Zejun Resume.pdf');
-            const resumeFrame = document.getElementById('resumeFrame');
-            if (resumeFrame) resumeFrame.src = resumeUrl;
-            ['resumeOpenLink', 'resumeDownloadLink'].forEach(id => {
+            ['resumeHeaderLink', 'resumeOpenLink', 'resumeDownloadLink'].forEach(id => {
                 const link = document.getElementById(id);
                 if (link) link.href = resumeUrl;
             });
@@ -157,6 +155,9 @@ let portfolioData = {};
                 renderTackleBox();
             } else if (pageId === 'about') {
                 renderSkills();
+            } else if (pageId === 'resume') {
+                const frame = document.getElementById('resumeFrame');
+                if (frame && !frame.hasAttribute('src')) frame.src = document.getElementById('resumeHeaderLink').href;
             }
         }
 
@@ -338,6 +339,8 @@ let portfolioData = {};
                     if (result.type === 'project') {
                         const project = projects.find(p => p.id === result.projectId);
                         if (project) showProjectDetail(project);
+                    } else if (result.pageId === 'resume') {
+                        document.getElementById('resumeHeaderLink').click();
                     } else if (result.pageId) {
                         showPage(result.pageId);
                     }
@@ -510,6 +513,9 @@ let portfolioData = {};
             if (result.type === 'project') {
                 const project = projects.find(item => item.id === result.projectId);
                 if (project?.url) window.location.href = resolvePortfolioUrl(project.url);
+            } else if (result.pageId === 'resume') {
+                document.getElementById('resumeHeaderLink').click();
+                closeSearchSuggestions();
             } else if (result.pageId) {
                 showPage(result.pageId);
                 closeSearchSuggestions();

@@ -1000,7 +1000,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
             gap: 10px;
         }
 
-        .top-bar-actions a:nth-child(3) {
+        .top-bar-actions .resume-header-link {
             margin-right: 20px;
         }
 
@@ -1547,7 +1547,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
                 gap: 8px;
             }
 
-            .top-bar-actions a:nth-child(3) {
+            .top-bar-actions .resume-header-link {
                 margin-right: 18px;
             }
 
@@ -1758,7 +1758,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
                 gap: 6px;
             }
 
-            .top-bar-actions a:nth-child(3) {
+            .top-bar-actions .resume-header-link {
                 margin-right: 14px;
             }
 
@@ -1869,7 +1869,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
                 gap: 4px;
             }
 
-            .top-bar-actions a:nth-child(3) {
+            .top-bar-actions .resume-header-link {
                 margin-right: 10px;
             }
 
@@ -1927,7 +1927,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
             gap: 12px;
         }
 
-        .top-bar-actions a:nth-child(3) {
+        .top-bar-actions .resume-header-link {
             margin-right: 24px;
         }
 
@@ -1956,7 +1956,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
                 gap: 10px;
             }
 
-            .top-bar-actions a:nth-child(3) {
+            .top-bar-actions .resume-header-link {
                 margin-right: 18px;
             }
 
@@ -1976,7 +1976,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
                 gap: 8px;
             }
 
-            .top-bar-actions a:nth-child(3) {
+            .top-bar-actions .resume-header-link {
                 margin-right: 14px;
             }
 
@@ -2009,7 +2009,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
                 gap: 5px;
             }
 
-            .top-bar-actions a:nth-child(3) {
+            .top-bar-actions .resume-header-link {
                 margin-right: 8px;
             }
 
@@ -2038,7 +2038,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
                 gap: 4px;
             }
 
-            .top-bar-actions a:nth-child(3) {
+            .top-bar-actions .resume-header-link {
                 margin-right: 6px;
             }
 
@@ -2266,7 +2266,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
                 gap: 7px;
             }
 
-            .top-bar-actions a:nth-child(3) {
+            .top-bar-actions .resume-header-link {
                 margin-right: 10px;
             }
 
@@ -2377,7 +2377,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
                 gap: 5px;
             }
 
-            .top-bar-actions a:nth-child(3) {
+            .top-bar-actions .resume-header-link {
                 margin-right: 7px;
             }
 
@@ -2448,7 +2448,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
                 gap: 4px;
             }
 
-            .top-bar-actions a:nth-child(3) {
+            .top-bar-actions .resume-header-link {
                 margin-right: 5px;
             }
 
@@ -2630,4 +2630,11 @@ body.dark-mode .tackle-box-link { color: var(--drive-blue-dark); }
 .case-study-sidebar .nav-item[href$="/tackle-box/"] .nav-icon .material-symbols-outlined {
     transform: scale(0.9);
     transform-origin: center;
+}
+
+/* Keep the full signature and all six header actions visible on small screens. */
+@media (max-width: 420px) {
+    .top-bar-branding { flex: 1 0 100%; }
+    .top-bar-actions { flex: 1 0 100%; margin-left: 0; justify-content: space-between; }
+    .top-bar-actions .resume-header-link { margin-right: 0; }
 }
