@@ -196,7 +196,7 @@
           "_block": "comparison"
         },
         {
-          "title": "3. Incorporating recognizable Jeep design cues",
+          "title": "2. Incorporating recognizable Jeep design cues",
           "columns": "2",
           "imageFit": "uniform",
           "items": [
@@ -225,7 +225,7 @@
           "_block": "image_text_grid"
         },
         {
-          "title": "2. Bringing analog character into a digital cluster",
+          "title": "3. Bringing analog character into a digital cluster",
           "left": {
             "label": "Before",
             "image": "assets/images/crewlink/Instrument Cluster 2.png"
