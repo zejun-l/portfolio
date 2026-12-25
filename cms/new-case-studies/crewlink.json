@@ -338,6 +338,29 @@
         }
       ],
       "_block": "section"
+    },
+    {
+      "name": "Takeaways",
+      "blocks": [
+        {
+          "columns": "2",
+          "numbered": true,
+          "cards": [
+            {
+              "title": "More functionality doesn't mean more information",
+              "body": "<p>Designing for a car taught me the importance of progressive disclosure and contextual information, especially when user attention is limited</p>",
+              "icon": "none"
+            },
+            {
+              "title": "Brand identity extends beyond aesthetics",
+              "body": "<p>I learned how important visual identity is in making a product feel distinctive and recognizable to the brand it represents. Even subtle design decisions in typography, color, and geometry can shape how users perceive and connect with a product.</p>",
+              "icon": "none"
+            }
+          ],
+          "_block": "card_grid"
+        }
+      ],
+      "_block": "section"
     }
   ]
 }
