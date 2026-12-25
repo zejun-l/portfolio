@@ -21,9 +21,9 @@ function link(value) {
     if(raw.startsWith('//')) throw new Error('Use a complete link.');
     return escapeAttr(raw);
 }
-function imageHTML(block) {
+function imageHTML(block, mediaClass = 'case-study-media') {
     if (!block?.image?.trim()) return '';
-    return '<figure class="case-study-media"><img src="../'+imagePath(block.image)+'" alt="'+escapeAttr(block.alt)+'" loading="lazy" decoding="async">'+(block.caption?'<figcaption>'+escapeText(block.caption)+'</figcaption>':'')+'</figure>';
+    return '<figure class="'+mediaClass+'"><img src="../'+imagePath(block.image)+'" alt="'+escapeAttr(block.alt)+'" loading="lazy" decoding="async">'+(block.caption?'<figcaption>'+escapeText(block.caption)+'</figcaption>':'')+'</figure>';
 }
 // A single movable block keeps an optional heading, formatted text and image together.
 function textImageHTML(block, depth) {
@@ -80,7 +80,8 @@ function imageTextGridHTML(block, depth) {
     const gridTag = depth > 0 ? 'h4' : 'h3';
     const itemTag = heading ? (depth > 0 ? 'h5' : 'h4') : gridTag;
     const cards = items.map(item => ({
-        media: imageHTML(item),
+        // Use a static figure; the shared lightbox targets .case-study-media only.
+        media: imageHTML(item, 'cms-image-text-media'),
         title: String(item.title ?? '').trim(),
         body: flowRich(item.body).trim()
     })).filter(item => item.media || item.title || item.body);

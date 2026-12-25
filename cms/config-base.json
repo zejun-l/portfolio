@@ -1300,7 +1300,7 @@
           "label": "Image layout",
           "type": "select",
           "default": "uniform",
-          "description": "Use equal-size photo previews or preserve the original proportions of each image. Both open the full image on click.",
+          "description": "Use equal-size photo previews or preserve the original proportions of each image. Images are displayed without click-to-zoom.",
           "options": {
             "values": [
               {
