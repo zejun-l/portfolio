@@ -42,8 +42,8 @@ const cssVersions = new Map(await Promise.all(['case-study.css', 'community-radi
 const caseStudyScriptVersion = createHash('sha256').update(await readFile(new URL('../js/case-study.js', import.meta.url))).digest('hex').slice(0, 16);
 // Case-study pages resolve assets from one level below the portfolio root.
 const versionCaseStudy = html => versionDataScript(html)
-    .replace('</title>', '</title>\n    <link id="portfolio-favicon" rel="icon" type="image/png" sizes="128x128" href="../assets/images/favicon-blue.png">')
-    .replace(/(<a class="top-bar-branding"[^>]*>)Zejun Li(<\/a>)/g, '$1<img class="top-bar-logo" src="../assets/images/trout-brand.webp" alt="" width="256" height="109"><span class="top-bar-brand-name">Zejun Li</span>$2')
+    .replace('</title>', '</title>\n    <link id="portfolio-favicon" rel="icon" type="image/png" sizes="128x128" href="../assets/images/favicon-blue.png?v=20261225-2">')
+    .replace(/(<a class="top-bar-branding"[^>]*>)Zejun Li(<\/a>)/g, '$1<img class="top-bar-logo" src="../assets/images/trout-brand.webp?v=20261225-2" alt="" width="256" height="109"><span class="top-bar-brand-name">Zejun Li</span>$2')
     .replace(/(src="(?:\.\.\/)*js\/case-study\.js)(?:\?[^"]*)?"/g, '$1?v=' + caseStudyScriptVersion + '"')
     .replace(/(href="(?:\.\.\/)*css\/(case-study\.css|community-radio\.css))(?:\?[^"]*)?"/g,
     (_, prefix, name) => prefix + '?v=' + cssVersions.get(name) + '"');

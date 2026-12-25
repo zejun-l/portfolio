@@ -31,7 +31,7 @@ function renderSharedTopBar() {
     if (!topBar) return;
 
     topBar.innerHTML = `
-        <a class="top-bar-branding" href="${portfolioRoot}" title="Home"><img class="top-bar-logo" src="${portfolioRoot}assets/images/trout-brand.webp" alt="" width="256" height="109"><span class="top-bar-brand-name">${escapeHTML(profile.name)}</span></a>
+        <a class="top-bar-branding" href="${portfolioRoot}" title="Home"><img class="top-bar-logo" src="${portfolioRoot}assets/images/trout-brand.webp?v=20261225-2" alt="" width="256" height="109"><span class="top-bar-brand-name">${escapeHTML(profile.name)}</span></a>
         <form class="top-bar-search search-bar" id="caseStudySearch" role="search">
             <span class="material-symbols-outlined search-icon" aria-hidden="true">search</span>
             <input type="search" id="searchInput" placeholder="Search in Drive" aria-label="Search in Drive">

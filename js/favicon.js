@@ -11,7 +11,7 @@
         // Some browser-only themes do not expose a dark color-scheme preference.
         // In that case the portfolio dark-mode setting can still select white.
         const filename = browserTheme.matches || siteDark ? 'favicon-dark.png' : 'favicon.png';
-        const url = new URL(filename + '?v=5', root).href;
+        const url = new URL(filename + '?v=6', root).href;
         if (icon.href !== url) icon.href = url;
     };
     update();
