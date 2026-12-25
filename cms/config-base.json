@@ -728,6 +728,10 @@
           "component": "cms_gallery"
         },
         {
+          "name": "image_text_grid",
+          "component": "cms_image_text_grid"
+        },
+        {
           "name": "comparison",
           "component": "cms_comparison"
         },
@@ -1062,6 +1066,10 @@
           "component": "cms_gallery"
         },
         {
+          "name": "image_text_grid",
+          "component": "cms_image_text_grid"
+        },
+        {
           "name": "comparison",
           "component": "cms_comparison"
         },
@@ -1253,6 +1261,101 @@
             ]
           },
           "description": "Choose compact for a phone mockup, balanced for general images, or wide for detailed visuals. Images are never cropped."
+        }
+      ]
+    },
+    "cms_image_text_grid": {
+      "label": "Image + text grid",
+      "type": "object",
+      "fields": [
+        {
+          "name": "title",
+          "label": "Grid heading (optional)",
+          "type": "string"
+        },
+        {
+          "name": "columns",
+          "label": "Columns on desktop",
+          "type": "select",
+          "default": "3",
+          "options": {
+            "values": [
+              {
+                "value": "2",
+                "label": "2 columns"
+              },
+              {
+                "value": "3",
+                "label": "3 columns"
+              },
+              {
+                "value": "4",
+                "label": "4 columns"
+              }
+            ]
+          }
+        },
+        {
+          "name": "imageFit",
+          "label": "Image layout",
+          "type": "select",
+          "default": "uniform",
+          "description": "Use equal-size photo previews or preserve the original proportions of each image. Both open the full image on click.",
+          "options": {
+            "values": [
+              {
+                "value": "uniform",
+                "label": "Equal-size previews (4:3)"
+              },
+              {
+                "value": "natural",
+                "label": "Original proportions (no crop)"
+              }
+            ]
+          }
+        },
+        {
+          "name": "items",
+          "label": "Image + text items",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{title}"
+            }
+          },
+          "fields": [
+            {
+              "name": "image",
+              "label": "Image (optional)",
+              "type": "image",
+              "options": {
+                "media": "images"
+              }
+            },
+            {
+              "name": "alt",
+              "label": "Alt text",
+              "type": "string",
+              "description": "Describe what the image shows for accessibility."
+            },
+            {
+              "name": "title",
+              "label": "Heading (optional)",
+              "type": "string",
+              "description": "Shown underneath the image and used as the item’s collapsed summary."
+            },
+            {
+              "name": "body",
+              "label": "Description (optional)",
+              "type": "rich-text",
+              "options": {
+                "format": "html",
+                "media": false,
+                "switcher": false
+              }
+            }
+          ]
         }
       ]
     }
