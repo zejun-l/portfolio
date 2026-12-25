@@ -299,28 +299,13 @@
       "category": "Design"
     },
     {
-      "id": 34,
-      "title": "Product Strategy",
-      "category": "Design"
-    },
-    {
       "id": 4,
       "title": "Front-end Development",
       "category": "Design"
     },
     {
-      "id": 35,
-      "title": "AI-Assisted Prototyping",
-      "category": "Design"
-    },
-    {
       "id": 8,
       "title": "Figma",
-      "category": "Tools"
-    },
-    {
-      "id": 9,
-      "title": "Adobe XD",
       "category": "Tools"
     },
     {
@@ -346,11 +331,6 @@
     {
       "id": 7,
       "title": "JavaScript",
-      "category": "Tools"
-    },
-    {
-      "id": 5,
-      "title": "React",
       "category": "Tools"
     },
     {
