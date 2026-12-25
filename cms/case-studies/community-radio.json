@@ -150,12 +150,12 @@
             {
               "image": "assets/images/community-radio/checkout.webp",
               "alt": "Desktop checkout with contact, delivery, payment, billing address, and order summary arranged in two columns",
-              "caption": "Checkout prioritizes order details and payment."
+              "caption": "Checkout prioritizes order details and payment"
             },
             {
               "image": "assets/images/community-radio/404.webp",
               "alt": "Community Radio’s 404 screen uses an orange record as the zero and offers a Go back home button",
-              "caption": "The vinyl-inspired 404 carries the identity into an error state."
+              "caption": "The vinyl-inspired 404 carries the identity into an error state"
             }
           ],
           "_block": "gallery"
