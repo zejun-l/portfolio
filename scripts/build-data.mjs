@@ -7,6 +7,10 @@ import { escapeText, escapeAttr, renderField, renderSections, renderTemplateFiel
 const source = new URL('../data.json', import.meta.url);
 const target = new URL('../js/data.js', import.meta.url);
 const data = JSON.parse(await readFile(source, 'utf8'));
+const tackleBox = JSON.parse(await readFile(new URL('../cms/tackle-box.json', import.meta.url), 'utf8'));
+if (!Array.isArray(tackleBox.items ?? [])) throw new Error('Tackle Box items must be a list.');
+for (const item of tackleBox.items ?? []) renderField(item.image ?? '', 'image', 'Tackle Box image');
+data.tackleBox = tackleBox;
 const originalProjects = [...data.projects];
 const newCases = [];
 const casesDir = new URL('../cms/new-case-studies/', import.meta.url);
@@ -53,7 +57,7 @@ const indexFile = new URL('../index.html', import.meta.url);
 const index = versionDataScript((await readFile(indexFile, 'utf8')).replace(/\r\n/g, '\n'))
     .replace(/(src="js\/page-loader\.js)(?:\?[^"]*)?"/g, '$1?v=' + loaderVersion + '"');
 const outputs = new Map([[target, output], [indexFile, index]]);
-for (const route of ['projects', 'about', 'resume']) {
+for (const route of ['projects', 'tackle-box', 'about', 'resume']) {
     outputs.set(new URL(`../${route}/index.html`, import.meta.url), index.replace('<head>', '<head>\n    <base href="../">'));
 }
 for (const project of originalProjects) {

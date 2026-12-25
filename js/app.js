@@ -8,6 +8,7 @@ let portfolioData = {};
         const cleanPageUrls = {
             home: portfolioRootUrl.pathname,
             projects: `${portfolioRootUrl.pathname}projects/`,
+            'tackle-box': `${portfolioRootUrl.pathname}tackle-box/`,
             about: `${portfolioRootUrl.pathname}about/`,
             resume: `${portfolioRootUrl.pathname}resume/`
         };
@@ -28,7 +29,7 @@ let portfolioData = {};
             const params = new URLSearchParams(window.location.search);
             const search = params.get('search') || '';
             const route = params.get('route') || window.location.pathname.slice(portfolioRootUrl.pathname.length).split('/').filter(Boolean)[0] || window.location.hash.slice(1);
-            showPage(search ? 'projects' : (['projects', 'about', 'resume'].includes(route) ? route : 'home'), { replace: true, search });
+            showPage(search ? 'projects' : (['projects', 'tackle-box', 'about', 'resume'].includes(route) ? route : 'home'), { replace: true, search });
             document.getElementById('searchInput').value = search;
         }
 
@@ -81,6 +82,7 @@ let portfolioData = {};
             const icons = {
                 home: '<span class="material-symbols-outlined">home</span>',
                 folder: '<span class="material-symbols-outlined">folder</span>',
+                inventory_2: '<span class="material-symbols-outlined">inventory_2</span>',
                 user: '<span class="material-symbols-outlined">person</span>',
                 info: '<span class="material-symbols-outlined">info</span>',
                 description: '<span class="material-symbols-outlined">description</span>',
@@ -151,9 +153,42 @@ let portfolioData = {};
             } else if (pageId === 'projects') {
                 if (search) renderSearchResults(getSearchResults(search), search);
                 else renderProjects(projects);
+            } else if (pageId === 'tackle-box') {
+                renderTackleBox();
             } else if (pageId === 'about') {
                 renderSkills();
             }
+        }
+
+        function renderTackleBox() {
+            const box = portfolioData.tackleBox || {};
+            setText('tackleBoxIntro', box.intro || '');
+            const grid = document.getElementById('tackleBoxGrid');
+            const empty = document.getElementById('tackleBoxEmpty');
+            const entries = (Array.isArray(box.items) ? box.items : []).filter(item =>
+                item && [item.title, item.description, item.image].some(value => String(value || '').trim()));
+            grid.innerHTML = entries.map(item => {
+                const title = String(item.title || '').trim();
+                const description = String(item.description || '').trim();
+                const imagePath = String(item.image || '').trim().replace(/^\/+/, '');
+                const image = imagePath.startsWith('assets/images/') && !imagePath.split('/').includes('..')
+                    ? `<img class="tackle-box-image" src="${escapeHTML(resolvePortfolioUrl(imagePath))}" alt="${escapeHTML(item.alt || '')}" loading="lazy" decoding="async">` : '';
+                let url = '';
+                try {
+                    const destination = new URL(String(item.url || '').trim(), portfolioRootUrl);
+                    if (String(item.url || '').trim() && ['https:', 'http:'].includes(destination.protocol)) url = destination.href;
+                } catch {}
+                return `<article class="tackle-box-card">
+                    ${image}
+                    ${title || description || url ? `<div class="tackle-box-card-copy">
+                        ${title ? `<h2>${escapeHTML(title)}</h2>` : ''}
+                        ${description ? `<p>${escapeHTML(description)}</p>` : ''}
+                        ${url ? `<a class="tackle-box-link" href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(item.linkLabel || 'View project')} <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span></a>` : ''}
+                    </div>` : ''}
+                </article>`;
+            }).join('');
+            grid.hidden = !entries.length;
+            empty.hidden = !!entries.length;
         }
 
         function renderProjects(filtered = projects) {

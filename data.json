@@ -26,6 +26,11 @@
       "id": "projects"
     },
     {
+      "icon": "inventory_2",
+      "label": "Tackle Box",
+      "id": "tackle-box"
+    },
+    {
       "icon": "user",
       "label": "About",
       "id": "about"
@@ -252,6 +257,19 @@
       "date": "Top bar",
       "pageId": "about",
       "keywords": "Email LinkedIn GitHub profile contact Zejun Li zejunli umich"
+    },
+    {
+      "type": "page",
+      "icon": "inventory_2",
+      "title": "Tackle Box",
+      "description": "Creative work and personal projects beyond UX.",
+      "date": "Page",
+      "pageId": "tackle-box",
+      "keywords": "tackle box playground creative personal projects art photography experiments hobbies",
+      "caseStudySuggestion": {
+        "description": "Creative work beyond UX",
+        "keywords": "tackle box playground creative personal projects"
+      }
     }
   ]
 }

@@ -42,3 +42,5 @@ await import("./check-cms-flow.mjs");
 await import("./check-comparison.mjs");
 
 await import("./check-optional-media.mjs");
+
+await import('./check-tackle-box.mjs');

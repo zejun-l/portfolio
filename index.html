@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-    <link rel="stylesheet" href="css/styles.css?v=20261225-3">
+    <link rel="stylesheet" href="css/styles.css?v=20261225-4">
 
 </head>
 <body>
@@ -93,6 +93,10 @@
                         <div class="nav-icon"><span class="material-symbols-outlined">folder</span></div>
                         <span>Projects</span>
                     </a>
+                    <a class="nav-item" data-id="tackle-box" href="tackle-box/">
+                        <div class="nav-icon"><span class="material-symbols-outlined">inventory_2</span></div>
+                        <span>Tackle Box</span>
+                    </a>
                     <a class="nav-item" data-id="about" href="about/">
                         <div class="nav-icon"><span class="material-symbols-outlined">person</span></div>
                         <span>About</span>
@@ -127,6 +131,14 @@
                         <div class="empty-state" id="emptyState" style="display: none;">
                             No projects found matching "<span id="searchTerm"></span>"
                         </div>
+                    </div>
+
+                    <!-- Tackle Box -->
+                    <div id="page-tackle-box" class="page" style="display: none;">
+                        <h1>Tackle Box</h1>
+                        <p class="tackle-box-intro" id="tackleBoxIntro">A collection of creative work, experiments, and things I make outside of UX.</p>
+                        <div id="tackleBoxGrid" class="tackle-box-grid" hidden></div>
+                        <p class="tackle-box-empty" id="tackleBoxEmpty">More creative work coming soon.</p>
                     </div>
 
                     <!-- About Page -->
@@ -216,6 +228,6 @@ Outside of school and design, I play a lot of ultimate frisbee! I also enjoy fis
     </div>
     <script src="js/data.js?v=8b382de1904aa59b" defer></script>
     <script src="js/shared.js?v=20261116-1" defer></script>
-    <script src="js/app.js?v=20261127-1" defer></script>
+    <script src="js/app.js?v=20261225-1" defer></script>
 </body>
 </html>

@@ -23,7 +23,7 @@
                 window.location.replace(`${basePath}projects/${legacyCaseStudies.get(relativeParts[1])}/`);
                 return;
             }
-            const supportedRoutes = new Set(['projects', 'about', 'resume']);
+            const supportedRoutes = new Set(['projects', 'tackle-box', 'about', 'resume']);
             if (supportedRoutes.has(route)) {
                 const params = new URLSearchParams(window.location.search);
                 params.set('route', route);

@@ -2586,3 +2586,40 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
             .top-bar-branding { gap: 5px; }
             .top-bar-logo { width: 25.5px; }
         }
+
+/* Tackle Box: independent creative projects, separate from UX case studies. */
+.tackle-box-intro {
+    color: #5f6368;
+    font-size: 15px;
+    line-height: 1.65;
+    margin: 0 0 32px;
+    max-width: 65ch;
+}
+.tackle-box-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+    max-width: 1248px;
+}
+.tackle-box-grid[hidden], .tackle-box-empty[hidden] { display: none; }
+.tackle-box-card {
+    min-width: 0;
+    border: 1px solid var(--surface-border, #dadce0);
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--shell-surface, #fff);
+}
+.tackle-box-image { display: block; width: 100%; height: auto; }
+.tackle-box-card-copy { padding: 20px; }
+.tackle-box-card h2 { font-size: 18px; color: #202124; line-height: 1.4; margin: 0 0 8px; overflow-wrap: anywhere; }
+.tackle-box-card p { color: #5f6368; font-size: 15px; line-height: 1.65; white-space: pre-line; overflow-wrap: anywhere; }
+.tackle-box-card-copy > :last-child { margin-bottom: 0; }
+.tackle-box-link { display: inline-flex; align-items: center; gap: 5px; color: var(--drive-blue); font-size: 14px; font-weight: 500; margin-top: 16px; text-decoration: none; }
+.tackle-box-link:hover { text-decoration: underline; }
+.tackle-box-link .material-symbols-outlined { font-size: 18px; }
+.tackle-box-empty { color: #5f6368; font-size: 15px; margin: 0; padding: 32px 0; text-align: center; }
+body.dark-mode .tackle-box-card h2 { color: #e8eaed; }
+body.dark-mode .tackle-box-link { color: var(--drive-blue-dark); }
+@media (max-width: 1050px) { .tackle-box-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 540px) { .tackle-box-grid { grid-template-columns: minmax(0, 1fr); } }
