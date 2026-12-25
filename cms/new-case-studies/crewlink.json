@@ -150,17 +150,8 @@
     {
       "name": "Modernizing the Wrangler without losing its identity",
       "sectionLabel": "Visual design exploration",
-      "body": "<p>Our visual identity was the part we struggled the most with. While our information hierarchy was good, our designs were too \"clean.\" They were too modern and minimalistic and weren't something someone would look at and automatically think, \"That's a Jeep Wrangler.\" </p><p>We spent a lot of time experimenting with different ways we could better evoke the Jeep brand. We took a lot of inspiration from the Wrangler itself, particularly its angular geometry, utilitarian nature, and association with the outdoors. We wanted our interface to feel rugged and adventure-ready while retaining the clarity and functionality of our initial designs.</p>",
+      "body": "<p>Our visual identity was the part we struggled the most with. While our information hierarchy was good, our designs were too \"clean.\" They were too modern and minimalistic and weren't something someone would look at and automatically think, \"That's a Jeep Wrangler.\"</p><p>We spent a lot of time experimenting with different ways we could better evoke the Jeep brand. We took a lot of inspiration from the Wrangler itself, particularly its angular geometry, utilitarian nature, and association with the outdoors. We wanted our interface to feel rugged and adventure-ready while retaining the clarity and functionality of our initial designs.</p>",
       "blocks": [
-        {
-          "name": "Mood board",
-          "body": "<p>We turned to Pinterest to create a mood board to help us with our visual identity. </p>",
-          "image": "assets/images/crewlink/jeep mood board.jpg",
-          "alt": "Jeep Wrangler mood board featuring rugged vehicles, angular grille details and off-road landscapes.",
-          "position": "right",
-          "size": "compact",
-          "_block": "text_image"
-        },
         {
           "title": "Visual inspiration",
           "columns": "3",
