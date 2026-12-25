@@ -2,7 +2,7 @@
   "overview": {
     "field001": "Community Radio",
     "field090": "assets/images/community-radio/cover.webp",
-    "field091": "Community Radio identity and final desktop and mobile storefront mockups",
+    "field091": "Community Radio desktop and mobile storefront mockups",
     "field003": "Role",
     "field004": "UX/UI Designer · Individual project",
     "field005": "Team Size",
@@ -37,7 +37,7 @@
       "blocks": [
         {
           "image": "assets/images/community-radio/inspiration.webp",
-          "alt": "Original inspiration analysis comparing Rough Trade’s editorial storefront and Bleep’s audio browsing",
+          "alt": "Rough Trade and Bleep storefront inspiration",
           "caption": "The references informed how I approached the homepage and audio previews.",
           "_block": "image"
         }
@@ -56,7 +56,7 @@
           "blocks": [
             {
               "image": "assets/images/community-radio/typography.webp",
-              "alt": "Authored type specimens for Righteous display lettering and Fira Sans body copy",
+              "alt": "Righteous and Fira Sans type specimens",
               "caption": "Righteous for display typography; Fira Sans for body and interface text.",
               "_block": "image"
             }
@@ -72,12 +72,12 @@
               "images": [
                 {
                   "image": "assets/images/community-radio/color-primary.webp",
-                  "alt": "Primary semantic palette documenting orange surface, border, and text/icon roles",
+                  "alt": "Primary orange palette and color roles",
                   "caption": "Primary orange"
                 },
                 {
                   "image": "assets/images/community-radio/color-secondary.webp",
-                  "alt": "Secondary semantic palette documenting green surface, border, and text/icon roles",
+                  "alt": "Secondary green palette and color roles",
                   "caption": "Secondary green"
                 }
               ],
@@ -101,7 +101,7 @@
           "blocks": [
             {
               "image": "assets/images/community-radio/discovery.webp",
-              "alt": "Homepage hero featuring a weekly highlight followed by the Local Legends curated collection",
+              "alt": "Homepage with weekly highlight and Local Legends collection",
               "caption": "Editorial collections and featured music create different entry points into the store.",
               "_block": "image"
             }
@@ -117,12 +117,12 @@
               "images": [
                 {
                   "image": "assets/images/community-radio/catalog.webp",
-                  "alt": "Desktop catalogue with format navigation, genre filters, sorting, product prices, audio play controls, and add-to-cart buttons",
+                  "alt": "Catalog with genre filters and audio previews",
                   "caption": "Browsing and previewing audio in the catalog."
                 },
                 {
                   "image": "assets/images/community-radio/product.webp",
-                  "alt": "Buffalo Plains product page with vinyl, CD, and cassette options, quantity controls, descriptive details, and a six-track list",
+                  "alt": "Buffalo Plains release page with format options",
                   "caption": "Exploring a release and choosing a format."
                 }
               ],
@@ -141,7 +141,7 @@
       "blocks": [
         {
           "image": "assets/images/community-radio/product-cards.webp",
-          "alt": "Product-card component set showing five desktop states and three horizontal mobile variants, including focus and playback treatments",
+          "alt": "Desktop and mobile product-card states",
           "caption": "Reusable product-card variations for desktop and mobile.",
           "_block": "image"
         },
@@ -149,12 +149,12 @@
           "images": [
             {
               "image": "assets/images/community-radio/checkout.webp",
-              "alt": "Desktop checkout with contact, delivery, payment, billing address, and order summary arranged in two columns",
+              "alt": "Two-column checkout with order summary",
               "caption": "Checkout prioritizes order details and payment"
             },
             {
               "image": "assets/images/community-radio/404.webp",
-              "alt": "Community Radio’s 404 screen uses an orange record as the zero and offers a Go back home button",
+              "alt": "404 page with an orange vinyl record",
               "caption": "The vinyl-inspired 404 carries the identity into an error state"
             }
           ],

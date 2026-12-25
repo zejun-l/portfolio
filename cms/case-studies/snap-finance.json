@@ -271,7 +271,7 @@
       "content04": [],
       "content05": [],
       "field149": "assets/images/snap-finance/rastrack.png",
-      "field150": "rastrack dashboard showing Recommendation Adoption Score, study metrics, recommendation statuses, trends, and items needing attention",
+      "field150": "rastrack dashboard with adoption metrics and recommendation statuses",
       "field131": "rastrack dashboard for tracking research recommendations and adoption",
       "content01Body": "\n                        <p>Research recommendations can become difficult to follow after a readout, especially when their status is spread across different slide decks and conversations.</p>\n                        <p>I noticed that gap during my internship and explored how a centralized tool could make recommendation adoption easier to track.</p>",
       "content02Heading": "The problem",

@@ -12,7 +12,7 @@
   "teamSize": "4",
   "timeline": "September – December 2026",
   "cover": "assets/images/crewlink/buck.png",
-  "coverAlt": "CrewLink dashboard concept with a Jeep Wrangler instrument cluster and center display.",
+  "coverAlt": "Jeep Wrangler dashboard with CrewLink displays",
   "sections": [
     {
       "name": "Creating a connected group travel experience for the Jeep Wrangler ",
@@ -62,7 +62,7 @@
           "blocks": [
             {
               "image": "assets/images/crewlink/competitive analysis.png",
-              "alt": "Competitive analysis table comparing the 2026 Jeep Wrangler, 2021 Ford Bronco, 2020 Land Rover Defender and 2026 Li Auto L9 infotainment interfaces, including their home screens and navigation layouts.",
+              "alt": "Infotainment comparison of four SUVs",
               "caption": "Snippet of the competitive analysis we did",
               "_block": "image"
             },
@@ -97,12 +97,12 @@
           "images": [
             {
               "image": "assets/images/crewlink/CrewLink - Suggest a Stop 1.png",
-              "alt": "Initial design of the suggest a stop feature",
+              "alt": "Early stop search panel beside navigation",
               "caption": "Initial design of the suggest a stop feature"
             },
             {
               "image": "assets/images/crewlink/CrewLink - View Suggested Stop.png",
-              "alt": "Initial design of the stop suggested feature",
+              "alt": "Early suggested-stop panel beside navigation",
               "caption": "Initial design of the stop suggested feature"
             }
           ],
@@ -127,12 +127,12 @@
           "left": {
             "label": "Early iteration",
             "image": "assets/images/crewlink/CrewLink - View Suggested Stop.png",
-            "alt": "Initial design of the stop suggested feature"
+            "alt": "Early suggested-stop panel beside navigation"
           },
           "right": {
             "label": "Final direction",
             "image": "assets/images/crewlink/CrewLink - Stop Suggested 7.png",
-            "alt": "Final design of stop suggested feature"
+            "alt": "Stop suggestion overlay with CrewVote"
           },
           "_block": "comparison"
         },
@@ -160,17 +160,20 @@
             {
               "image": "assets/images/crewlink/2024 Jeep Wrangler Rubicon Grille.jpg",
               "title": "Distinctive geometry",
-              "body": "<p>Angular forms and recognizable structural elements</p>"
+              "body": "<p>Angular forms and recognizable structural elements</p>",
+              "alt": "Jeep Wrangler seven-slot grille"
             },
             {
               "image": "assets/images/crewlink/instrument cluster.jpg",
               "title": "Analog and utilitarian",
-              "body": "<p>Functional instrumentation and tactile controls.</p>"
+              "body": "<p>Functional instrumentation and tactile controls.</p>",
+              "alt": "Wrangler instrument cluster with analog-style gauges"
             },
             {
               "image": "assets/images/crewlink/off roading.jpg",
               "title": "Built for adventure",
-              "body": "<p>A visual identity rooted in exploration and the outdoors.</p>"
+              "body": "<p>A visual identity rooted in exploration and the outdoors.</p>",
+              "alt": "Jeep Wrangler on a rocky off-road trail"
             }
           ],
           "_block": "image_text_grid"
@@ -185,12 +188,14 @@
           "title": "1. From cool neutrals to earth tones",
           "left": {
             "label": "Before",
-            "image": "assets/images/crewlink/CrewLink - Active Nav View.png"
+            "image": "assets/images/crewlink/CrewLink - Active Nav View.png",
+            "alt": "Early navigation screen in cool gray tones"
           },
           "right": {
             "label": "After",
             "image": "assets/images/crewlink/CrewLink - Active Nav View (new).png",
-            "caption": ""
+            "caption": "",
+            "alt": "Map-first navigation with crew locations"
           },
           "caption": "We moved away from cool blue-gray tones toward warmer, earth-inspired colors that better evoke the Wrangler's connection to the outdoors. Saturated colors were reserved for vehicle identification, interactive elements, and important status changes.",
           "_block": "comparison"
@@ -203,23 +208,26 @@
             {
               "image": "assets/images/crewlink/grille.png",
               "title": "Seven-slot grille motif",
-              "body": "<p>Incorporates one of the Wrangler’s most recognizable exterior features into the displays, creating a subtle connection between its physical and digital design.</p>"
+              "body": "<p>Incorporates one of the Wrangler’s most recognizable exterior features into the displays, creating a subtle connection between its physical and digital design.</p>",
+              "alt": "Seven-slot grille motif across both displays"
             },
             {
               "image": "assets/images/tailight.png",
               "title": "Taillight-inspired map",
-              "body": "<p>The instrument cluster’s map takes its shape from the Wrangler’s distinctive taillights, translating familiar exterior geometry into a functional interface element.</p>"
+              "body": "<p>The instrument cluster’s map takes its shape from the Wrangler’s distinctive taillights, translating familiar exterior geometry into a functional interface element.</p>",
+              "alt": "Taillight-shaped map on the instrument cluster"
             },
             {
               "image": "assets/images/straight edges.png",
-              "alt": "",
+              "alt": "Angular controls in the CrewVote overlay",
               "title": "Angular geometry",
               "body": "<p>Replacing rounded corners with straighter edges and sharper angles reflects the Wrangler’s rugged, utilitarian construction.</p>"
             },
             {
               "image": "assets/images/crewlink/angular letterforms.png",
               "title": "Geometric typography",
-              "body": "<p>Angular, structured letterforms reinforce the Wrangler’s bold character while maintaining legibility and a modern aesthetic.</p>"
+              "body": "<p>Angular, structured letterforms reinforce the Wrangler’s bold character while maintaining legibility and a modern aesthetic.</p>",
+              "alt": "Geometric numerals in the radio interface"
             }
           ],
           "_block": "image_text_grid"
@@ -228,12 +236,14 @@
           "title": "3. Bringing analog character into a digital cluster",
           "left": {
             "label": "Before",
-            "image": "assets/images/crewlink/Instrument Cluster 2.png"
+            "image": "assets/images/crewlink/Instrument Cluster 2.png",
+            "alt": "Early digital instrument cluster"
           },
           "right": {
             "label": "After",
             "image": "assets/images/crewlink/Instrument Cluster 2 (new).png",
-            "caption": ""
+            "caption": "",
+            "alt": "Digital cluster with analog-inspired gauges and map"
           },
           "caption": "Taking inspiration from the Wrangler's physical instrumentation, we introduced more structured geometry and analog-inspired details to create a digital cluster that feels utilitarian rather than purely futuristic.",
           "_block": "comparison"
@@ -252,7 +262,8 @@
       "blocks": [
         {
           "image": "assets/images/crewlink/buck.png",
-          "_block": "image"
+          "_block": "image",
+          "alt": "Jeep Wrangler dashboard with CrewLink displays"
         },
         {
           "name": "Shared trip planning and crew management",
@@ -260,7 +271,8 @@
           "image": "assets/images/crewlink/CrewLink - Upcoming Trip.png",
           "position": "right",
           "size": "balanced",
-          "_block": "text_image"
+          "_block": "text_image",
+          "alt": "Shared trip itinerary and crew list"
         },
         {
           "name": "Synchronized group navigation",
@@ -268,7 +280,8 @@
           "image": "assets/images/crewlink/CrewLink - Active Nav View (new).png",
           "position": "left",
           "size": "balanced",
-          "_block": "text_image"
+          "_block": "text_image",
+          "alt": "Map-first navigation with crew locations"
         },
         {
           "name": "Live vehicle status",
@@ -276,7 +289,8 @@
           "image": "assets/images/crewlink/live crew status.gif",
           "position": "right",
           "size": "balanced",
-          "_block": "text_image"
+          "_block": "text_image",
+          "alt": "Animation of live crew locations and vehicle details"
         },
         {
           "name": "Collaborative stop suggestions and voting",
@@ -284,7 +298,8 @@
           "image": "assets/images/crewlink/suggest a stop.gif",
           "position": "left",
           "size": "balanced",
-          "_block": "text_image"
+          "_block": "text_image",
+          "alt": "Animation of suggesting a stop and CrewVote"
         },
         {
           "name": "Intelligent regrouping ",
@@ -292,7 +307,8 @@
           "image": "assets/images/crewlink/regroup.gif",
           "position": "right",
           "size": "balanced",
-          "_block": "text_image"
+          "_block": "text_image",
+          "alt": "Animation of a suggested regroup point and navigation"
         }
       ],
       "_block": "section"
@@ -306,19 +322,23 @@
           "images": [
             {
               "image": "assets/images/crewlink/Landing.png",
-              "caption": "Home / landing screen"
+              "caption": "Home / landing screen",
+              "alt": "Wrangler infotainment home screen"
             },
             {
               "image": "assets/images/crewlink/Radio.png",
-              "caption": "Radio "
+              "caption": "Radio ",
+              "alt": "Wrangler digital radio interface"
             },
             {
               "image": "assets/images/crewlink/Vehicle Controls - Quick Controls.png",
-              "caption": "Vehicle controls (quick controls)"
+              "caption": "Vehicle controls (quick controls)",
+              "alt": "Quick vehicle controls screen"
             },
             {
               "image": "assets/images/crewlink/Instrument Cluster 2 (new).png",
-              "caption": "Instrument cluster (map view)"
+              "caption": "Instrument cluster (map view)",
+              "alt": "Digital cluster with analog-inspired gauges and map"
             }
           ],
           "_block": "gallery"
