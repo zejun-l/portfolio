@@ -305,16 +305,20 @@
         {
           "images": [
             {
-              "image": "assets/images/crewlink/Landing.png"
+              "image": "assets/images/crewlink/Landing.png",
+              "caption": "Home / landing screen"
             },
             {
-              "image": "assets/images/crewlink/Radio.png"
+              "image": "assets/images/crewlink/Radio.png",
+              "caption": "Radio "
             },
             {
-              "image": "assets/images/crewlink/Vehicle Controls - Quick Controls.png"
+              "image": "assets/images/crewlink/Vehicle Controls - Quick Controls.png",
+              "caption": "Vehicle controls (quick controls)"
             },
             {
-              "image": "assets/images/crewlink/Instrument Cluster 2 (new).png"
+              "image": "assets/images/crewlink/Instrument Cluster 2 (new).png",
+              "caption": "Instrument cluster (map view)"
             }
           ],
           "_block": "gallery"
