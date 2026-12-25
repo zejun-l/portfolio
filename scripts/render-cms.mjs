@@ -161,7 +161,7 @@ export function renderBlocks(blocks,variants={},depth=0) {
             case 'text_image':return textImageHTML(b,depth);
             case 'comparison':return comparisonHTML(b);
             case 'gallery': {
-                const images=(b.images||[]).map(imageHTML).join('');
+                const images=(b.images||[]).map(image => imageHTML(image)).join('');
                 return images?'<div class="cms-gallery">'+images+'</div>':'';
             }
             case 'button':return !b.url?.trim() || !b.text?.trim() ? '' : '<p><a class="case-study-cta" href="'+link(b.url)+'" target="_blank" rel="noopener">'+escapeText(b.text)+'</a></p>';

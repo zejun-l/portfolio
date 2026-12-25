@@ -32,3 +32,10 @@ assert(study.sections.every(section=>section._block==='section'));
 assert.equal(study.sections.length,7);
 for (const heading of ['Typography: balancing personality and readability','Color: making the brand part of the interaction','A homepage that invites exploration','Letting listeners preview music before buying']) assert(community.includes(heading));
 console.log('PASS: optional image, gallery, link, cover and legacy fields; removed Community Radio media');
+
+// Gallery rendering must use the same media class as an individually added image.
+const gallery = renderBlocks([{_block:'gallery',images:[{image:'assets/images/one.png',alt:'One',caption:'First'},{image:'assets/images/two.png',alt:'Two',caption:'Second'}]}]);
+assert.equal((gallery.match(/<figure class="case-study-media">/g)||[]).length,2);
+assert.match(gallery,/alt="One"[\s\S]*?<figcaption>First<\/figcaption>[\s\S]*?alt="Two"[\s\S]*?<figcaption>Second<\/figcaption>/);
+assert(!gallery.includes('class="0"') && !gallery.includes('class="1"'));
+console.log('PASS: gallery figures retain shared sizing, captions and lightbox eligibility');
