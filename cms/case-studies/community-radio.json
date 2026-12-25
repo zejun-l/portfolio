@@ -24,8 +24,8 @@
       "body": "<p>Independent local music can be scattered across different platforms. While some listeners know what they want to buy, others are looking for something new. I wanted the storefront to support both kinds of visits without making shopping more complicated.</p>",
       "blocks": [
         {
-          "_block": "quote",
-          "body": "<p>How might I help people discover, preview, and purchase independent audio while making the experience feel curated, community-oriented, and approachable?</p>"
+          "body": "<p>How might I help people discover, preview, and purchase independent audio while making the experience feel curated, community-oriented, and approachable?</p>",
+          "_block": "quote"
         }
       ],
       "_block": "section"
@@ -36,10 +36,10 @@
       "body": "<p>I looked at Rough Trade and Bleep to understand how existing music retailers balance discovery and commerce. Rough Trade uses editorial collections and artist spotlights to guide exploration, while Bleep makes listening part of the browsing experience.</p>",
       "blocks": [
         {
-          "_block": "image",
           "image": "assets/images/community-radio/inspiration.webp",
           "alt": "Original inspiration analysis comparing Rough Trade’s editorial storefront and Bleep’s audio browsing",
-          "caption": "The references informed how I approached the homepage and audio previews."
+          "caption": "The references informed how I approached the homepage and audio previews.",
+          "_block": "image"
         }
       ],
       "_block": "section"
@@ -55,10 +55,10 @@
           "body": "<p>I paired Righteous with Fira Sans. Righteous gives headings a distinctive, vintage broadcast feel, while Fira Sans keeps product details, navigation, and forms easy to read.</p>",
           "blocks": [
             {
-              "_block": "image",
               "image": "assets/images/community-radio/typography.webp",
               "alt": "Authored type specimens for Righteous display lettering and Fira Sans body copy",
-              "caption": "Righteous for display typography; Fira Sans for body and interface text."
+              "caption": "Righteous for display typography; Fira Sans for body and interface text.",
+              "_block": "image"
             }
           ],
           "_block": "subsection"
@@ -69,7 +69,6 @@
           "body": "<p>I used orange for primary actions, green for secondary interactions, warm beige for the background, and darker neutrals for contrast. The color roles help establish a clear visual hierarchy while maintaining the warm, analog identity.</p>",
           "blocks": [
             {
-              "_block": "gallery",
               "images": [
                 {
                   "image": "assets/images/community-radio/color-primary.webp",
@@ -81,7 +80,8 @@
                   "alt": "Secondary semantic palette documenting green surface, border, and text/icon roles",
                   "caption": "Secondary green"
                 }
-              ]
+              ],
+              "_block": "gallery"
             }
           ],
           "_block": "subsection"
@@ -100,10 +100,10 @@
           "body": "<p>Rather than relying on a product grid, I organized the homepage around featured collections, new arrivals, and artist spotlights. This gives listeners a place to start even when they have nothing specific in mind.</p>",
           "blocks": [
             {
-              "_block": "image",
               "image": "assets/images/community-radio/discovery.webp",
               "alt": "Homepage hero featuring a weekly highlight followed by the Local Legends curated collection",
-              "caption": "Editorial collections and featured music create different entry points into the store."
+              "caption": "Editorial collections and featured music create different entry points into the store.",
+              "_block": "image"
             }
           ],
           "_block": "subsection"
@@ -114,7 +114,6 @@
           "body": "<p>I incorporated consistent play controls into audio product cards so listeners can evaluate a release while browsing. The product details page provides more information and lets people choose their preferred format.</p>",
           "blocks": [
             {
-              "_block": "gallery",
               "images": [
                 {
                   "image": "assets/images/community-radio/catalog.webp",
@@ -126,7 +125,8 @@
                   "alt": "Buffalo Plains product page with vinyl, CD, and cassette options, quantity controls, descriptive details, and a six-track list",
                   "caption": "Exploring a release and choosing a format."
                 }
-              ]
+              ],
+              "_block": "gallery"
             }
           ],
           "_block": "subsection"
@@ -140,13 +140,12 @@
       "body": "<p>I designed six screens across desktop (1512px), tablet (768px), and mobile (393px). Reusable components and responsive typography helped maintain a consistent identity, while adapting the layout to the space available. At checkout, I prioritized order details and clear next steps over discovery.</p>",
       "blocks": [
         {
-          "_block": "image",
           "image": "assets/images/community-radio/product-cards.webp",
           "alt": "Product-card component set showing five desktop states and three horizontal mobile variants, including focus and playback treatments",
-          "caption": "Reusable product-card variations for desktop and mobile."
+          "caption": "Reusable product-card variations for desktop and mobile.",
+          "_block": "image"
         },
         {
-          "_block": "gallery",
           "images": [
             {
               "image": "assets/images/community-radio/checkout.webp",
@@ -158,21 +157,17 @@
               "alt": "Community Radio’s 404 screen uses an orange record as the zero and offers a Go back home button",
               "caption": "The vinyl-inspired 404 carries the identity into an error state."
             }
-          ]
+          ],
+          "_block": "gallery"
         }
       ],
       "_block": "section"
     },
     {
-      "name": "Keeping the character of a record store without losing usability",
-      "sectionLabel": "Reflection",
+      "name": "Takeaways",
+      "sectionLabel": "",
       "body": "<p>This project taught me how visual identity and interaction design can work together. Although the concept was not tested with users, I would like to see whether listeners notice the audio previews, understand the available formats, and navigate checkout successfully.</p>",
-      "blocks": [
-        {
-          "_block": "paragraph",
-          "body": "<p><a href=\"https://www.figma.com/design/6aV5dPu3TbdRo2r3Ify5Vi/?node-id=178-853\">View the design file</a> · <a href=\"https://www.figma.com/deck/7oKZMqUswKIurP6kkGL0M9\">Read the design rationale</a></p>"
-        }
-      ],
+      "blocks": [],
       "_block": "section"
     }
   ]
