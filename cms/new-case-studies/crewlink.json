@@ -288,6 +288,8 @@
         },
         {
           "name": "Intelligent regrouping ",
+          "body": "<ul><li><p>Notify the crew when a vehicle deviates from the shared route</p></li><li><p>Suggest a fair meeting location, replacing the need to manually coordinate a meetup</p></li><li><p>Update navigation to guide the crew toward the agreed meeting point</p></li></ul><p></p>",
+          "image": "assets/images/crewlink/regroup.gif",
           "position": "right",
           "size": "balanced",
           "_block": "text_image"
