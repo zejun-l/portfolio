@@ -39,7 +39,10 @@ const versionDataScript = html => html.replace(/(src="(?:\.\.\/)*js\/data\.js)(?
 const cssVersions = new Map(await Promise.all(['case-study.css', 'community-radio.css'].map(async name => [
     name, createHash('sha256').update(await readFile(new URL('../css/' + name, import.meta.url))).digest('hex').slice(0, 16)
 ])));
-const versionCaseStudy = html => versionDataScript(html).replace(/(href="(?:\.\.\/)*css\/(case-study\.css|community-radio\.css))(?:\?[^"]*)?"/g,
+// Case-study pages resolve assets from one level below the portfolio root.
+const versionCaseStudy = html => versionDataScript(html)
+    .replace('</title>', '</title>\n    <link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png">')
+    .replace(/(href="(?:\.\.\/)*css\/(case-study\.css|community-radio\.css))(?:\?[^"]*)?"/g,
     (_, prefix, name) => prefix + '?v=' + cssVersions.get(name) + '"');
 const indexFile = new URL('../index.html', import.meta.url);
 const index = versionDataScript((await readFile(indexFile, 'utf8')).replace(/\r\n/g, '\n'));
