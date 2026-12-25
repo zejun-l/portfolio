@@ -296,6 +296,31 @@
         }
       ],
       "_block": "section"
+    },
+    {
+      "name": "Extending the experience beyond CrewLink",
+      "sectionLabel": "Final designs",
+      "body": "<p>While CrewLink was the primary focus of our design solution, we also redesigned the Wrangler's instrument cluster and supporting infotainment interfaces to create a cohesive digital experience. </p>",
+      "blocks": [
+        {
+          "images": [
+            {
+              "image": "assets/images/crewlink/Landing.png"
+            },
+            {
+              "image": "assets/images/crewlink/Radio.png"
+            },
+            {
+              "image": "assets/images/crewlink/Vehicle Controls - Quick Controls.png"
+            },
+            {
+              "image": "assets/images/crewlink/Instrument Cluster 2 (new).png"
+            }
+          ],
+          "_block": "gallery"
+        }
+      ],
+      "_block": "section"
     }
   ]
 }
