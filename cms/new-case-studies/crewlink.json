@@ -165,7 +165,23 @@
           "title": "Visual inspiration",
           "columns": "3",
           "imageFit": "uniform",
-          "items": [],
+          "items": [
+            {
+              "image": "assets/images/crewlink/2024 Jeep Wrangler Rubicon Grille.jpg",
+              "title": "Distinctive geometry",
+              "body": "<p>Angular forms and recognizable structural elements</p>"
+            },
+            {
+              "image": "assets/images/crewlink/instrument cluster.jpg",
+              "title": "Analog and utilitarian",
+              "body": "<p>Functional instrumentation and tactile controls.</p>"
+            },
+            {
+              "image": "assets/images/crewlink/off roading.jpg",
+              "title": "Built for adventure",
+              "body": "<p>A visual identity rooted in exploration and the outdoors.</p>"
+            }
+          ],
           "_block": "image_text_grid"
         }
       ],
