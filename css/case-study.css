@@ -1674,7 +1674,9 @@ body.dark-mode .case-study-content .cms-comparison-title { color: #f1f3f4; }
 .cms-text-image-copy { grid-area: copy; min-width: 0; overflow-wrap: anywhere; }
 .cms-text-image > .case-study-media { grid-area: media; width: 100%; min-width: 0; margin: 0; }
 .cms-text-image > .case-study-media img { width: 100%; height: auto; object-fit: contain; }
-.cms-text-image--compact > .case-study-media { max-width: 260px; justify-self: center; }
+/* Match the single-phone size in MotiMuse; preserve the full-size lightbox. */
+.cms-text-image--compact > .case-study-media { max-width: 210px; justify-self: center; }
+.cms-text-image--compact > .case-study-media img { width: auto; max-width: 100%; max-height: 410px; margin-inline: auto; }
 .case-study-content .cms-text-image-copy > :is(h3,h4) { font-size: 24px; line-height: 1.35; margin: 0 0 14px; }
 .case-study-content .cms-text-image-copy > :first-child { margin-top: 0; }
 .case-study-content .cms-text-image-copy > :last-child { margin-bottom: 0; }
