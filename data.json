@@ -234,6 +234,21 @@
       "category": "Research"
     },
     {
+      "id": 44,
+      "title": "Literature Review",
+      "category": "Research"
+    },
+    {
+      "id": 45,
+      "title": "Data Visualization",
+      "category": "Research"
+    },
+    {
+      "id": 46,
+      "title": "Statistical Analysis",
+      "category": "Research"
+    },
+    {
       "id": 1,
       "title": "UI/UX Design",
       "category": "Design"
@@ -299,6 +314,11 @@
       "category": "Design"
     },
     {
+      "id": 47,
+      "title": "Product Management",
+      "category": "Design"
+    },
+    {
       "id": 8,
       "title": "Figma",
       "category": "Tools"
@@ -351,6 +371,16 @@
     {
       "id": 43,
       "title": "Unity",
+      "category": "Tools"
+    },
+    {
+      "id": 48,
+      "title": "Jira",
+      "category": "Tools"
+    },
+    {
+      "id": 49,
+      "title": "Qualtrics",
       "category": "Tools"
     }
   ],
