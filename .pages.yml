@@ -232,7 +232,7 @@ content:
               - name: "field008"
                 label: "Timeline"
                 type: "string"
-            description: "[View published case study](https://zejun-l.github.io/portfolio/projects/community-radio/). The title and cover retain their existing layout."
+            description: "[View published case study](https://zejun-l.github.io/portfolio/projects/community-radio/). Edit this case study on the main branch to keep it in sync with the live site. These fields control the header on the case study page. The project card description, thumbnail, and tags are under Profile and project cards."
           - name: "sections"
             label: "Case study sections"
             type: "block"
