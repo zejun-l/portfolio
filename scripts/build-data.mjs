@@ -41,14 +41,17 @@ const cssVersions = new Map(await Promise.all(['case-study.css', 'community-radi
 ])));
 const caseStudyScriptVersion = createHash('sha256').update(await readFile(new URL('../js/case-study.js', import.meta.url))).digest('hex').slice(0, 16);
 // Case-study pages resolve assets from one level below the portfolio root.
+const loaderVersion = createHash('sha256').update(await readFile(new URL('../js/page-loader.js', import.meta.url))).digest('hex').slice(0, 16);
 const versionCaseStudy = html => versionDataScript(html)
+    .replace('</title>', '</title>\n    <script src="../js/page-loader.js?v=' + loaderVersion + '"></script>')
     .replace('</title>', '</title>\n    <link id="portfolio-favicon" rel="icon" type="image/png" sizes="128x128" href="../assets/images/favicon-blue.png?v=20261225-2">')
     .replace(/(<a class="top-bar-branding"[^>]*>)Zejun Li(<\/a>)/g, '$1<img class="top-bar-logo" src="../assets/images/trout-brand.webp?v=20261225-2" alt="" width="256" height="109"><span class="top-bar-brand-name">Zejun Li</span>$2')
     .replace(/(src="(?:\.\.\/)*js\/case-study\.js)(?:\?[^"]*)?"/g, '$1?v=' + caseStudyScriptVersion + '"')
     .replace(/(href="(?:\.\.\/)*css\/(case-study\.css|community-radio\.css))(?:\?[^"]*)?"/g,
     (_, prefix, name) => prefix + '?v=' + cssVersions.get(name) + '"');
 const indexFile = new URL('../index.html', import.meta.url);
-const index = versionDataScript((await readFile(indexFile, 'utf8')).replace(/\r\n/g, '\n'));
+const index = versionDataScript((await readFile(indexFile, 'utf8')).replace(/\r\n/g, '\n'))
+    .replace(/(src="js\/page-loader\.js)(?:\?[^"]*)?"/g, '$1?v=' + loaderVersion + '"');
 const outputs = new Map([[target, output], [indexFile, index]]);
 for (const route of ['projects', 'about', 'resume']) {
     outputs.set(new URL(`../${route}/index.html`, import.meta.url), index.replace('<head>', '<head>\n    <base href="../">'));
