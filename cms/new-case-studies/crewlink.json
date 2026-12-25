@@ -190,8 +190,9 @@
           "right": {
             "label": "After",
             "image": "assets/images/crewlink/CrewLink - Active Nav View (new).png",
-            "caption": "We moved away from cool blue-gray tones toward warmer, earth-inspired colors that better evoke the Wrangler's connection to the outdoors. Saturated colors were reserved for vehicle identification, interactive elements, and important status changes."
+            "caption": ""
           },
+          "caption": "We moved away from cool blue-gray tones toward warmer, earth-inspired colors that better evoke the Wrangler's connection to the outdoors. Saturated colors were reserved for vehicle identification, interactive elements, and important status changes.",
           "_block": "comparison"
         }
       ],
