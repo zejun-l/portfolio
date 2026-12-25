@@ -276,7 +276,7 @@ let portfolioData = {};
                     date: 'Skill',
                     tags: [],
                     pageId: 'about',
-                    searchText: normalizeSearchText(`${skill.title} skill expertise`),
+                    searchText: normalizeSearchText(`${skill.title} ${skill.category || ''} skill expertise`),
                 })),
                 ...(portfolioData.searchPages || []).map(page => ({
                     ...page,
@@ -375,14 +375,21 @@ let portfolioData = {};
         }
 
         function renderSkills() {
-            const grid = document.getElementById('skillsGrid');
-            grid.innerHTML = skills.map(skill => `
-                <div class="project-card">
-                    <div class="project-icon">
-                        <span class="material-symbols-outlined">verified</span>
-                    </div>
-                    <h3>${escapeHTML(skill.title)}</h3>
-                </div>
+            const grid = document.getElementById('skillsGroups');
+            const categories = ['Research', 'Design + Strategy', 'Tools'];
+            const groups = new Map(categories.map(category => [category, []]));
+            for (const skill of skills) {
+                const title = String(skill.title || '').trim();
+                if (!title) continue;
+                const category = categories.includes(skill.category) ? skill.category : 'Other';
+                if (!groups.has(category)) groups.set(category, []);
+                groups.get(category).push(title);
+            }
+            grid.innerHTML = [...groups].filter(([, items]) => items.length).map(([category, items]) => `
+                <section class="skills-group">
+                    <h3 class="skills-category">${escapeHTML(category)}</h3>
+                    <ul class="skill-tags">${items.map(title => `<li class="skill-tag">${escapeHTML(title)}</li>`).join('')}</ul>
+                </section>
             `).join('');
         }
 

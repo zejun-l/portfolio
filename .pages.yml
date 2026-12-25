@@ -132,9 +132,12 @@ content:
               - name: "value"
                 type: "string"
       - name: "skills"
-        label: "Skills"
+        label: "Skills by category"
         type: "object"
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
         fields:
           - name: "id"
             label: "Id"
@@ -142,6 +145,14 @@ content:
           - name: "title"
             label: "Title"
             type: "string"
+          - name: "category"
+            label: "Category"
+            type: "select"
+            options:
+              values:
+                - "Research"
+                - "Design + Strategy"
+                - "Tools"
       - name: "navigationItems"
         label: "Navigation"
         type: "object"

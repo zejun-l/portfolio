@@ -164,48 +164,219 @@
   ],
   "skills": [
     {
-      "id": 1,
-      "title": "UI/UX Design"
-    },
-    {
-      "id": 2,
-      "title": "Web Design"
-    },
-    {
-      "id": 3,
-      "title": "Prototyping"
-    },
-    {
-      "id": 4,
-      "title": "Front-end Development"
-    },
-    {
-      "id": 5,
-      "title": "React"
-    },
-    {
-      "id": 6,
-      "title": "HTML/CSS"
-    },
-    {
-      "id": 7,
-      "title": "JavaScript"
-    },
-    {
-      "id": 8,
-      "title": "Figma"
-    },
-    {
-      "id": 9,
-      "title": "Adobe XD"
-    },
-    {
       "id": 10,
-      "title": "User Research"
+      "title": "User Research",
+      "category": "Research"
+    },
+    {
+      "id": 12,
+      "title": "Research Planning",
+      "category": "Research"
+    },
+    {
+      "id": 13,
+      "title": "User Interviews",
+      "category": "Research"
+    },
+    {
+      "id": 14,
+      "title": "Stakeholder Interviews",
+      "category": "Research"
+    },
+    {
+      "id": 15,
+      "title": "Usability Testing",
+      "category": "Research"
+    },
+    {
+      "id": 16,
+      "title": "Concept Testing",
+      "category": "Research"
+    },
+    {
+      "id": 17,
+      "title": "Survey Design",
+      "category": "Research"
+    },
+    {
+      "id": 18,
+      "title": "Participant Recruitment",
+      "category": "Research"
+    },
+    {
+      "id": 19,
+      "title": "Heuristic Evaluation",
+      "category": "Research"
+    },
+    {
+      "id": 20,
+      "title": "Competitive Analysis",
+      "category": "Research"
+    },
+    {
+      "id": 21,
+      "title": "Affinity Mapping",
+      "category": "Research"
+    },
+    {
+      "id": 22,
+      "title": "Thematic Analysis",
+      "category": "Research"
+    },
+    {
+      "id": 23,
+      "title": "Research Synthesis",
+      "category": "Research"
+    },
+    {
+      "id": 24,
+      "title": "Research Operations",
+      "category": "Research"
+    },
+    {
+      "id": 25,
+      "title": "Research Reporting",
+      "category": "Research"
+    },
+    {
+      "id": 1,
+      "title": "UI/UX Design",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 26,
+      "title": "Interaction Design",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 27,
+      "title": "Information Architecture",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 28,
+      "title": "User Flows",
+      "category": "Design + Strategy"
     },
     {
       "id": 11,
-      "title": "Wireframing"
+      "title": "Wireframing",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 3,
+      "title": "Prototyping",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 29,
+      "title": "Visual Design",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 2,
+      "title": "Web Design",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 30,
+      "title": "Responsive Design",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 31,
+      "title": "Design Systems",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 32,
+      "title": "Branding",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 33,
+      "title": "Accessibility",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 34,
+      "title": "Product Strategy",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 4,
+      "title": "Front-end Development",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 35,
+      "title": "AI-Assisted Prototyping",
+      "category": "Design + Strategy"
+    },
+    {
+      "id": 8,
+      "title": "Figma",
+      "category": "Tools"
+    },
+    {
+      "id": 9,
+      "title": "Adobe XD",
+      "category": "Tools"
+    },
+    {
+      "id": 36,
+      "title": "Adobe Photoshop",
+      "category": "Tools"
+    },
+    {
+      "id": 37,
+      "title": "Adobe Illustrator",
+      "category": "Tools"
+    },
+    {
+      "id": 38,
+      "title": "Askable",
+      "category": "Tools"
+    },
+    {
+      "id": 6,
+      "title": "HTML/CSS",
+      "category": "Tools"
+    },
+    {
+      "id": 7,
+      "title": "JavaScript",
+      "category": "Tools"
+    },
+    {
+      "id": 5,
+      "title": "React",
+      "category": "Tools"
+    },
+    {
+      "id": 39,
+      "title": "Python",
+      "category": "Tools"
+    },
+    {
+      "id": 40,
+      "title": "SQL",
+      "category": "Tools"
+    },
+    {
+      "id": 41,
+      "title": "Git / GitHub",
+      "category": "Tools"
+    },
+    {
+      "id": 42,
+      "title": "Blender",
+      "category": "Tools"
+    },
+    {
+      "id": 43,
+      "title": "Unity",
+      "category": "Tools"
     }
   ],
   "searchPages": [
