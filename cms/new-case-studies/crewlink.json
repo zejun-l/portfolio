@@ -241,10 +241,26 @@
         {
           "body": "<p>Ultimately, our goal was to imagine what a future Wrangler could look like without losing the qualities that make it recognizable today.</p>",
           "_block": "paragraph"
-        },
+        }
+      ],
+      "_block": "section"
+    },
+    {
+      "name": "Separate vehicles, one shared adventure",
+      "sectionLabel": "The solution",
+      "body": "<p>CrewLink brings group navigation, collaborative decision-making, and real-time crew awareness into a single connected driving experience.</p>",
+      "blocks": [
         {
           "image": "assets/images/crewlink/buck.png",
           "_block": "image"
+        },
+        {
+          "name": "Bringing the crew together",
+          "body": "<ul><li><p>Create or join a shared trip, bringing multiple vehicles into a single crew</p></li><li><p>Access a shared itinerary so everyone starts the journey on the same page</p></li></ul><p></p>",
+          "image": "assets/images/crewlink/CrewLink - Upcoming Trip.png",
+          "position": "right",
+          "size": "balanced",
+          "_block": "text_image"
         }
       ],
       "_block": "section"
