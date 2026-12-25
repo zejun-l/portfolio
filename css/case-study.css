@@ -1712,3 +1712,12 @@ body.dark-mode .case-study-content .cms-image-text-item-body p { color: #b0b0b0;
 @container (max-width: 640px) { .cms-image-text-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @container (max-width: 480px) { .cms-image-text-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 600px) { .cms-image-text-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* CrewLink: keep the detailed competitive-analysis preview compact, with the full image available in the lightbox. */
+.case-study-media:has(> img[src$="/crewlink/competitive analysis.png"]) {
+    width: min(55%, 520px);
+    margin-inline: auto;
+}
+@media (max-width: 700px) {
+    .case-study-media:has(> img[src$="/crewlink/competitive analysis.png"]) { width: 100%; }
+}
