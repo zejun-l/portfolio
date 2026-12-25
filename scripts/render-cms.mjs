@@ -164,7 +164,7 @@ export function renderBlocks(blocks,variants={},depth=0) {
                 const images=(b.images||[]).map(image => imageHTML(image)).join('');
                 return images?'<div class="cms-gallery">'+images+'</div>':'';
             }
-            case 'button':return !b.url?.trim() || !b.text?.trim() ? '' : '<p><a class="case-study-cta" href="'+link(b.url)+'" target="_blank" rel="noopener">'+escapeText(b.text)+'</a></p>';
+            case 'button':return !b.url?.trim() || !b.text?.trim() ? '' : '<p><a class="case-study-cta" href="'+link(b.url)+'" target="_blank" rel="noopener">'+escapeText(b.text)+'<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a></p>';
             case 'caption':return '<p class="cms-caption">'+escapeText(b.text)+'</p>';
             case 'divider':return '<hr class="cms-divider">';
             default:throw new Error('Unknown content block: '+b._block);
