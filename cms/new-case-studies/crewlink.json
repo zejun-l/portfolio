@@ -264,7 +264,7 @@
         },
         {
           "name": "Synchronized group navigation",
-          "body": "<ul><li><p>Synchronize routes, destinations, and itinerary changes across participating vehicles</p></li><li><p>Keep turn-by-turn navigation at the center of the experience, with crew information integrated into the map</p></li></ul><p></p>",
+          "body": "<ul><li><p>Synchronize routes, destinations, and itinerary changes across vehicles</p></li><li><p>Keep turn-by-turn navigation at the center of the experience, with crew information integrated into the map</p></li></ul><p></p>",
           "image": "assets/images/crewlink/CrewLink - Active Nav View (new).png",
           "position": "left",
           "size": "balanced",
@@ -272,7 +272,7 @@
         },
         {
           "name": "Live vehicle status",
-          "body": "<ul><li><p>See where each crew member is along the shared route through color-coded vehicle markers</p></li><li><p>Expand individual vehicle details to view distance, travel time, and remaining range on demand</p></li></ul><p></p>",
+          "body": "<ul><li><p>See where each vehicle is along the shared route </p></li><li><p>Expand individual vehicle details for more info</p></li></ul><p></p>",
           "image": "assets/images/crewlink/live crew status.gif",
           "position": "right",
           "size": "balanced",
@@ -280,7 +280,7 @@
         },
         {
           "name": "Collaborative stop suggestions and voting",
-          "body": "<ul><li><p>Discover and suggest points of interest, food stops, or fuel stations along the shared route</p></li><li><p>Communicate the impact of a detour through added travel time and updated arrival estimates</p></li><li><p>Let the crew collectively decide on itinerary changes through CrewVote</p></li></ul><p></p>",
+          "body": "<ul><li><p>Discover and suggest stops along the shared route</p></li><li><p>Communicate the impact of an added stop </p></li><li><p>Let the crew collectively decide on itinerary changes through CrewVote</p></li></ul><p></p>",
           "image": "assets/images/crewlink/suggest a stop.gif",
           "position": "left",
           "size": "balanced",
@@ -288,7 +288,7 @@
         },
         {
           "name": "Intelligent regrouping ",
-          "body": "<ul><li><p>Notify the crew when a vehicle deviates from the shared route</p></li><li><p>Suggest a fair meeting location, replacing the need to manually coordinate a meetup</p></li><li><p>Update navigation to guide the crew toward the agreed meeting point</p></li></ul><p></p>",
+          "body": "<ul><li><p>Notify the crew when a vehicle deviates from the shared route</p></li><li><p>Suggest a fair regroup point</p></li><li><p>Update navigation to regroup point</p></li></ul><p></p>",
           "image": "assets/images/crewlink/regroup.gif",
           "position": "right",
           "size": "balanced",
