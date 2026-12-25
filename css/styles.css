@@ -62,7 +62,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
         .top-bar-search {
             flex: 1;
             max-width: 500px;
-            margin-left: 120px;
+            margin-left: 56px;
             position: relative;
         }
 
@@ -1422,7 +1422,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
 
         @media (max-width: 1100px) {
             .top-bar-search {
-                margin-left: 48px;
+                margin-left: 16px;
                 max-width: 460px;
             }
 
@@ -1437,7 +1437,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
             }
 
             .top-bar-search {
-                margin-left: 24px;
+                margin-left: 8px;
                 max-width: 420px;
             }
 
@@ -2552,4 +2552,37 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
             #projectsGrid .project-card:hover {
                 transform: none;
             }
+        }
+
+        /* Clickable portfolio signature in the shared header. */
+        .top-bar-branding {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            min-height: 40px;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        .top-bar-branding:focus-visible {
+            outline: 2px solid var(--drive-blue, #1a73e8);
+            outline-offset: 3px;
+        }
+        .top-bar-logo {
+            display: block;
+            flex: 0 0 auto;
+            width: 56px;
+            height: auto;
+        }
+        .top-bar-brand-name {
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        @media (max-width: 760px) {
+            .top-bar-branding { gap: 7px; }
+            .top-bar-logo { width: 42px; }
+        }
+        @media (max-width: 380px) {
+            .top-bar-branding { gap: 5px; }
+            .top-bar-logo { width: 30px; }
         }
