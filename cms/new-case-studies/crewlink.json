@@ -261,6 +261,14 @@
           "position": "right",
           "size": "balanced",
           "_block": "text_image"
+        },
+        {
+          "name": "One route, multiple vehicles",
+          "body": "<ul><li><p>Synchronize routes, destinations, and itinerary changes across participating vehicles</p></li><li><p>Keep turn-by-turn navigation at the center of the experience, with crew information integrated into the map</p></li></ul><p></p>",
+          "image": "assets/images/crewlink/CrewLink - Active Nav View (new).png",
+          "position": "left",
+          "size": "balanced",
+          "_block": "text_image"
         }
       ],
       "_block": "section"
