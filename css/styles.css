@@ -2570,7 +2570,7 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
         .top-bar-logo {
             display: block;
             flex: 0 0 auto;
-            width: 56px;
+            width: 47.6px;
             height: auto;
         }
         .top-bar-brand-name {
@@ -2580,9 +2580,9 @@ body.dark-mode .resume-action { background: var(--drive-blue-dark); color: #1212
         }
         @media (max-width: 760px) {
             .top-bar-branding { gap: 7px; }
-            .top-bar-logo { width: 42px; }
+            .top-bar-logo { width: 35.7px; }
         }
         @media (max-width: 380px) {
             .top-bar-branding { gap: 5px; }
-            .top-bar-logo { width: 30px; }
+            .top-bar-logo { width: 25.5px; }
         }
