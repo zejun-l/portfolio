@@ -22,7 +22,7 @@ jobs:
       - run: node scripts/check-links.mjs
       - run: |
           mkdir _site
-          cp -R index.html css js assets projects about resume _site/
+          cp -R index.html css js assets projects tackle-box about resume _site/
           for f in 404.html favicon.ico robots.txt sitemap.xml CNAME; do
             if [ -f "$f" ]; then cp "$f" _site/; fi
           done

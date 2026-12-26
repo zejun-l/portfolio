@@ -159,6 +159,7 @@ let portfolioData = {};
                 const frame = document.getElementById('resumeFrame');
                 if (frame && !frame.hasAttribute('src')) frame.src = document.getElementById('resumeHeaderLink').href;
             }
+            document.dispatchEvent(new CustomEvent('portfolio:route', { detail: pageId }));
         }
 
         function renderTackleBox() {

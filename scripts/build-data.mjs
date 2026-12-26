@@ -46,7 +46,10 @@ const cssVersions = new Map(await Promise.all(['case-study.css', 'community-radi
 const caseStudyScriptVersion = createHash('sha256').update(await readFile(new URL('../js/case-study.js', import.meta.url))).digest('hex').slice(0, 16);
 // Case-study pages resolve assets from one level below the portfolio root.
 const loaderVersion = createHash('sha256').update(await readFile(new URL('../js/page-loader.js', import.meta.url))).digest('hex').slice(0, 16);
-const versionCaseStudy = html => versionDataScript(html)
+const analyticsVersion = createHash('sha256').update(await readFile(new URL('../js/analytics.js', import.meta.url))).digest('hex').slice(0, 16);
+const analyticsTag = '<script src="../js/analytics.js?v=' + analyticsVersion + '" defer></script>';
+const versionCaseStudy = (html, slug) => versionDataScript(html)
+    .replace('</title>', slug === 'snap-finance' ? '</title>' : '</title>\n    ' + analyticsTag)
     .replace('</title>', '</title>\n    <script src="../js/page-loader.js?v=' + loaderVersion + '"></script>')
     .replace('</title>', '</title>\n    <link rel="icon" type="image/x-icon" href="../favicon.ico?v=3">\n    <link id="portfolio-favicon" rel="icon" type="image/png" sizes="128x128" href="../assets/images/favicon-blue-v3.png">')
     .replace(/(<a class="top-bar-branding"[^>]*>)Zejun Li(<\/a>)/g, '$1<img class="top-bar-logo" src="../assets/images/trout-brand.webp?v=20261225-2" alt="" width="256" height="109"><span class="top-bar-brand-name">Zejun Li</span>$2')
@@ -55,6 +58,7 @@ const versionCaseStudy = html => versionDataScript(html)
     (_, prefix, name) => prefix + '?v=' + cssVersions.get(name) + '"');
 const indexFile = new URL('../index.html', import.meta.url);
 const index = versionDataScript((await readFile(indexFile, 'utf8')).replace(/\r\n/g, '\n'))
+    .replace(/(src="js\/analytics\.js)(?:\?[^"]*)?"/g, '$1?v=' + analyticsVersion + '"')
     .replace(/(src="js\/page-loader\.js)(?:\?[^"]*)?"/g, '$1?v=' + loaderVersion + '"');
 const outputs = new Map([[target, output], [indexFile, index]]);
 for (const route of ['projects', 'tackle-box', 'about', 'resume']) {
@@ -71,7 +75,7 @@ for (const project of originalProjects) {
     const layoutFile = new URL('../cms/templates/' + slug + '.layouts.json', import.meta.url);
     const metadata = JSON.parse(await readFile(layoutFile, 'utf8'));
     const html = renderTemplateFields(page.replace(/%%CMS_SECTIONS%%/g, () => renderSections(sections.sections, metadata, specs)), sections.overview, specs);
-    outputs.set(new URL('../' + project.url + 'index.html', import.meta.url), versionCaseStudy(html.replace(/\r\n/g, '\n')));
+    outputs.set(new URL('../' + project.url + 'index.html', import.meta.url), versionCaseStudy(html.replace(/\r\n/g, '\n'), slug));
 }
 for (const {slug,study,project} of newCases) {
     const template = await readFile(new URL('../cms/templates/new-case-study.html.txt', import.meta.url),'utf8');

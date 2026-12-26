@@ -54,3 +54,7 @@ node scripts/check-links.mjs
 The converters refuse to overwrite an already registered layout. Existing special layouts retain their individual styling and some fixed structural fields. To alter their fundamental grid or interactive markup, edit the custom template; this CMS is not a drag-and-drop canvas designer.
 
 Before publishing, select **GitHub Actions** as Source in GitHub Settings > Pages. The workflow publishes only the built static site files. The Snap Finance client-side password gate is unchanged and is not real access control; the public repository still exposes its source.
+
+## Analytics
+
+Microsoft Clarity is installed via `js/analytics.js` with both analytics and advertising cookie consent denied, without a consent banner. Enable Consent Mode in the Clarity project settings for cookieless reporting; individual journeys across pages and returning-visitor counts are limited. No Clarity script is injected into the Snap Finance case study. The build adds analytics to new public case studies automatically. Navigation within the main portfolio records `portfolio_view_*` custom events for the Home, Projects, Tackle Box, About, and Resume views. Review masking settings in the Clarity dashboard.
