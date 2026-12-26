@@ -193,8 +193,10 @@
             },
             {
               "name": "featured",
-              "label": "Featured",
-              "type": "boolean"
+              "label": "Show on Home page",
+              "type": "boolean",
+              "description": "Enable to feature this project on Home. Up to four enabled projects are shown, newest first.",
+              "default": false
             },
             {
               "name": "metaFields",
@@ -435,6 +437,13 @@
           "label": "Date",
           "type": "string",
           "description": "For example, Dec 2026."
+        },
+        {
+          "name": "featured",
+          "label": "Show on Home page",
+          "type": "boolean",
+          "description": "Enable to feature this project on Home. Up to four enabled projects are shown, newest first.",
+          "default": false
         },
         {
           "name": "status",

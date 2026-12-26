@@ -357,7 +357,7 @@ let portfolioData = {};
         });
 
         function renderFeaturedProjects() {
-            const featured = projects.filter(project => project.featured !== false).slice(0, 4);
+            const featured = projects.filter(project => project.featured === true).slice(0, 4);
             const grid = document.getElementById('featuredGrid');
             grid.innerHTML = featured.map(project => `
                 <a class="project-card" href="${escapeHTML(resolvePortfolioUrl(project.url))}">

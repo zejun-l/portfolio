@@ -29,7 +29,7 @@ for (const file of entries.filter(name => name.endsWith('.json')).sort()) {
     let id=100000+Array.from(slug).reduce((acc,c)=>(Math.imul(acc,31)+c.charCodeAt(0))>>>0,0);
     if(ids.has(id))throw new Error('Project ID collision: '+slug);
     ids.add(id);
-    const project={id,title:study.title,url:'projects/'+slug+'/',description,date:study.date||'',status:study.status||'Completed',tags:study.tags||[],role:study.role||'',teamSize:study.teamSize||'',timeline:study.timeline||'',image:cover,fullDescription:description,searchKeywords:[study.title,description,...(study.tags||[])].join(' '),suggestionOrder:Math.max(0,...data.projects.map(p=>p.suggestionOrder||0))+1};
+    const project={id,title:study.title,url:'projects/'+slug+'/',description,date:study.date||'',status:study.status||'Completed',featured:study.featured===true,tags:study.tags||[],role:study.role||'',teamSize:study.teamSize||'',timeline:study.timeline||'',image:cover,fullDescription:description,searchKeywords:[study.title,description,...(study.tags||[])].join(' '),suggestionOrder:Math.max(0,...data.projects.map(p=>p.suggestionOrder||0))+1};
     data.projects.push(project);newCases.push({slug,study,project});
 }
 // Prefer newly created entries over existing entries when their dates tie.

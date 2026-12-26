@@ -33,7 +33,7 @@
       "fullDescription": "A responsive e-commerce design for discovering, previewing, and purchasing independent local music. An individual SI 407 project spanning a reusable visual system and 18 final screens at desktop, tablet, and mobile widths.",
       "searchKeywords": "community radio music local independent ecommerce responsive design typography components",
       "suggestionOrder": 6,
-      "featured": false,
+      "featured": true,
       "metaFields": []
     },
     {
@@ -52,7 +52,7 @@
       "searchKeywords": "snap finance internship ux research uxr",
       "suggestionOrder": 5,
       "suggestionDescription": "Coming soon",
-      "featured": false,
+      "featured": true,
       "metaFields": []
     },
     {
@@ -95,7 +95,7 @@
       "fullDescription": "MotiMuse is a motivational music practice tool designed by a cross-functional team of five over the course of six weeks for the U-M Ross Business+Tech Innovation Jam. Our design won 1st place in the EdTech track and 2nd overall out of 72 teams, receiving a total of $4,500 in seed funding.",
       "searchKeywords": "motimuse music practice uxr uxd ui ux",
       "suggestionOrder": 2,
-      "featured": false,
+      "featured": true,
       "metaFields": []
     },
     {

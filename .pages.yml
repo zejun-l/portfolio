@@ -120,8 +120,10 @@ content:
             label: "Suggestion Description"
             type: "string"
           - name: "featured"
-            label: "Featured"
+            label: "Show on Home page"
             type: "boolean"
+            description: "Enable to feature this project on Home. Up to four enabled projects are shown, newest first."
+            default: false
           - name: "metaFields"
             label: "Meta Fields"
             type: "object"
@@ -2696,6 +2698,11 @@ content:
             label: "Date"
             type: "string"
             description: "For example, Dec 2026."
+          - name: "featured"
+            label: "Show on Home page"
+            type: "boolean"
+            description: "Enable to feature this project on Home. Up to four enabled projects are shown, newest first."
+            default: false
           - name: "status"
             type: "select"
             label: "Status"
