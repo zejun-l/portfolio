@@ -48,7 +48,7 @@ const caseStudyScriptVersion = createHash('sha256').update(await readFile(new UR
 const loaderVersion = createHash('sha256').update(await readFile(new URL('../js/page-loader.js', import.meta.url))).digest('hex').slice(0, 16);
 const versionCaseStudy = html => versionDataScript(html)
     .replace('</title>', '</title>\n    <script src="../js/page-loader.js?v=' + loaderVersion + '"></script>')
-    .replace('</title>', '</title>\n    <link id="portfolio-favicon" rel="icon" type="image/png" sizes="128x128" href="../assets/images/favicon-blue.png?v=20261225-2">')
+    .replace('</title>', '</title>\n    <link rel="icon" type="image/x-icon" href="../favicon.ico?v=3">\n    <link id="portfolio-favicon" rel="icon" type="image/png" sizes="128x128" href="../assets/images/favicon-blue-v3.png">')
     .replace(/(<a class="top-bar-branding"[^>]*>)Zejun Li(<\/a>)/g, '$1<img class="top-bar-logo" src="../assets/images/trout-brand.webp?v=20261225-2" alt="" width="256" height="109"><span class="top-bar-brand-name">Zejun Li</span>$2')
     .replace(/(src="(?:\.\.\/)*js\/case-study\.js)(?:\?[^"]*)?"/g, '$1?v=' + caseStudyScriptVersion + '"')
     .replace(/(href="(?:\.\.\/)*css\/(case-study\.css|community-radio\.css))(?:\?[^"]*)?"/g,
